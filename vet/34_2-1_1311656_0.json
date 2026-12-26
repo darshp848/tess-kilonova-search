@@ -17,6 +17,10 @@
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
    "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object"
   }
  },
  "state": "awaiting review",
