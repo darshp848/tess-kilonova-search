@@ -4,7 +4,23 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=171.730746+-33.809755&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "cf8b736b6ea11a00b29d2eeac0c966a4dce641da3de19dae93cf5dbfb868449a",
+   "count": 21,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "65.887\t5399690716268299904\t171.73804165460\t-33.82702413300\t20.598158\tNOT_AVAILABLE\t  -0.1609\t   -1.307\t    1.153",
+    "56.096\t5399690815050889984\t171.73992370144\t-33.82334416077\t20.179852\tNOT_AVAILABLE\t   0.3554\t   -2.584\t    0.376",
+    "65.728\t5399690849410140032\t171.75271964760\t-33.80970074486\t18.033203\tNOT_AVAILABLE\t   0.3383\t   -9.891\t   -4.348",
+    "65.328\t5399690918129602432\t171.72844950946\t-33.82780097897\t18.130281\tNOT_AVAILABLE\t         \t         \t",
+    "33.707\t5399690918129609600\t171.73287810978\t-33.81894881874\t18.931100\tNOT_AVAILABLE\t   0.3472\t   -4.309\t   -0.409",
+    "65.090\t5399690922425039872\t171.72828075492\t-33.82771907307\t18.148125\tNOT_AVAILABLE\t         \t         \t",
+    "42.551\t5399690986849822464\t171.71754708163\t-33.80534695230\t20.389755\tNOT_AVAILABLE\t   0.2360\t  -13.438\t    3.188",
+    "66.297\t5399690991144686976\t171.70858212286\t-33.80980699395\t20.356693\tNOT_AVAILABLE\t   0.2984\t   -4.349\t   -2.009",
+    "49.155\t5399690991144928768\t171.71438506378\t-33.81103576174\t20.941296\tNOT_AVAILABLE\t         \t         \t",
+    "61.030\t5399690991145406336\t171.71064779565\t-33.81267675823\t21.051928\tNOT_AVAILABLE\t         \t         \t"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=171.730746+-33.809755&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
