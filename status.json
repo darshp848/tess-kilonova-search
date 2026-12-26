@@ -1,19 +1,20 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Resuming S33 after archive outage, one provisional lead under review",
   "fields_processed": 4,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
   ],
   "errors": [
-    "CDS ReadMe unavailable, used Harvard schema",
-    "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
+    "Archive and Git HTTP 503 interruption, retrying staged ranges",
+    "TNS 403",
+    "CDS 404, Harvard mirror working"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T06:17:47+00:00",
+  "next": "Finish 67 outstanding frames and rescore detector, recover missing sector inventories",
+  "utc": "2026-12-26T07:49:41+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 44,
+  "sectors_indexed": 74,
   "sectors_projected": 44,
   "projected_visits": 507165,
   "hosts": 235067,
@@ -34,7 +35,25 @@
   },
   "detectors_complete": 0,
   "staged_frames": {
-    "33_4-3": 226
+    "33_4-3": 229
   },
-  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n"
+  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n",
+  "provisional": {
+    "searched": 1743,
+    "edge": 21,
+    "coverage": 0,
+    "development": 0,
+    "initial": 3,
+    "positive": 1,
+    "negative": 1,
+    "reverse": 0,
+    "displaced": 0,
+    "trials": 1113777,
+    "reverse_trials": 1113777,
+    "frames": 226,
+    "good_frames": 224,
+    "sector": 33,
+    "det": "4-3",
+    "utc": "2026-12-26T06:48:50+00:00"
+  }
 }

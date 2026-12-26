@@ -15,11 +15,11 @@ def evidence(t,d,e):
         if not w.sum():return None
         return [float((v*w).sum()/w.sum()) for v in (x,y)]
     return dict(stamps=[None if v is None else v.round(3).tolist() for v in stamps],centroids=[centroid(v) for v in stamps[1:3]])
-def analyze(s,k):
+def analyze(s,k,partial=False):
     root=P(f'cache/{s}_{k}')
-    names=json.loads((root/'ready').read_text())
+    names=sorted(p.name[:-5] for p in root.glob("*.fits.json")) if partial else json.loads((root/'ready').read_text())
     m=positions(s,k)
-    paths=P(f'ledger/{s}/{k}')
+    paths=P("partial" if partial else "ledger")/str(s)/k
     paths.mkdir(exist_ok=True,parents=True)
     records=[json.loads((root/(n+'.json')).read_text()) for n in names]
     assert all(n==r['name'] for n,r in zip(names,records))
@@ -83,7 +83,7 @@ def analyze(s,k):
     atomic(paths/'fields.csv',pd.DataFrame(ledger,columns='id state good bins valid_bits trials reverse_trials pos neg rev disp'.split()).to_csv(index=False))
     atomic(paths/'events.csv','\n'.join(events)+'\n')
     counts.update(frames=len(names),good_frames=int(sum(good)),sector=s,det=k,utc=utc())
-    atomic(paths/'done.json',json.dumps(counts))
+    atomic(paths/('provisional.json' if partial else 'done.json'),json.dumps(counts))
     print(counts,flush=True)
 if __name__=='__main__':
     guard=lock('analyze')

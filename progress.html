@@ -1,19 +1,20 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
+  &quot;phase&quot;: &quot;Resuming S33 after archive outage, one provisional lead under review&quot;,
   &quot;fields_processed&quot;: 4,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
     &quot;SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger&quot;
   ],
   &quot;errors&quot;: [
-    &quot;CDS ReadMe unavailable, used Harvard schema&quot;,
-    &quot;TNS object HTTP 403, SN coordinates from arXiv 1903.08665&quot;
+    &quot;Archive and Git HTTP 503 interruption, retrying staged ranges&quot;,
+    &quot;TNS 403&quot;,
+    &quot;CDS 404, Harvard mirror working&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T06:17:47+00:00&quot;,
+  &quot;next&quot;: &quot;Finish 67 outstanding frames and rescore detector, recover missing sector inventories&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T07:49:41+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
-  &quot;sectors_indexed&quot;: 44,
+  &quot;sectors_indexed&quot;: 74,
   &quot;sectors_projected&quot;: 44,
   &quot;projected_visits&quot;: 507165,
   &quot;hosts&quot;: 235067,
@@ -34,8 +35,26 @@
   },
   &quot;detectors_complete&quot;: 0,
   &quot;staged_frames&quot;: {
-    &quot;33_4-3&quot;: 226
+    &quot;33_4-3&quot;: 229
   },
-  &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n&quot;
+  &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n&quot;,
+  &quot;provisional&quot;: {
+    &quot;searched&quot;: 1743,
+    &quot;edge&quot;: 21,
+    &quot;coverage&quot;: 0,
+    &quot;development&quot;: 0,
+    &quot;initial&quot;: 3,
+    &quot;positive&quot;: 1,
+    &quot;negative&quot;: 1,
+    &quot;reverse&quot;: 0,
+    &quot;displaced&quot;: 0,
+    &quot;trials&quot;: 1113777,
+    &quot;reverse_trials&quot;: 1113777,
+    &quot;frames&quot;: 226,
+    &quot;good_frames&quot;: 224,
+    &quot;sector&quot;: 33,
+    &quot;det&quot;: &quot;4-3&quot;,
+    &quot;utc&quot;: &quot;2026-12-26T06:48:50+00:00&quot;
+  }
 }
 </pre>
