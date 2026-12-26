@@ -1,6 +1,6 @@
 {
-  "phase": "Detector queue active",
-  "fields_processed": 24874,
+  "phase": "Sector 35 detector 3-2 analyzed",
+  "fields_processed": 25168,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue detector queue",
-  "utc": "2026-12-26T19:00:20+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T19:02:28+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 24870,
-    "edge": 359,
+    "searched": 25164,
+    "edge": 363,
     "coverage": 0,
     "development": 0,
     "positive": 28,
     "reverse": 133,
     "negative": 34,
     "displaced": 44,
-    "trials": 20275083,
-    "reverse_trials": 20275083
+    "trials": 20465595,
+    "reverse_trials": 20465595
   },
-  "detectors_complete": 36,
+  "detectors_complete": 37,
   "staged_frames": {
     "35_2-2": 0,
     "35_1-2": 0,
@@ -42,7 +42,6 @@
     "35_1-1": 0,
     "35_4-3": 129,
     "35_1-4": 0,
-    "35_3-2": 161,
     "35_2-1": 0,
     "35_3-3": 0
   },
@@ -88,8 +87,8 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 411,
-      "edge": 8,
+      "searched": 294,
+      "edge": 4,
       "coverage": 0,
       "development": 0,
       "initial": 0,
@@ -97,13 +96,13 @@
       "negative": 0,
       "reverse": 0,
       "displaced": 0,
-      "trials": 266328,
-      "reverse_trials": 266328,
+      "trials": 190512,
+      "reverse_trials": 190512,
       "frames": 283,
       "good_frames": 238,
       "sector": 35,
-      "det": "3-4",
-      "utc": "2026-12-26T18:19:32+00:00"
+      "det": "3-2",
+      "utc": "2026-12-26T19:02:27+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -112,20 +111,20 @@
       "utc": "2026-12-26T18:56:33+00:00",
       "eligible_again_utc": "2026-12-26T19:26:33+00:00"
     },
-    "previous_verified_push": "81c315297452c433785e7a46152667ba2599ce0b",
+    "previous_verified_push": "28e52f8b2a04adc16edd44066096278e0ac7a5e6",
     "last_logged_frame": {
-      "utc": "2026-12-26T19:00:20+00:00",
+      "utc": "2026-12-26T19:02:15+00:00",
       "sector": 35,
       "det": "3-2",
-      "sample_index": 160
+      "sample_index": 280
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-26T19:00:20+00:00",
-      "pending": 1,
+      "utc": "2026-12-26T19:02:28+00:00",
+      "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Detector queue active",
+      "activity": "Sector 35 detector 3-2 analyzed",
       "mode": "preparing"
     }
   }
