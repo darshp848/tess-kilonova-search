@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Sector 35 archive backoff after HTTP 503",
   "fields_processed": 24874,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T18:50:26+00:00",
+  "next": "Resume partial ranges, retry deferred detectors and synchronize private checkpoints",
+  "utc": "2026-12-26T18:51:05+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -84,5 +84,39 @@
   "completed_sectors": [
     33,
     34
-  ]
+  ],
+  "health": {
+    "last_analysis": {
+      "searched": 411,
+      "edge": 8,
+      "coverage": 0,
+      "development": 0,
+      "initial": 0,
+      "positive": 0,
+      "negative": 0,
+      "reverse": 0,
+      "displaced": 0,
+      "trials": 266328,
+      "reverse_trials": 266328,
+      "frames": 283,
+      "good_frames": 238,
+      "sector": 35,
+      "det": "3-4",
+      "utc": "2026-12-26T18:19:32+00:00"
+    },
+    "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
+    "last_deferral": {
+      "sector": 35,
+      "det": "4-1",
+      "utc": "2026-12-26T18:49:46+00:00",
+      "eligible_again_utc": "2026-12-26T19:19:46+00:00"
+    },
+    "previous_verified_push": "b039170a64593ecd0bcb63179198668bc8c27c01",
+    "last_logged_frame": {
+      "utc": "2026-12-26T18:25:03+00:00",
+      "sector": 35,
+      "det": "3-2",
+      "sample_index": 30
+    }
+  }
 }
