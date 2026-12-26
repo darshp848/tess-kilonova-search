@@ -4,7 +4,23 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=107.684546+-38.849384&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "9bedd8b5faccd7241ee34033cb3cca5f60f7bcbc17eb53e647f6bc6f3437a4a1",
+   "count": 44,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "74.734\t5565071215141794560\t107.70180621198\t-38.86520475659\t19.762026\tNOT_AVAILABLE\t  -0.0133\t    3.333\t   14.927",
+    "72.445\t5565071245203263744\t107.67737113475\t-38.86871642586\t19.178627\tNOT_AVAILABLE\t   0.7024\t   -0.568\t    1.236",
+    "64.898\t5565071245203271168\t107.67448107250\t-38.86561831329\t18.438288\tNOT_AVAILABLE\t   0.2013\t   -1.305\t    3.076",
+    "43.585\t5565071279563019776\t107.68874082847\t-38.86104194606\t20.579350\tNOT_AVAILABLE\t   0.2606\t   -1.337\t    0.565",
+    "48.318\t5565071279563021952\t107.69482215158\t-38.86015924288\t19.202682\tNOT_AVAILABLE\t   0.0653\t   -1.322\t    2.684",
+    "11.398\t5565071279563041024\t107.68623049377\t-38.85226544218\t19.349928\tNOT_AVAILABLE\t   0.8121\t    3.222\t    1.448",
+    "24.840\t5565071283861260800\t107.68555460335\t-38.85623906616\t18.651830\tNOT_AVAILABLE\t   0.2094\t   -0.739\t    2.039",
+    "50.188\t5565071283861263104\t107.68377704236\t-38.86331213458\t19.961927\tNOT_AVAILABLE\t   0.3455\t   -0.281\t    3.660",
+    "69.987\t5565071283861267072\t107.68769645524\t-38.86866934129\t19.137447\tNOT_AVAILABLE\t   1.8892\t   15.511\t   16.769",
+    "56.947\t5565071283861268096\t107.69601546055\t-38.86243986934\t18.204044\tNOT_AVAILABLE\t   0.8823\t   -0.748\t    3.897"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=107.684546+-38.849384&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
@@ -12,11 +28,20 @@
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=107.684546+-38.849384&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "4f6d356f62a14dc4c18b366a828f8dbd58d70e9ea9947e7ea7e34ec41186ecca",
+   "count": 0,
+   "preview": []
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=107.684546+-38.849384&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "a2ea0c60255f3ded336aeb99edde9067b17f82cead2856f6718021de28203cf7",
+   "count": 1,
+   "preview": [
+    "_r\tRAJ2000\tDEJ2000\tName\tType\tRmag\tBmag\tComment\tR\tB\tz\tQpct\tXName\tRName",
+    "arcsec\tdeg\tdeg\t \t \tmag\tmag\t \t \t \t \tpct\t \t",
+    "------\t-----------\t-----------\t-------------------------\t----\t-----\t-----\t---\t-\t-\t------\t---\t----------------------\t----------------------",
+    "22.101\t107.6818137\t-38.8436255\tAT20G J071043-385037     \tAR  \t14.86\t17.03\tjG \t-\t1\t 0.129\t 77\t                      \tVL0J071043.61-385034.7"
+   ]
   },
   "SkyBoT": {
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459212.125&-ra=107.684546&-dec=-38.849384&-rs=360&-mime=text&-observer=%40tess&-output=object",
