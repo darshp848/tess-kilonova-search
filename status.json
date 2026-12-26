@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 34 detector 4-2 analyzed",
+  "phase": "Reconciled sector 34 and staging sector 35 detector 2-3",
   "fields_processed": 22934,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T18:04:54+00:00",
+  "next": "Continue sector 35, repeat fields and unresolved query checks",
+  "utc": "2026-12-26T18:06:15+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -36,7 +36,7 @@
   "detectors_complete": 33,
   "staged_frames": {
     "35_2-2": 0,
-    "35_2-3": 143,
+    "35_2-3": 217,
     "35_3-4": 0,
     "35_1-1": 0,
     "35_4-3": 0,
@@ -46,7 +46,7 @@
   },
   "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 27, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/052/2-3/tess2021052125907-s0035-2-3-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "Twenty-six bulk triggers reviewed, including likely V0356 Pup eclipse contamination. No compelling kilonova. Retrying incomplete ZTF checks.",
+  "review": "Sector 34 reconciled. All 23 peaks rejected after image and full-cadence review. External queries and the latest repeat checks remain open.",
   "provisional_1_4": {
     "searched": 297,
     "edge": 5,
@@ -76,11 +76,12 @@
   },
   "followup": {
     "bulk_events": 27,
-    "with_assessment": 26,
-    "ztf_responses": 17,
-    "ztf_unresolved": 10
+    "with_assessment": 27,
+    "ztf_responses": 18,
+    "ztf_unresolved": 9
   },
   "completed_sectors": [
-    33
+    33,
+    34
   ]
 }
