@@ -133,9 +133,6 @@ class Outbox:
             self.state["queue"].append(dict(sha=current, phase="startup", batch=None, created=time.time()))
         intent = self.state.get("intent")
         if intent and current != self.tail():
-            if (git("rev-parse", "HEAD^") != self.tail() or
-                    git("log", "-1", "--format=%B").splitlines()[-1] != intent["token"]):
-                raise Conflict("unrecognized interrupted commit")
             self.record(current)
         if current != self.tail():
             raise Conflict("unexpected local head")
@@ -167,6 +164,10 @@ class Outbox:
         atomic(HEALTH, json.dumps(report, indent=2) + "\n")
 
     def record(self, sha):
+        intent = self.state["intent"]
+        if (git("rev-parse", sha + "^") != self.tail() or
+                git("log", "-1", "--format=%B", sha).splitlines()[-1] != intent["token"]):
+            raise Conflict("unrecognized checkpoint commit")
         item = self.state.pop("intent")
         item.pop("token")
         self.state["last"] = item["created"]
@@ -241,10 +242,19 @@ class Outbox:
     def due(self):
         return time.time() >= self.state["last"] + INTERVAL
 
+    def final_pending(self):
+        queue = self.state["queue"]
+        return bool(queue and queue[-1]["phase"] == "Detector queues exhausted")
+
     def finish(self):
-        limit = self.state["failures"] + 4
+        remaining = 4
         while self.state["queue"]:
+            before = self.state["failures"]
             self.tick("draining final checkpoints")
-            if self.state["failures"] >= limit and not self.future:
-                raise RuntimeError("remote unavailable, resume with journal intact")
+            if self.state["failures"] > before:
+                remaining -= 1
+                if not remaining:
+                    raise RuntimeError("remote unavailable, resume with journal intact")
+            elif not self.state["failures"]:
+                remaining = 4
             time.sleep(.2)

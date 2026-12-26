@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verified checkpoints during Git outages | Astra</title>
+<style>
+body{max-width:810px;margin:4vw auto;padding:1em;color:#183246;font:17px/1.55 system-ui}
+header{border-top:5px solid #096a63;padding-top:1em}h1,h2{line-height:1.15}
+strong,a,small{color:#00605a}aside{padding:1em;background:#e6f3f1}
+code{font-size:.92em;overflow-wrap:anywhere}li{margin:.55em 0}
+</style></head><body>
+<header><small>PRIVATE · ASTRA · <a href="report.html">ACQUISITION AUDIT</a></small>
+<h1>Keep local checkpoints moving during Git outages</h1></header>
+<aside>The original 109 deferrals generated 429 commits. The optional writer makes one commit per checkpoint and retries its exact SHA. In a blocked local push, the next checkpoint completed locally in <strong>45.2 ms</strong>. Remote verification remained pending.</aside>
+<h2>Delivery and recovery</h2>
+<p>The coordinator holds the run and push locks. It prepares the existing status, progress and ledger files, then records a local commit. A single background worker checks the remote, sends the oldest queued SHA by ordinary fast-forward push and checks the remote again. It never edits the working tree. A lost acknowledgement needs only a matching remote read. An unexpected head stops delivery. No force, merge, reset or automatic reconciliation occurs.</p>
+<p>Checkpoint on each audited batch and after 420 seconds at polling points, leaving 180 seconds of margin toward ten minutes. Each remote Git command has a 20-second timeout, with process-group termination. Retry waits are 10, 30, 90 and then 180 seconds, capped while work continues. Final draining stops after four consecutive new failures and retains the queue. The locally recorded commit ID and parent identify an interrupted commit. Detector deferrals retain their separate 30-minute cooldown.</p>
+<p><strong>Remote verification can miss ten minutes</strong> during outages, backlog or long synchronous analysis. The timer is cooperative. Only a confirmed SHA authorizes cleanup. The writer checks the four batch ledger files against that commit and removes only matching frame hashes. Changed or unverified pixels stay local. Disk pressure can therefore stop work safely.</p>
+<h2>Read local health</h2>
+<p>On the same Cloud disk, inspect <code>scratch/checkpoint-health.json</code> for UTC heartbeat, activity, staged record count, local and verified SHAs, queue depth, oldest checkpoint, error class, failures and retry epoch. Overdue flags queued items aged ten minutes. Check heartbeat freshness and locks before interpreting liveness. Counts represent metadata files. The atomic journal <code>scratch/checkpoints.json</code> and caches are local only. Preserve them through restarts. Loss of this disk can lose unsent work.</p>
+<h2>Offline evidence</h2>
+<p>Python 3.12.14 and Git 2.56.1 on Codex Cloud. Run <code>.venv/bin/python -m pytest -q -s acquisition test_detect.py</code> from the branch root. All 43 tests passed in 10.93 s, including <a href="test_outbox.py">17 checkpoint tests</a>. File-only transport used disposable bare repositories and a fixture branch.</p>
+<ul>
+<li>With 30-second receive hooks and a 0.6-second test timeout, interruptions before and after acceptance returned in 0.662 and 0.677 seconds. Only the former needed another push. Neither released pixels until verification.</li>
+<li>During a separate 1.5-second transport timeout, the next small local commit finished in 45.2 ms. Both exact commits subsequently verified in order. The synthetic workload excludes survey report generation.</li>
+<li>A virtual clock verified periodic checkpoints at 0 and 420 seconds, a batch at 500 and the next periodic at 920. Tests also covered rejected and racing updates, stale local heads, lock exclusion, lost verification, interrupted preparation and commit recovery, changed ledgers, cooldowns and health.</li>
+</ul>
+<h2>Owner integration and rollback</h2>
+<p>Review the <a href="outbox.py">queue</a> and the run.py and publish.py changes after <code>61a8275</code> separately from the downloader. At a quiet boundary, require an already synchronized tracking branch, one matching origin, no unrelated staged changes and an idle writer. Set <code>ASTRA_OUTBOX=1</code> for the existing sole writer and its restarts. Monitor the first batch through independent remote verification. The long-held push lock also excludes other maintenance publishers.</p>
+<p>For rollback, stop at a verified boundary with no queued items or unfinished intent. Preserve the journal and respect outstanding cooldowns. Disable the flag before returning to the original writer. If a head diverges, retain both histories and reconcile manually before resuming. No live coordinator, archive, real survey push or production recovery was exercised. The timings do not establish survey-wide savings.</p>
+</body></html>

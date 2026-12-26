@@ -70,7 +70,7 @@ def coordinate(box):
     while True:
         if box:
             box.tick(f"detector {current}" if current else "selecting detector")
-            if box.due() and not (box.state["queue"] and box.state["queue"][-1]["phase"] == "Detector queues exhausted"):
+            if box.due() and not box.final_pending():
                 last=checkpoint("Detector queue active", "Continue detector queue")
         if not active('inventory') and time.monotonic()-last_inv>1800 and len(list(P('index').glob('*.json')))<len(order):
             last_inv=time.monotonic()
@@ -100,7 +100,7 @@ def coordinate(box):
                 if active('inventory') or attempt:
                     time.sleep(15)
                     continue
-                if box and box.state["queue"] and box.state["queue"][-1]["phase"] == "Detector queues exhausted":
+                if box and box.final_pending():
                     return box.finish()
                 checkpoint('Detector queues exhausted','Reconcile coverage, outstanding errors, vetting and reports')
                 if box:box.finish()

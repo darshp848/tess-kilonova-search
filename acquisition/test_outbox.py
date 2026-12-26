@@ -279,3 +279,61 @@ def test_cooldown_restore_and_expiry(repo,monkeypatch):
         assert 1790 < box.attempts()[35,"3-2"] - time.monotonic() <= 1800
         monkeypatch.setattr(o.time,"time",lambda:box.state["cooldown"]["35/3-2"]+1)
         assert not box.attempts()
+
+
+def test_local_checkpoint_while_transport_blocked(repo,monkeypatch):
+    hook(repo,"pre-receive","echo started >blocked\nsleep 30")
+    with o.Outbox(timeout=1.5) as box:
+        settle(box)
+        box.checkpoint("periodic",lambda:prepare("periodic"))
+        first = o.head()
+        for _ in range(100):
+            if (repo / "blocked").exists():
+                break
+            time.sleep(.01)
+        assert (repo / "blocked").exists()
+        start = time.monotonic()
+        box.checkpoint("batch",lambda:prepare("batch"))
+        print("second local checkpoint seconds",round(time.monotonic()-start,4))
+        assert not box.future.done()
+        second = o.head()
+        assert o.git("rev-parse",second+"^")==first
+        assert [q["sha"] for q in box.state["queue"]]==[first,second]
+        settle(box)
+        assert box.state["error"]=="TimeoutExpired"
+        (repo / "hooks/pre-receive").unlink()
+        retry = box.state["retry_at"]
+        monkeypatch.setattr(o.time,"time",lambda:retry+1)
+        box.finish()
+        assert o.remote(2)==second and box.state["verified"]==second
+
+
+def test_healthy_deadline_and_batch(repo,monkeypatch):
+    with o.Outbox() as box:
+        settle(box)
+        now = time.time()
+        monkeypatch.setattr(o.time,"time",lambda:now)
+        count = 0
+        for elapsed in range(0, 1001, 5):
+            now = 2000000000 + elapsed
+            if box.due() or elapsed==500:
+                box.checkpoint("batch" if elapsed==500 else "periodic",
+                               lambda:prepare(str(elapsed)))
+                settle(box)
+                assert box.state["verified"] == o.remote(2) == o.head()
+                count += 1
+        assert count==4
+        assert o.git("rev-list","--count","HEAD")=="5"
+
+
+def test_wrong_commit_during_recovery(repo):
+    def unexpected_commit():
+        o.git("commit","--allow-empty","-m","unrelated")
+    with o.Outbox() as box:
+        settle(box)
+        seed = o.head()
+        with pytest.raises(o.Conflict):
+            box.checkpoint("interrupted",unexpected_commit)
+    with pytest.raises(o.Conflict), o.Outbox():
+        pass
+    assert o.remote(2)==seed
