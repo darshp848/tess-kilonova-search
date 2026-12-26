@@ -12,7 +12,7 @@
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T17:37:57+00:00",
+  "utc": "2026-12-26T17:39:07+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -42,7 +42,7 @@
     "35_3-2": 0,
     "34_4-2": 127
   },
-  "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 27, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/040/4-3/tess2021040113908-s0035-4-3-0205-s_ffic.fits\n\n",
+  "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 27, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/040/3-2/tess2021040113908-s0035-3-2-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Twenty-six bulk triggers reviewed, including likely V0356 Pup eclipse contamination. No compelling kilonova. Retrying incomplete ZTF checks.",
   "provisional_1_4": {
