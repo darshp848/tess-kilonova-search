@@ -3,9 +3,9 @@
 <style>
 body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;margin:4vw auto;padding:0 20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h2{margin-top:1.65em}header{border-top:5px solid #087971;padding-top:1rem}small,a{color:#00635f}strong{font-variant-numeric:tabular-nums}pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{width:100%;accent-color:#087971}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}td,th{text-align:right;padding:.45em;border-bottom:1px solid #d7dfe4}th:first-child,td:first-child{text-align:left}section{overflow:auto}nav a{display:inline-block;margin-right:1em}code{overflow-wrap:anywhere}summary{cursor:pointer}
 </style>
-<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T18:19:32+00:00</small>
+<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T18:22:24+00:00</small>
 <h1>Fast transients near TESS galaxies</h1>
-<p><strong>Sector 35 detector 3-4 analyzed</strong></p></header>
+<p><strong>Detector acquisition deferred</strong></p></header>
 <p><strong>24,874</strong> processed detector visits · <strong>36 of 1,792</strong> detector batches complete · <strong>28</strong> bulk triggers before review</p>
 <progress value="36" max="1792"></progress>
 <p>The frozen footprint includes 1,281,792 galaxy-sector pairs. Repeated visits and detector overlaps are counted separately. Counts exclude partial scans. No rate constraint has been established.</p>
@@ -19,11 +19,11 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
 <h2>Pixel injection tests</h2>
 <section><table><thead><tr><th>Sampling</th><th>Shape</th><th>Recovered</th><th>Wilson 95%</th></tr></thead><tbody><tr><td>bulk</td><td>fast</td><td>184/864</td><td>18.7–24.1%</td></tr><tr><td>bulk</td><td>flare</td><td>1/144</td><td>0.1–3.8%</td></tr><tr><td>bulk</td><td>slow</td><td>0/144</td><td>0.0–2.6%</td></tr><tr><td>tile</td><td>fast</td><td>18/96</td><td>12.2–27.7%</td></tr><tr><td>tile</td><td>flare</td><td>0/16</td><td>0.0–19.4%</td></tr><tr><td>tile</td><td>slow</td><td>0/16</td><td>0.0–19.4%</td></tr></tbody></table></section>
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
-<h2>Operations</h2><p>Review triggers and advance detector queue</p>
+<h2>Operations</h2><p>Retry after backoff while processing other detectors</p>
 <p><code>OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
 <p>Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt · TNS 403 · CDS 404, Harvard mirror used</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{
-  &quot;phase&quot;: &quot;Sector 35 detector 3-4 analyzed&quot;,
+  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
   &quot;fields_processed&quot;: 24874,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -35,8 +35,8 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Review triggers and advance detector queue&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T18:19:32+00:00&quot;,
+  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T18:22:24+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -61,12 +61,12 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
   &quot;staged_frames&quot;: {
     &quot;35_2-2&quot;: 0,
     &quot;35_1-1&quot;: 0,
-    &quot;35_4-3&quot;: 0,
+    &quot;35_4-3&quot;: 129,
     &quot;35_3-2&quot;: 0,
     &quot;35_2-1&quot;: 0,
     &quot;35_3-3&quot;: 0
   },
-  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 27, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/052/2-3/tess2021052125907-s0035-2-3-0205-s_ffic.fits\n\n&quot;,
+  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 27, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/051/4-3/tess2021051045907-s0035-4-3-0205-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
   &quot;review&quot;: &quot;Twenty-eight triggers reviewed including one sector 35 background residual. No compelling kilonova. See the follow-up ledger for archive gaps.&quot;,
   &quot;provisional_1_4&quot;: {
@@ -99,8 +99,8 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
   &quot;followup&quot;: {
     &quot;bulk_events&quot;: 28,
     &quot;with_assessment&quot;: 28,
-    &quot;ztf_responses&quot;: 27,
-    &quot;ztf_unresolved&quot;: 1
+    &quot;ztf_responses&quot;: 28,
+    &quot;ztf_unresolved&quot;: 0
   },
   &quot;completed_sectors&quot;: [
     33,
