@@ -4,19 +4,41 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=170.643971+-39.721378&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "22c2570623cc724af9bcb4503630a81382bb493da362d073cb118916c453472c",
+   "count": 24,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "73.858\t5383902927588470272\t170.65879662320\t-39.73843405236\t20.002716\tNOT_AVAILABLE\t   0.0957\t  -15.982\t    4.362",
+    "70.351\t5383902927588941824\t170.65580745751\t-39.73867030365\t20.874140\tNOT_AVAILABLE\t   0.2365\t   -1.448\t    1.228",
+    "52.616\t5383902966243719424\t170.66253813825\t-39.71827014035\t21.204000\tNOT_AVAILABLE\t         \t         \t",
+    "74.283\t5383903030667684864\t170.63209248787\t-39.73987964906\t20.611155\tNOT_AVAILABLE\t   1.2509\t   -4.219\t   -2.389",
+    "69.833\t5383903030667686400\t170.62906006808\t-39.73702331061\t20.446793\tNOT_AVAILABLE\t   1.4538\t   -4.962\t    3.299",
+    "74.792\t5383903099387172480\t170.61730137743\t-39.72467131560\t19.160814\tNOT_AVAILABLE\t   1.0340\t  -13.593\t    1.825",
+    "73.264\t5383903103680651392\t170.61751232451\t-39.72148314763\t18.776596\tNOT_AVAILABLE\t   0.2009\t   -6.961\t    0.504",
+    "69.442\t5383903103680651520\t170.61889276436\t-39.72130482980\t19.678955\tNOT_AVAILABLE\t   0.3871\t  -15.467\t    9.484",
+    "45.656\t5383903133746907776\t170.63020896804\t-39.72836400122\t17.786774\tNOT_AVAILABLE\t   0.6663\t   -1.020\t    4.485",
+    "19.770\t5383903133746908288\t170.64519862297\t-39.72678779943\t20.448097\tNOT_AVAILABLE\t   0.6635\t  -11.006\t    5.052"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=170.643971+-39.721378&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "bdecda8de5b6c90101e651961523ff0004d6be94180098de06bec19a3eebd512",
+   "count": 0,
+   "preview": []
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=170.643971+-39.721378&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "94a7a5444df4b4fd88c7015bca8da666e36e511155ff94ccadbacbff8022b5d1",
+   "count": 0,
+   "preview": []
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=170.643971+-39.721378&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "bcf6f4c3af3fe0af0bdaecd5644f9300fb8cccd599dd332377aac22eb6682a83",
+   "count": 0,
+   "preview": []
   },
   "GraceDB": {
    "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1299077948+..+1299293948",
@@ -30,7 +52,13 @@
   },
   "ZTF": {
    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+170.643971+-39.721378+0.016667&TIME=59271.625+59296.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+170.643971+-39.721378+0.016667&TIME=59271.625+59296.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
   }
  },
  "state": "awaiting review",

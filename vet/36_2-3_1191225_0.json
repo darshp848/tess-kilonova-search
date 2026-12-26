@@ -4,19 +4,46 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=163.015533+-37.658356&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "a3b9cad7a92107cde5712b0ce489c9ae386a76d0c0a7c9be23001d3d66c20de4",
+   "count": 25,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "62.766\t5394861386320451200\t163.01251032130\t-37.67562603073\t20.645353\tNOT_AVAILABLE\t  -1.9642\t  -11.277\t   -3.031",
+    "67.602\t5394861386321555328\t163.01568902359\t-37.67713383963\t17.281527\tNOT_AVAILABLE\t   1.3515\t  -11.593\t    2.854",
+    "62.831\t5394861386321555584\t163.01942722669\t-37.67553459967\t19.123740\tNOT_AVAILABLE\t   0.1081\t   -4.086\t   -2.206",
+    "66.293\t5394861416385365120\t163.03259371713\t-37.67087417195\t20.564020\tNOT_AVAILABLE\t   0.5754\t  -18.346\t   -0.446",
+    "39.098\t5394861489400773248\t163.02906028780\t-37.65654901814\t17.595448\tNOT_AVAILABLE\t   0.1071\t   -2.549\t   -1.922",
+    "47.787\t5394861489400910976\t163.03057888826\t-37.66421539303\t19.902033\tNOT_AVAILABLE\t   0.7486\t    0.263\t   -2.978",
+    "69.627\t5394861519464600832\t163.03981712944\t-37.65624333665\t17.628706\tNOT_AVAILABLE\t   0.1530\t    0.538\t   -2.802",
+    "69.257\t5394861523760512128\t163.03901205446\t-37.65339780660\t15.129870\tVARIABLE     \t   1.7956\t  -11.408\t   -3.196",
+    "70.016\t5394861523760512256\t163.03902052050\t-37.65265659608\t15.820291\tNOT_AVAILABLE\t   1.7520\t  -11.245\t   -3.303",
+    "66.336\t5394873098696409472\t162.99938341561\t-37.67162686243\t18.771057\tNOT_AVAILABLE\t   0.4913\t   -4.458\t    3.099"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=163.015533+-37.658356&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "bc82da4cccb3804e031e16683b620ed818887905e4b284c5bbcb7ccfab60cec9",
+   "count": 1,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "69.45\tGaia DR3 5394861523760512128  \tROT                           \t                   \t163.03908\t-37.65338"
+   ]
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=163.015533+-37.658356&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "a13a8fac22e17290ac5c30b098282fb47dd3add8ea8351325808bb30e7268535",
+   "count": 0,
+   "preview": []
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=163.015533+-37.658356&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "de0e3e88fe5373c143c74b0f2f4ed60f8c213e9dcf368c5a94411921319823c9",
+   "count": 0,
+   "preview": []
   },
   "GraceDB": {
    "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300136348+..+1300352348",
