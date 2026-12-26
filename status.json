@@ -1,12 +1,15 @@
 {
-  "phase": "Inventory and protocol preparation",
+  "phase": "Calibration and footprint inventory",
   "fields_processed": 0,
   "checks": [
     "GLADE+ OK",
     "Hydra I development S36 C2 CCD4 3467 usable cadences"
   ],
-  "errors": [],
-  "invocation": ".venv/bin/python preflight.py",
-  "next": "Freeze protocol, inventory public releases and calibrate",
-  "utc": "2026-12-26T06:01:20+00:00"
+  "errors": [
+    "CDS ReadMe unavailable, used Harvard schema",
+    "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
+  ],
+  "invocation": ".venv/bin/python archive.py",
+  "next": "Verify SN and project 239153 catalog rows after deduplication",
+  "utc": "2026-12-26T06:04:16+00:00"
 }
