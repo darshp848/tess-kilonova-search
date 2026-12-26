@@ -1,6 +1,6 @@
 {
-  "phase": "Staging sector 34 detector 4-2",
-  "fields_processed": 22448,
+  "phase": "Sector 34 detector 4-2 analyzed",
+  "fields_processed": 22934,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-26T17:59:32+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T18:04:54+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,29 +22,27 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 22444,
-    "edge": 322,
+    "searched": 22930,
+    "edge": 330,
     "coverage": 0,
     "development": 0,
-    "positive": 26,
-    "reverse": 129,
-    "negative": 31,
-    "displaced": 41,
-    "trials": 18611181,
-    "reverse_trials": 18611181
+    "positive": 27,
+    "reverse": 132,
+    "negative": 32,
+    "displaced": 43,
+    "trials": 19017963,
+    "reverse_trials": 19017963
   },
-  "detectors_complete": 32,
+  "detectors_complete": 33,
   "staged_frames": {
     "35_2-2": 0,
     "35_2-3": 143,
     "35_3-4": 0,
-    "35_2-4": 125,
     "35_1-1": 0,
     "35_4-3": 0,
     "35_3-2": 0,
     "35_2-1": 0,
-    "35_3-3": 0,
-    "34_4-2": 127
+    "35_3-3": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 27, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/052/2-3/tess2021052125907-s0035-2-3-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
@@ -77,10 +75,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 26,
+    "bulk_events": 27,
     "with_assessment": 26,
-    "ztf_responses": 13,
-    "ztf_unresolved": 13
+    "ztf_responses": 17,
+    "ztf_unresolved": 10
   },
   "completed_sectors": [
     33
