@@ -12,7 +12,7 @@
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T10:48:54+00:00",
+  "utc": "2026-12-26T10:50:04+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -37,6 +37,7 @@
   "staged_frames": {
     "33_3-1": 0,
     "34_4-3": 0,
+    "34_2-4": 0,
     "33_1-1": 0,
     "33_3-3": 0,
     "33_3-4": 0,
@@ -45,7 +46,7 @@
     "33_1-2": 35,
     "34_3-1": 0
   },
-  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/3-1/tess2021014055909-s0034-3-1-0204-s_ffic.fits\n\n",
+  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/2-4/tess2021014055909-s0034-2-4-0204-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Two final 2-2 triggers rejected with uncertainty. 4-4 GLADE+ 8901961 lead 81.65 arcsec off host, vetting at measured position and checking recurrence.",
   "provisional_1_4": {
