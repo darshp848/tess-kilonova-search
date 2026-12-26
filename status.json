@@ -1,6 +1,6 @@
 {
-  "phase": "Review S34 detector-wide peaks and Fermi coincidence",
-  "fields_processed": 11734,
+  "phase": "Sector 34 detector 3-1 analyzed",
+  "fields_processed": 12095,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Advance S34 3-1 and retry unfinished S33 3-3",
-  "utc": "2026-12-26T12:56:35+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T13:00:49+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 11730,
-    "edge": 178,
+    "searched": 12091,
+    "edge": 187,
     "coverage": 0,
     "development": 0,
     "positive": 6,
-    "reverse": 49,
+    "reverse": 52,
     "negative": 11,
     "displaced": 14,
-    "trials": 9896265,
-    "reverse_trials": 9896265
+    "trials": 10198422,
+    "reverse_trials": 10198422
   },
-  "detectors_complete": 16,
+  "detectors_complete": 17,
   "staged_frames": {
     "34_2-2": 0,
     "34_2-1": 0,
@@ -42,8 +42,7 @@
     "34_3-4": 0,
     "33_3-3": 98,
     "34_1-2": 0,
-    "34_4-1": 0,
-    "34_3-1": 135
+    "34_4-1": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/1-2/tess2021014055909-s0034-1-2-0204-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
