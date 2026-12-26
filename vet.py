@@ -45,6 +45,10 @@ def inspect_event(p,j):
         try:result=query(name,u)
         except Exception as ex:result=dict(unavailable=str(ex)[:300])
         m['checks'][name]=dict(url=u,**result)
+        if file.exists():
+            current=json.loads(file.read_text())
+            for field in ("state","assessment"):
+                if field in current:m[field]=current[field]
         atomic(file,json.dumps(m,indent=1))
     print(utc(),file,flush=True)
 if __name__=='__main__':

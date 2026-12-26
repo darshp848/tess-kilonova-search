@@ -24,7 +24,14 @@
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=107.684546+-38.849384&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "1a179d022877f7ac1ea942da88d327323598ae06407348ebc7f8f27880f283b6",
+   "count": 1,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "29.84\tGaia DR3 5565072039775496832  \tDSCT|GDOR|SXPHE               \t                   \t107.67391\t-38.84902"
+   ]
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=107.684546+-38.849384&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
@@ -64,7 +71,7 @@
    "ids": []
   }
  },
- "state": "awaiting review",
+ "state": "Rejected, recurring variable consistent with AGN AT20G J071043-385037",
  "temporal": {
   "grb": [
    {
@@ -103,5 +110,6 @@
   "swift_missing_times": 8,
   "gwtc": []
  },
- "uncorrected_absolute_mag": -19.359136007585363
+ "uncorrected_absolute_mag": -19.359136007585363,
+ "assessment": "8320903.html"
 }
