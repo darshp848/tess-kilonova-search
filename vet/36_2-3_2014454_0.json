@@ -28,6 +28,16 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459293.875&-ra=176.484&-dec=-33.32114&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "f0ab9a9679cca2350eea50ffc9f8f11de74a582c256a963ed8e6751cd4845a29",
    "preview": "# Flag: 1\n# Ticket: 188567105735191310\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n - | 2015 AE19 | 11 46 16.8797 | -33 17 2.427 | MB>Middle | 21.6 | 0.041 | 292.136 \n - | 2007 YQ33 | 11 45 27.9312 | -33 19 8.941 | MB>Outer | 21.7 | 0.152 | 353.899\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+176.484+-33.32114+0.016667&TIME=59283.375+59308.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
   }
  },
  "state": "awaiting review",
