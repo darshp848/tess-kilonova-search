@@ -25,7 +25,8 @@ def checkpoint(phase,work):
             publish(phase,work,cmd)
             return time.monotonic()
         except Exception:traceback.print_exc()
-    raise RuntimeError('push failed, inspect logs')
+    print(utc(),"Remote unavailable, local checkpoint retained for retry",flush=True)
+    return time.monotonic()-240
 def main():
     guard=lock('run')
     P('ledger').mkdir(exist_ok=True)
@@ -69,7 +70,8 @@ def main():
                 last=checkpoint(f'Sector {s} detector {k} analyzed','Review triggers and advance detector queue')
                 attempt.pop(current,None)
                 current=None
-                for p in root.glob('*.fits.npy'):p.unlink()
+                if time.monotonic()-last<60:
+                    for p in root.glob("*.fits.npy"):p.unlink()
                 continue
         elif not active('stage'):
             if shutil.disk_usage('.').free<4000000000:raise RuntimeError('disk reserve')

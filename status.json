@@ -1,42 +1,40 @@
 {
-  "phase": "Staging sector 33 detector 4-3",
-  "fields_processed": 4,
+  "phase": "Sector 33 detector 4-3 analyzed",
+  "fields_processed": 1747,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
   ],
   "errors": [
-    "Archive and Git HTTP 503 interruption, retrying staged ranges",
-    "TNS 403",
-    "CDS 404, Harvard mirror working"
+    "Recovered S33 and Git after HTTP 503, remaining inventories retrying",
+    "TNS HTTP 403",
+    "Strasbourg ReadMe 404, Harvard schema used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-26T07:50:10+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T07:52:15+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 75,
-  "sectors_projected": 74,
-  "projected_visits": 854855,
+  "sectors_indexed": 77,
+  "sectors_projected": 77,
+  "projected_visits": 885447,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 0,
-    "edge": 0,
+    "searched": 1743,
+    "edge": 21,
     "coverage": 0,
     "development": 0,
     "positive": 0,
     "reverse": 0,
-    "negative": 0,
-    "displaced": 0,
-    "trials": 0,
-    "reverse_trials": 0
+    "negative": 3,
+    "displaced": 2,
+    "trials": 1474578,
+    "reverse_trials": 1474578
   },
-  "detectors_complete": 0,
-  "staged_frames": {
-    "33_4-3": 246
-  },
+  "detectors_complete": 1,
+  "staged_frames": {},
   "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n",
   "provisional": {
     "searched": 1743,
@@ -55,5 +53,6 @@
     "sector": 33,
     "det": "4-3",
     "utc": "2026-12-26T06:48:50+00:00"
-  }
+  },
+  "review": "6767975 provisional trigger failed full cadence support test"
 }

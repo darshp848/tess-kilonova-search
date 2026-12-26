@@ -1,0 +1,109 @@
+{
+ "source": "partial/33/4-3/6767975.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=72.279012+-72.495422&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "c8f531b1e26903b0a13abe23ecbd601c5945ee4908a798b7e38a3b7b4f51aacf",
+   "count": 200,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "74.898\t4652999411933900416\t072.29557012606\t-72.51562284736\t20.732283\tNOT_AVAILABLE\t   2.3161\t    1.009\t    0.709",
+    "72.297\t4652999446290680576\t072.31401640528\t-72.51252631013\t18.697361\tNOT_AVAILABLE\t   0.0226\t    2.458\t   -0.109",
+    "69.837\t4652999446290705664\t072.32435390449\t-72.50922333425\t19.449278\tNOT_AVAILABLE\t  -0.1001\t    2.099\t   -0.084",
+    "71.972\t4652999450589610240\t072.31595006498\t-72.51204623560\t18.753748\tNOT_AVAILABLE\t   0.0573\t    2.046\t   -0.015",
+    "67.758\t4652999450589610368\t072.32353100249\t-72.50865381014\t19.820225\tNOT_AVAILABLE\t  -0.0898\t    1.332\t    0.909",
+    "51.739\t4652999450590957056\t072.30846696893\t-72.50674073182\t20.700628\tNOT_AVAILABLE\t  -0.1404\t    2.535\t    0.797",
+    "54.539\t4652999450590960512\t072.30174075420\t-72.50894278136\t20.765999\tNOT_AVAILABLE\t  -0.5424\t    3.452\t   -0.910",
+    "72.106\t4652999450590975616\t072.29694935512\t-72.51471197522\t20.791199\tNOT_AVAILABLE\t         \t         \t",
+    "58.298\t4652999450592828160\t072.30228767234\t-72.51002581134\t21.003958\tNOT_AVAILABLE\t         \t         \t",
+    "63.188\t4652999450599542016\t072.30067368463\t-72.51172134066\t20.871920\tNOT_AVAILABLE\t  -0.8036\t    1.550\t    1.568"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=72.279012+-72.495422&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "8aaf0a7119e62a134c5b9b2388b27e2cd2395b9e4e4a3ed5ef95a63fd537cf7b",
+   "count": 1,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "30.20\tGaia DR3 4653000378303837568  \tDSCT|GDOR|SXPHE               \t                   \t 72.25751\t-72.49008"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=72.279012+-72.495422&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "9f21bdd4872c86c077f3046d9b32b1d466c6b1fe532d16b9dad5cf088d8dce45",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=72.279012+-72.495422&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "817c4f4abfea5189dbd9b9fb4f7bdfc61648fc13911e5d9234d014a00fcb4e59",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459215.625&-ra=72.279012&-dec=-72.495422&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "Empty response cannot establish exclusion"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+72.279012+-72.495422+0.016667&TIME=59205.125+59230.125&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1293332348+..+1293548348",
+   "sha": "2f9a0a969af4990d4df9d2c09fce54932b9ea0f46c24995b9c63e2c528a534b5",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected on full cadence. See 6767975.html",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn201231550",
+    "dt": -0.5737174302848871,
+    "separation_deg": 101.70199082417092,
+    "error": "1.9",
+    "error_unit": "deg",
+    "t90": "21.1845"
+   },
+   {
+    "name": "bn201231447",
+    "dt": -0.6767484812880866,
+    "separation_deg": 104.05866248884394,
+    "error": "9.48",
+    "error_unit": "deg",
+    "t90": "9.984"
+   },
+   {
+    "name": "bn201231622",
+    "dt": -0.5021737732895417,
+    "separation_deg": 117.27503798608205,
+    "error": "17.94",
+    "error_unit": "deg",
+    "t90": "0.256"
+   },
+   {
+    "name": "bn210101620",
+    "dt": 0.4960190237106872,
+    "separation_deg": 130.41645645140989,
+    "error": "4.56",
+    "error_unit": "deg",
+    "t90": "23.2966"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.10118834911666
+}

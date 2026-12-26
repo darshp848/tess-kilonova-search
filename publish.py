@@ -14,9 +14,13 @@ def publish(phase,next_work,cmd):
     stats["bulk"]={key:sum(x[key] for x in done) for key in ["searched","edge","coverage","development","positive","reverse","negative","displaced","trials","reverse_trials"]}
     stats["detectors_complete"]=len(done)
     stats["staged_frames"]={p.name:len(list(p.glob("*.fits.json"))) for p in P("cache").glob("*_*") if p.is_dir() and not (p/"ready").exists()}
+    from validation import summarize
+    summarize()
+    if done:stats["provisional"]="Superseded by complete ranges for detector 33 4-3" if P("ledger/33/4-3/done.json").exists() else json.loads(P("partial/33/4-3/provisional.json").read_text())
     stats["error_log"]=P("failures.txt").read_text()[-500:] if P("failures.txt").exists() else ""
     status(phase=phase,fields_processed=len(initial)+stats['bulk']['searched'],checks=['GLADE+ and S36 preflight passed','SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger'],invocation=cmd,next=next_work,**stats)
     git('add','*.py','aliases.csv','index','initial','sn.json','notes.html','overlap.csv','ledger','batches.csv','progress.html','status.json')
+    git("add","validation.csv","initial_controls.json","vet")
     if P('failures.txt').exists():git('add','failures.txt')
     git('commit','-m',phase+' '+utc())
     git('push','origin','survey')
