@@ -19,16 +19,21 @@ def review(p):
         data=dict(peak=e['t'],after_gap_days=float(e['t']-end),gap_days=float(max(gaps)),nearby_threshold_fields=hits.id.nunique(),controls_within_half_day=control.id.to_list(),local_extrema=[float(patch.min()),float(patch.max())],center=float(image[8,8]),centroids=f['evidence'][j]['centroids'],temporal=nearby(f['ra'],f['dec'],e['t']),repeats=[int(q.stem) for q in P('index').glob('*.fields') if re.search(r'^'+p.stem+',',q.read_text(),re.M)])
         atomic(out,json.dumps(data,indent=1))
         print(utc(),key,data,flush=True)
-def checks(p):
+def dense_check(p):
     f=json.loads(p.read_text())
-    for j,e in enumerate(f['events']):
-        inspect_event(p,j)
     file=P('vet')/(p.parent.parent.name+'_'+p.parent.name+'_'+p.stem+'_dense.json')
     if not file.exists():
         t,a,xy,m=read(f['ra'],f['dec'],int(p.parent.parent.name))
         r,d,u,b=score(t,a)
         m.update(results=r,bins=u.tolist(),apertures=b.tolist())
         atomic(file,json.dumps(m))
+def catalog_check(p):
+    f=json.loads(p.read_text())
+    for j,e in enumerate(f['events']):
+        inspect_event(p,j)
+def checks(p):
+    dense_check(p)
+    catalog_check(p)
 if __name__=='__main__':
     guard=lock('vet')
     for p in P('ledger').glob('*/*/[0-9]*.json'):

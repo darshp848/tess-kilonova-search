@@ -22,8 +22,8 @@ if __name__=='__main__':
                 render(p)
             if unresolved(p):pending.append(p)
         if not pending:break
-        for p in pending:
-            try:
-                checks(p)
-            except Exception:traceback.print_exc()
+        for action in (dense_check,catalog_check):
+            for p in pending:
+                try:action(p)
+                except Exception:traceback.print_exc()
         if any(unresolved(p) for p in pending):time.sleep(300)

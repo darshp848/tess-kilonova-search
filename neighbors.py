@@ -7,7 +7,7 @@ def neighbors(p):
     if not P(f"vet/{key}_0.json").exists():return
     cat=json.loads(P(f'vet/{key}_0.json').read_text())['checks']
     path=P(f"cache/{s}_{f['ra']}_{f['dec']}_21.zip")
-    if not path.exists():return
+    if not path.exists() or any(key not in cat or 'sha' not in cat[key] for key in ('VSX','Gaia')):return
     out=[]
     with fits.open(path) as h:
         w=WCS(h[2].header)
