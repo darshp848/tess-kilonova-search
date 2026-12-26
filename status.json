@@ -1,6 +1,6 @@
 {
-  "phase": "Staging sector 33 detector 2-2",
-  "fields_processed": 1747,
+  "phase": "Sector 33 detector 2-2 analyzed",
+  "fields_processed": 2748,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,31 +11,30 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-26T08:10:05+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T08:13:50+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 87,
-  "sectors_projected": 83,
-  "projected_visits": 953293,
+  "sectors_indexed": 90,
+  "sectors_projected": 90,
+  "projected_visits": 1037416,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 1743,
-    "edge": 21,
+    "searched": 2744,
+    "edge": 30,
     "coverage": 0,
     "development": 0,
-    "positive": 0,
-    "reverse": 0,
-    "negative": 3,
-    "displaced": 2,
-    "trials": 1474578,
-    "reverse_trials": 1474578
+    "positive": 2,
+    "reverse": 1,
+    "negative": 6,
+    "displaced": 4,
+    "trials": 2321424,
+    "reverse_trials": 2321424
   },
-  "detectors_complete": 1,
+  "detectors_complete": 2,
   "staged_frames": {
-    "33_2-2": 176,
     "33_1-4": 274
   },
   "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/011/1-4/tess2021011125909-s0033-1-4-0203-s_ffic.fits\n\n",
