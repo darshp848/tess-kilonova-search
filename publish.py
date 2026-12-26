@@ -14,6 +14,8 @@ def publish(phase,next_work,cmd):
     stats["bulk"]={key:sum(x[key] for x in done) for key in ["searched","edge","coverage","development","positive","reverse","negative","displaced","trials","reverse_trials"]}
     stats["detectors_complete"]=len(done)
     stats["staged_frames"]={p.name:len(list(p.glob("*.fits.json"))) for p in P("cache").glob("*_*") if p.is_dir() and not (p/"ready").exists()}
+    from vet_status import collect
+    stats["followup"]=collect()
     from validation import summarize
     summarize()
     if done:stats["provisional"]="Superseded by complete ranges for detector 33 4-3" if P("ledger/33/4-3/done.json").exists() else json.loads(P("partial/33/4-3/provisional.json").read_text())

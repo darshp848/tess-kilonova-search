@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Staging sector 34 detector 4-2",
   "fields_processed": 22448,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T17:58:03+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T17:59:32+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -38,7 +38,7 @@
     "35_2-2": 0,
     "35_2-3": 143,
     "35_3-4": 0,
-    "35_2-4": 35,
+    "35_2-4": 125,
     "35_1-1": 0,
     "35_4-3": 0,
     "35_3-2": 0,
@@ -76,7 +76,12 @@
     "checksum": "1bc91b47c4b7f929af458a6efcbb897d995a2e417fc588580a71cc88ab4a1bfa",
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
-  "followup": "OPENBLAS_NUM_THREADS=1 .venv/bin/python -u source_check.py >>scratch/source.log 2>&1",
+  "followup": {
+    "bulk_events": 26,
+    "with_assessment": 26,
+    "ztf_responses": 13,
+    "ztf_unresolved": 13
+  },
   "completed_sectors": [
     33
   ]

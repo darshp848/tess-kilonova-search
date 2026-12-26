@@ -48,6 +48,7 @@ body{{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;
 <section>{table(['Sector','Camera–CCD','Searched','Edge','Positive','Negative','Reverse','Offset'],[[r[k] for k in ['sector','det','searched','edge','positive','negative','reverse','displaced']] for r in batch[:8]])}</section>
 <p><a href="batches.csv">All batches</a> · <a href="ledger/">Field and trigger ledgers</a></p>
 <h2>Candidate review</h2><p>{esc(s.get('review','Pending'))}</p>
+<p><a href="vet/checks.csv">Bulk review ledger</a> · Catalog counts refer to the query cone. Missing responses and empty queries provide no photometric limit.</p>
 <details><summary>Review records including provisional scans</summary><ul>{''.join(verdicts)}</ul></details>
 <h2>Pixel injection tests</h2>
 <section>{table(['Sampling','Shape','Recovered','Wilson 95%'],controls)}</section>
