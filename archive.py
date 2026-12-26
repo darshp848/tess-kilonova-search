@@ -15,10 +15,13 @@ def connection_slot(url):
             except BlockingIOError:pass
         time.sleep(.2)
 def get(url,limit=50000000,span=None):
-    for i in range(4):
+    # Slow queries should not hold the whole catalog queue through four timeouts.
+    irsa=url.startswith('https://irsa.ipac.caltech.edu/cgi-bin/ZTF/')
+    attempts=1 if irsa else 4
+    for i in range(attempts):
         delay=5*3**i
         try:
-            with connection_slot(url), requests.get(url,headers={'Range':f'bytes=0-{span-1}'} if span else {},timeout=(15,120),stream=True) as r:
+            with connection_slot(url), requests.get(url,headers={'Range':f'bytes=0-{span-1}'} if span else {},timeout=(15,300 if irsa else 120),stream=True) as r:
                 a=r.headers.get('Retry-After')
                 if a:delay=max(delay,int(a) if a.isdigit() else email.utils.parsedate_to_datetime(a).timestamp()-time.time())
                 r.raise_for_status()
@@ -30,7 +33,9 @@ def get(url,limit=50000000,span=None):
                 return bytes(b)
         except Exception as e:
             print(utc(),url,repr(e),flush=True)
-            if i==3:raise
+            if i==attempts-1:
+                if irsa and delay>5:time.sleep(delay)
+                raise
             time.sleep(delay)
 def save(p,b):
     t=P(str(p)+'.part')

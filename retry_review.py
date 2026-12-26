@@ -17,6 +17,7 @@ def unresolved(p):
     return False
 if __name__=='__main__':
     guard=lock('vet')
+    last_ztf={}
     while True:
         pending=[]
         for p in sorted(P('ledger').glob('*/*/[0-9]*.json')):
@@ -27,7 +28,9 @@ if __name__=='__main__':
             if unresolved(p):pending.append(p)
         if not pending:break
         for group in [None,*groups]:
-            for p in pending:
+            queue=sorted(pending,key=lambda p:last_ztf.get(p,0)) if group=={'ZTF'} else pending
+            for p in queue:
+                if group=={'ZTF'}:last_ztf[p]=time.monotonic()
                 try:
                     if group is None:dense_check(p)
                     else:catalog_check(p,group)

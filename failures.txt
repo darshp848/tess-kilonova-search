@@ -1015,3 +1015,13 @@ requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: ht
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/039/3-3/tess2021039085908-s0034-3-3-0204-s_ffic.fits
 
+2026-12-26T16:20:38+00:00 34 4-2 pendencies/python/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tess-kilonova-search/archive.py", line 24, in get
+    with connection_slot(url), requests.get(url,headers={'Range':f'bytes=0-{span-1}'} if span else {},timeout=(15,300 if irsa else 120),stream=True) as r:
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/024/4-2/tess2021024185908-s0034-4-2-0204-s_ffic.fits
+
