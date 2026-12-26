@@ -1,0 +1,90 @@
+{
+ "source": "ledger/34/4-3/6785231.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=72.142564+-64.767510&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "001fa9306ee8f1fa761566ccfdf072810b5cfca64d01e7d3661b8b4c7f1a4ff6",
+   "count": 44,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "68.473\t4663154604403112704\t072.16340068671\t-64.78433034925\t18.607555\tNOT_AVAILABLE\t  -0.0936\t    1.965\t   -0.322",
+    "58.807\t4663154604403117568\t072.13242670340\t-64.78326351460\t19.851920\tNOT_AVAILABLE\t  -0.5372\t    1.767\t    1.546",
+    "37.898\t4663154608703116032\t072.13575589601\t-64.77762934033\t12.889302\tNOT_AVAILABLE\t   1.3086\t    3.796\t    8.267",
+    "55.297\t4663154673122607360\t072.11523144621\t-64.77752147754\t19.816336\tNOT_AVAILABLE\t  -0.3377\t    1.993\t   -0.400",
+    "60.500\t4663154673122613888\t072.10681322683\t-64.77459670725\t20.964722\tNOT_AVAILABLE\t         \t         \t",
+    "65.218\t4663154673122629248\t072.10007635456\t-64.76713516172\t18.396315\tNOT_AVAILABLE\t   2.2734\t   20.188\t   53.856",
+    "46.239\t4663154673128744320\t072.11384820265\t-64.77140135685\t20.829090\tNOT_AVAILABLE\t   2.0250\t    2.377\t    0.320",
+    "54.133\t4663154677419692160\t072.10741999032\t-64.76880281692\t21.184310\tNOT_AVAILABLE\t         \t         \t",
+    "69.817\t4663154677422602752\t072.09907878611\t-64.76181748234\t19.531546\tNOT_AVAILABLE\t   0.1214\t    2.050\t    0.131",
+    "74.545\t4663154776201815296\t072.18457452818\t-64.77791078690\t20.577288\tNOT_AVAILABLE\t  -0.0415\t    0.933\t   -0.641"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=72.142564+-64.767510&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "127824b67bc1f4d699ae4c45da7f3b4234784057965989d6c7ce60a285a87e5d",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=72.142564+-64.767510&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "e0763057fc4b7ecb8a4e67d46145ba89158e121049754055dc40128145f6df47",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=72.142564+-64.767510&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "e627c7dc3b4b787214e251a5e09b643dc1fcc7458de9c5de641f06a663e2068e",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459242.375&-ra=72.142564&-dec=-64.76751&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "bc1f479d898e059210136992416308239d09801cc79e7158df99a968d90309a9",
+   "preview": "# Flag: -1\n# Ticket: 188564346985801402\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459242.375 not spanned by SkyBoT database\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+72.142564+-64.76751+0.016667&TIME=59231.875+59256.875&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295643548+..+1295859548",
+   "sha": "38b28b97d1bdc19431c84b61ddda708724ff6385b0664b2957e7b6dd3ff0e876",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected, likely scattered light and detector background residual",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.4574644174281275,
+    "separation_deg": 3.226039887599044,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.6059467054292327,
+    "separation_deg": 98.21840956554725,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.42019901953187,
+ "assessment": "34_4-3.html"
+}

@@ -5,11 +5,20 @@ def lock(name):
     fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
     return f
 def sha(b):return hashlib.sha256(b).hexdigest()
+def connection_slot(url):
+    from urllib.parse import urlparse
+    host=urlparse(url).hostname
+    key="tess" if host in ("stpubdata.s3.amazonaws.com","mast.stsci.edu","archive.stsci.edu") else host
+    while True:
+        for i in range(2):
+            try:return lock(f"fetch-{key}-{i}")
+            except BlockingIOError:pass
+        time.sleep(.2)
 def get(url,limit=50000000,span=None):
     for i in range(4):
         delay=5*3**i
         try:
-            with requests.get(url,headers={'Range':f'bytes=0-{span-1}'} if span else {},timeout=(15,120),stream=True) as r:
+            with connection_slot(url), requests.get(url,headers={'Range':f'bytes=0-{span-1}'} if span else {},timeout=(15,120),stream=True) as r:
                 a=r.headers.get('Retry-After')
                 if a:delay=max(delay,int(a) if a.isdigit() else email.utils.parsedate_to_datetime(a).timestamp()-time.time())
                 r.raise_for_status()
