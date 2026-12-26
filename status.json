@@ -12,7 +12,7 @@
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T08:29:51+00:00",
+  "utc": "2026-12-26T08:31:01+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 90,
   "sectors_projected": 90,
@@ -39,9 +39,10 @@
     "33_2-3": 0,
     "33_2-4": 0,
     "33_3-2": 107,
-    "33_1-4": 274
+    "33_1-4": 274,
+    "33_4-4": 0
   },
-  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/353/2-4/tess2020353052910-s0033-2-4-0203-s_ffic.fits\n\n",
+  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/353/4-4/tess2020353052910-s0033-4-4-0203-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "6767975 provisional trigger failed full cadence support test"
 }
