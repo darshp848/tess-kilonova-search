@@ -6,13 +6,13 @@
     &quot;SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger&quot;
   ],
   &quot;errors&quot;: [
-    &quot;HTTP 503 for S33, S93, TESSCut and direct Git since 07:58:56 UTC&quot;,
-    &quot;TNS HTTP 403&quot;,
+    &quot;Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt&quot;,
+    &quot;TNS 403&quot;,
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
   &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T09:01:02+00:00&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T09:02:32+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 105,
   &quot;sectors_projected&quot;: 99,
@@ -47,6 +47,24 @@
   },
   &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/361/4-2/tess2020361005909-s0033-4-2-0203-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
-  &quot;review&quot;: &quot;6767975 provisional trigger failed full cadence support test&quot;
+  &quot;review&quot;: &quot;6767975 rejected on full cadence. 8067433 and 8218531 have simultaneous peaks and mixed-sign residuals, under review.&quot;,
+  &quot;provisional_1_4&quot;: {
+    &quot;searched&quot;: 297,
+    &quot;edge&quot;: 5,
+    &quot;coverage&quot;: 0,
+    &quot;development&quot;: 0,
+    &quot;initial&quot;: 1,
+    &quot;positive&quot;: 0,
+    &quot;negative&quot;: 1,
+    &quot;reverse&quot;: 5,
+    &quot;displaced&quot;: 0,
+    &quot;trials&quot;: 229878,
+    &quot;reverse_trials&quot;: 229878,
+    &quot;frames&quot;: 274,
+    &quot;good_frames&quot;: 269,
+    &quot;sector&quot;: 33,
+    &quot;det&quot;: &quot;1-4&quot;,
+    &quot;utc&quot;: &quot;2026-12-26T08:00:07+00:00&quot;
+  }
 }
 </pre>

@@ -6,13 +6,13 @@
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
   ],
   "errors": [
-    "HTTP 503 for S33, S93, TESSCut and direct Git since 07:58:56 UTC",
-    "TNS HTTP 403",
+    "Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt",
+    "TNS 403",
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T09:01:02+00:00",
+  "utc": "2026-12-26T09:02:32+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 105,
   "sectors_projected": 99,
@@ -47,5 +47,23 @@
   },
   "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/361/4-2/tess2020361005909-s0033-4-2-0203-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "6767975 provisional trigger failed full cadence support test"
+  "review": "6767975 rejected on full cadence. 8067433 and 8218531 have simultaneous peaks and mixed-sign residuals, under review.",
+  "provisional_1_4": {
+    "searched": 297,
+    "edge": 5,
+    "coverage": 0,
+    "development": 0,
+    "initial": 1,
+    "positive": 0,
+    "negative": 1,
+    "reverse": 5,
+    "displaced": 0,
+    "trials": 229878,
+    "reverse_trials": 229878,
+    "frames": 274,
+    "good_frames": 269,
+    "sector": 33,
+    "det": "1-4",
+    "utc": "2026-12-26T08:00:07+00:00"
+  }
 }

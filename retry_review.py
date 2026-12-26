@@ -1,0 +1,29 @@
+from review import *
+import traceback
+from dossier import render
+def unresolved(p):
+    f=json.loads(p.read_text())
+    prefix=f'{p.parent.parent.name}_{p.parent.name}_{p.stem}'
+    if not P(f'vet/{prefix}_dense.json').exists():return True
+    for j in range(len(f['events'])):
+        path=P(f'vet/{prefix}_{j}.json')
+        if not path.exists():return True
+        m=json.loads(path.read_text())
+        if any(k!='SkyBoT' and 'unavailable' in v for k,v in m['checks'].items()):return True
+    return False
+if __name__=='__main__':
+    guard=lock('vet')
+    while True:
+        pending=[]
+        for p in sorted(P('ledger').glob('*/*/[0-9]*.json')):
+            if not (p.parent/'done.json').exists():continue
+            if not P(f'vet/{p.parent.parent.name}_{p.parent.name}_{p.stem}_0.html').exists():
+                review(p)
+                render(p)
+            if unresolved(p):pending.append(p)
+        if not pending:break
+        for p in pending:
+            try:
+                checks(p)
+            except Exception:traceback.print_exc()
+        if any(unresolved(p) for p in pending):time.sleep(300)
