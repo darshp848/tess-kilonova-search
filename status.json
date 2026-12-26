@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 33 detector 1-4 analyzed",
+  "phase": "Reviewed both 2-2 triggers, staging 2-4 and projecting remaining sectors",
   "fields_processed": 3481,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,12 +11,12 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T09:07:09+00:00",
+  "next": "Recover missing ranges, check repeats and freeze all projections",
+  "utc": "2026-12-26T09:08:13+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 108,
-  "sectors_projected": 107,
-  "projected_visits": 1230761,
+  "sectors_projected": 108,
+  "projected_visits": 1240233,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
@@ -37,7 +37,7 @@
   "staged_frames": {
     "33_4-2": 94,
     "33_2-3": 0,
-    "33_2-4": 0,
+    "33_2-4": 24,
     "33_1-1": 0,
     "33_3-4": 0,
     "33_2-1": 0,
@@ -46,7 +46,7 @@
   },
   "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/353/2-3/tess2020353052910-s0033-2-3-0203-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "6767975 rejected on full cadence. 8067433 and 8218531 have simultaneous peaks and mixed-sign residuals, under review.",
+  "review": "Three reviewed, including one provisional. Both 2-2 leads rejected, repeat-sector checks pending. See vet/33_2-2.html.",
   "provisional_1_4": {
     "searched": 297,
     "edge": 5,

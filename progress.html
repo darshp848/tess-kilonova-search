@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Sector 33 detector 1-4 analyzed&quot;,
+  &quot;phase&quot;: &quot;Reviewed both 2-2 triggers, staging 2-4 and projecting remaining sectors&quot;,
   &quot;fields_processed&quot;: 3481,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -11,12 +11,12 @@
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Review triggers and advance detector queue&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T09:07:09+00:00&quot;,
+  &quot;next&quot;: &quot;Recover missing ranges, check repeats and freeze all projections&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T09:08:13+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 108,
-  &quot;sectors_projected&quot;: 107,
-  &quot;projected_visits&quot;: 1230761,
+  &quot;sectors_projected&quot;: 108,
+  &quot;projected_visits&quot;: 1240233,
   &quot;hosts&quot;: 235067,
   &quot;initial_fast_hits&quot;: 18,
   &quot;initial_fast_injected&quot;: 96,
@@ -37,7 +37,7 @@
   &quot;staged_frames&quot;: {
     &quot;33_4-2&quot;: 94,
     &quot;33_2-3&quot;: 0,
-    &quot;33_2-4&quot;: 0,
+    &quot;33_2-4&quot;: 24,
     &quot;33_1-1&quot;: 0,
     &quot;33_3-4&quot;: 0,
     &quot;33_2-1&quot;: 0,
@@ -46,7 +46,7 @@
   },
   &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/353/2-3/tess2020353052910-s0033-2-3-0203-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
-  &quot;review&quot;: &quot;6767975 rejected on full cadence. 8067433 and 8218531 have simultaneous peaks and mixed-sign residuals, under review.&quot;,
+  &quot;review&quot;: &quot;Three reviewed, including one provisional. Both 2-2 leads rejected, repeat-sector checks pending. See vet/33_2-2.html.&quot;,
   &quot;provisional_1_4&quot;: {
     &quot;searched&quot;: 297,
     &quot;edge&quot;: 5,
