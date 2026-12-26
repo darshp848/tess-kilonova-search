@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 35 detector 1-1 analyzed",
+  "phase": "Staging sector 35 detector 3-3",
   "fields_processed": 25686,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T19:07:19+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T19:14:20+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -42,11 +42,11 @@
     "35_4-3": 129,
     "35_1-4": 0,
     "35_2-1": 0,
-    "35_3-3": 0
+    "35_3-3": 176
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/051/4-3/tess2021051065907-s0035-4-3-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "All 28 bulk peaks assessed. None compelling. All 28 ZTF requests returned responses. Empty results provide no optical limit. Sector 35 acquisition continues.",
+  "review": "Twenty-nine bulk triggers assessed. The latest is a moving foreground source, possibly (176) Iduna. No compelling kilonova.",
   "provisional_1_4": {
     "searched": 297,
     "edge": 5,
@@ -76,9 +76,9 @@
   },
   "followup": {
     "bulk_events": 29,
-    "with_assessment": 28,
-    "ztf_responses": 28,
-    "ztf_unresolved": 1
+    "with_assessment": 29,
+    "ztf_responses": 29,
+    "ztf_unresolved": 0
   },
   "completed_sectors": [
     33,
@@ -110,20 +110,20 @@
       "utc": "2026-12-26T18:56:33+00:00",
       "eligible_again_utc": "2026-12-26T19:26:33+00:00"
     },
-    "previous_verified_push": "b60bcace7b71ec73516114efa30fc18882d502a9",
+    "previous_verified_push": "611a46b65f0b3083bf31e57d2d158dcda53b13fd",
     "last_logged_frame": {
-      "utc": "2026-12-26T19:06:58+00:00",
+      "utc": "2026-12-26T19:13:34+00:00",
       "sector": 35,
-      "det": "1-1",
-      "sample_index": 280
+      "det": "3-3",
+      "sample_index": 170
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-26T19:07:19+00:00",
+      "utc": "2026-12-26T19:14:20+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 35 detector 1-1 analyzed",
+      "activity": "Staging sector 35 detector 3-3",
       "mode": "preparing"
     }
   }
