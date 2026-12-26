@@ -2,6 +2,8 @@ from batch import *
 from publish import publish
 import subprocess,traceback
 from coverage import overlap
+from audit import check_batch
+from manifest import freeze
 cmd='OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1'
 def active(name):
     try:
@@ -36,7 +38,11 @@ def main():
     last=0
     attempt={}
     current=None
+    last_inv=time.monotonic()
     while True:
+        if not active('inventory') and time.monotonic()-last_inv>1800 and len(list(P('index').glob('*.json')))<len(order):
+            last_inv=time.monotonic()
+            start('inventory')
         updated=False
         for s in order:
             if P(f'index/{s}.json').exists() and (not P(f'index/{s}.fields').exists() or not P(f'cache/map{s}.csv.gz').exists()):
@@ -46,6 +52,9 @@ def main():
                 project(s,a)
                 updated=True
         if updated:overlap()
+        if len(list(P('index').glob('*.fields')))==len(order) and not P('manifest.csv').exists():
+            freeze()
+            last=checkpoint('All sector projections frozen','Continue science and resolve any uncovered fields')
         if current is None:
             for s in order:
                 if not P(f'cache/map{s}.csv.gz').exists():continue
@@ -67,6 +76,7 @@ def main():
             if not active('analyze'):
                 print(utc(),'analyzing',current,flush=True)
                 with lock('analyze'):analyze(s,k)
+                check_batch(P(f'ledger/{s}/{k}'))
                 last=checkpoint(f'Sector {s} detector {k} analyzed','Review triggers and advance detector queue')
                 attempt.pop(current,None)
                 current=None
@@ -78,6 +88,9 @@ def main():
             if not P(f'cache/s{s}').exists() and not active('inventory'):listing(s)
             proc=start('stage',s,k)
             while proc.poll() is None:
+                if not active("inventory") and time.monotonic()-last_inv>1800 and len(list(P("index").glob("*.json")))<len(order):
+                    last_inv=time.monotonic()
+                    start("inventory")
                 if time.monotonic()-last>=420:
                     last=checkpoint(f'Staging sector {s} detector {k}','Continue frame checks then analyze')
                 time.sleep(5)

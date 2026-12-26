@@ -20,6 +20,7 @@ def publish(phase,next_work,cmd):
     stats["error_log"]=P("failures.txt").read_text()[-500:] if P("failures.txt").exists() else ""
     status(phase=phase,fields_processed=len(initial)+stats['bulk']['searched'],checks=['GLADE+ and S36 preflight passed','SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger'],invocation=cmd,next=next_work,**stats)
     git('add','*.py','aliases.csv','index','initial','sn.json','notes.html','overlap.csv','ledger','batches.csv','progress.html','status.json')
+    if P("manifest.csv").exists():git("add","manifest.csv","hosts.csv")
     git("add","validation.csv","initial_controls.json","vet")
     if P('failures.txt').exists():git('add','failures.txt')
     git('commit','-m',phase+' '+utc())

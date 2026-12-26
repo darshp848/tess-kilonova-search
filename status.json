@@ -1,5 +1,5 @@
 {
-  "phase": "Streaming S33 camera 1 CCD 4 after full 4-3 review",
+  "phase": "Staging sector 33 detector 1-4",
   "fields_processed": 1747,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,12 +11,12 @@
     "Strasbourg ReadMe 404, Harvard schema used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Finish frame ranges and retry missing release lists",
-  "utc": "2026-12-26T07:52:42+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T07:53:33+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 78,
-  "sectors_projected": 77,
-  "projected_visits": 885447,
+  "sectors_indexed": 79,
+  "sectors_projected": 79,
+  "projected_visits": 907518,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
@@ -35,7 +35,7 @@
   },
   "detectors_complete": 1,
   "staged_frames": {
-    "33_1-4": 15
+    "33_1-4": 50
   },
   "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
