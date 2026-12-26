@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 34 detector 3-4 analyzed",
+  "phase": "Staging 34 2-1 after completing nine trigger reviews",
   "fields_processed": 13678,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T14:06:20+00:00",
+  "next": "Continue sector 34 and inspect new triggers",
+  "utc": "2026-12-26T14:06:37+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -36,7 +36,7 @@
   "detectors_complete": 21,
   "staged_frames": {
     "34_4-4": 0,
-    "34_2-1": 0,
+    "34_2-1": 13,
     "34_1-3": 0,
     "34_3-3": 0,
     "34_2-3": 0,
@@ -46,7 +46,7 @@
   },
   "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 24, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/4-4/tess2021014055909-s0034-4-4-0204-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "Eight of nine bulk triggers reviewed and rejected. Full cadence pending for 1312607.",
+  "review": "All three sector 34 camera 2 CCD 2 triggers rejected after full-cadence and image checks. See the individual records for uncertainties.",
   "provisional_1_4": {
     "searched": 297,
     "edge": 5,
