@@ -11,12 +11,14 @@ def review(p):
     for j,e in enumerate(f['events']):
         key=f'{p.parent.parent.name}_{p.parent.name}_{p.stem}_{j}'
         out=P('vet')/(key+'_diagnostics.json')
-        stamps=np.array(f['evidence'][j]['stamps'])
-        image=(stamps[1]+stamps[2])/2-stamps[0]
+        stamps=f['evidence'][j]['stamps']
+        sides=[a for a in stamps[1:3] if a is not None]
+        image=np.mean(sides,axis=0)-stamps[0]
         patch=image[5:12,5:12]
         hits=events[(abs(events.t.abs()-e['t'])<=.5)]
         control=hits[(hits['mode']!='positive')&(hits.reason=='pass')]
         data=dict(peak=e['t'],after_gap_days=float(e['t']-end),gap_days=float(max(gaps)),nearby_threshold_fields=hits.id.nunique(),controls_within_half_day=control.id.to_list(),local_extrema=[float(patch.min()),float(patch.max())],center=float(image[8,8]),centroids=f['evidence'][j]['centroids'],temporal=nearby(f['ra'],f['dec'],e['t']),repeats=[int(q.stem) for q in P('index').glob('*.fields') if re.search(r'^'+p.stem+',',q.read_text(),re.M)])
+        if len(sides)<2:data["available_peak_stamps"]=len(sides)
         atomic(out,json.dumps(data,indent=1))
         print(utc(),key,data,flush=True)
 def dense_check(p):
