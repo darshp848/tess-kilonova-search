@@ -9,8 +9,8 @@ def main():
     guard=lock('track')
     seen=set()
     job=None
+    pending=False
     while True:
-        pending=False
         for f in sorted(P('ledger').glob('*/*/done.json')):
             if f in seen:continue
             stats=check_batch(f.parent)
@@ -20,7 +20,9 @@ def main():
                 if not P(f'vet/{p.parent.parent.name}_{p.parent.name}_{p.stem}_dense.json').exists():pending=True
             print(stats,flush=True)
             seen.add(f)
-        if pending and not active('vet'):job=start('retry_review')
+        if pending and not active("vet"):
+            job=start("retry_review")
+            pending=False
         if job is not None and job.poll() is not None:
             for path in P('vet').glob('*_[0-9].json'):summarize(path)
             job=None

@@ -25,6 +25,13 @@ def page(s,body):
     total=m.get('detectors',1792)
     batch=sorted(read('batches.csv'),key=lambda x:x['utc'],reverse=True)
     controls=[(r['regime'],r['kind'],r['hits']+'/'+r['N'],f"{100*float(r['low95']):.1f}–{100*float(r['high95']):.1f}%") for r in read('validation.csv') if r['stratum']=='all']
+    verdicts=[]
+    for path in sorted(P('vet').glob('*_[0-9].json'),reverse=True):
+        v=json.loads(path.read_text())
+        key=path.stem
+        link=v.get('assessment',key+'.html')
+        if '6767975' in key:link='6767975.html'
+        verdicts.append(f'<li><a href="vet/{esc(link)}">{esc(key.replace("_"," "))}</a> · {esc(v["state"])}</li>')
     return f"""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nearby galaxies in TESS · survey log</title>
 <style>
@@ -41,7 +48,7 @@ body{{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;
 <section>{table(['Sector','Camera–CCD','Searched','Edge','Positive','Negative','Reverse','Offset'],[[r[k] for k in ['sector','det','searched','edge','positive','negative','reverse','displaced']] for r in batch[:8]])}</section>
 <p><a href="batches.csv">All batches</a> · <a href="ledger/">Field and trigger ledgers</a></p>
 <h2>Candidate review</h2><p>{esc(s.get('review','Pending'))}</p>
-<nav><a href="vet/33_2-2.html">Simultaneous peaks</a><a href="vet/8901961.html">ASASSN-14jd</a><a href="vet/6767975.html">Provisional trigger</a></nav>
+<details><summary>Review records including provisional scans</summary><ul>{''.join(verdicts)}</ul></details>
 <h2>Pixel injection tests</h2>
 <section>{table(['Sampling','Shape','Recovered','Wilson 95%'],controls)}</section>
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>

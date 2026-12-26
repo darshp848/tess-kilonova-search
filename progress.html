@@ -3,9 +3,9 @@
 <style>
 body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;margin:4vw auto;padding:0 20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h2{margin-top:1.65em}header{border-top:5px solid #087971;padding-top:1rem}small,a{color:#00635f}strong{font-variant-numeric:tabular-nums}pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{width:100%;accent-color:#087971}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}td,th{text-align:right;padding:.45em;border-bottom:1px solid #d7dfe4}th:first-child,td:first-child{text-align:left}section{overflow:auto}nav a{display:inline-block;margin-right:1em}code{overflow-wrap:anywhere}summary{cursor:pointer}
 </style>
-<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T13:57:33+00:00</small>
+<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T14:01:24+00:00</small>
 <h1>Fast transients near TESS galaxies</h1>
-<p><strong>Sector 34 detector 2-2 analyzed</strong></p></header>
+<p><strong>Staging 34 3-4 and checking 34 2-2 residuals</strong></p></header>
 <p><strong>13,061</strong> processed detector visits · <strong>20 of 1,792</strong> detector batches complete · <strong>9</strong> bulk triggers before review</p>
 <progress value="20" max="1792"></progress>
 <p>The frozen footprint includes 1,281,792 galaxy-sector pairs. Repeated visits and detector overlaps are counted separately. Counts exclude partial scans. No rate constraint has been established.</p>
@@ -13,16 +13,16 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
 <h2>Most recent batches</h2>
 <section><table><thead><tr><th>Sector</th><th>Camera–CCD</th><th>Searched</th><th>Edge</th><th>Positive</th><th>Negative</th><th>Reverse</th><th>Offset</th></tr></thead><tbody><tr><td>34</td><td>2-2</td><td>382</td><td>8</td><td>3</td><td>1</td><td>4</td><td>2</td></tr><tr><td>33</td><td>3-3</td><td>331</td><td>7</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>34</td><td>2-4</td><td>253</td><td>4</td><td>0</td><td>1</td><td>12</td><td>3</td></tr><tr><td>34</td><td>3-1</td><td>361</td><td>9</td><td>0</td><td>0</td><td>3</td><td>0</td></tr><tr><td>34</td><td>4-3</td><td>1776</td><td>10</td><td>2</td><td>3</td><td>40</td><td>5</td></tr><tr><td>33</td><td>1-3</td><td>451</td><td>7</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>33</td><td>3-1</td><td>1156</td><td>12</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td>33</td><td>4-1</td><td>620</td><td>10</td><td>0</td><td>0</td><td>0</td><td>3</td></tr></tbody></table></section>
 <p><a href="batches.csv">All batches</a> · <a href="ledger/">Field and trigger ledgers</a></p>
-<h2>Candidate review</h2><p>Six scheduled triggers reviewed, no convincing kilonova. See ledger/33/summary.html and vet/34_4-3.html. Other sectors pending.</p>
-<nav><a href="vet/33_2-2.html">Simultaneous peaks</a><a href="vet/8901961.html">ASASSN-14jd</a><a href="vet/6767975.html">Provisional trigger</a></nav>
+<h2>Candidate review</h2><p>Three peaks on sector 34 camera 2 CCD 2 under review. Two coincide with widespread changes after a gap. Checking full cadence and other sectors.</p>
+<details><summary>Review records including provisional scans</summary><ul><li><a href="vet/34_4-3.html">34 4-3 6785231 0</a> · Rejected, likely scattered light and detector background residual</li><li><a href="vet/34_4-3.html">34 4-3 6679013 0</a> · Rejected, likely scattered light and detector background residual</li><li><a href="vet/34_2-2_1311404_0.html">34 2-2 1311404 0</a> · awaiting review</li><li><a href="vet/34_2-2_1275737_0.html">34 2-2 1275737 0</a> · awaiting review</li><li><a href="vet/8901961.html">33 4-4 8901961 0</a> · Rejected, probable ASASSN-14jd dwarf nova outburst</li><li><a href="vet/6767975.html">33 4-3 6767975 0</a> · Rejected on full cadence. See 6767975.html</li><li><a href="vet/8320903.html">33 3-1 8320903 0</a> · Rejected, recurring variable consistent with AGN AT20G J071043-385037</li><li><a href="vet/33_2-2.html">33 2-2 8218531 0</a> · Rejected on full cadence</li><li><a href="vet/33_2-2.html">33 2-2 8067433 0</a> · Rejected as probable image artifact, superposed variability unresolved</li></ul></details>
 <h2>Pixel injection tests</h2>
 <section><table><thead><tr><th>Sampling</th><th>Shape</th><th>Recovered</th><th>Wilson 95%</th></tr></thead><tbody><tr><td>bulk</td><td>fast</td><td>105/480</td><td>18.4–25.8%</td></tr><tr><td>bulk</td><td>flare</td><td>0/80</td><td>0.0–4.6%</td></tr><tr><td>bulk</td><td>slow</td><td>0/80</td><td>0.0–4.6%</td></tr><tr><td>tile</td><td>fast</td><td>18/96</td><td>12.2–27.7%</td></tr><tr><td>tile</td><td>flare</td><td>0/16</td><td>0.0–19.4%</td></tr><tr><td>tile</td><td>slow</td><td>0/16</td><td>0.0–19.4%</td></tr></tbody></table></section>
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
-<h2>Operations</h2><p>Review triggers and advance detector queue</p>
+<h2>Operations</h2><p>Finish dense and repeat-sector checks while advancing the queue</p>
 <p><code>OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
 <p>Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt · TNS 403 · CDS 404, Harvard mirror used</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{
-  &quot;phase&quot;: &quot;Sector 34 detector 2-2 analyzed&quot;,
+  &quot;phase&quot;: &quot;Staging 34 3-4 and checking 34 2-2 residuals&quot;,
   &quot;fields_processed&quot;: 13061,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -34,8 +34,8 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Review triggers and advance detector queue&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T13:57:33+00:00&quot;,
+  &quot;next&quot;: &quot;Finish dense and repeat-sector checks while advancing the queue&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T14:01:24+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -63,14 +63,14 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;34_1-3&quot;: 0,
     &quot;34_3-3&quot;: 0,
     &quot;34_2-3&quot;: 0,
-    &quot;34_3-4&quot;: 0,
+    &quot;34_3-4&quot;: 164,
     &quot;34_3-2&quot;: 0,
     &quot;34_1-2&quot;: 0,
     &quot;34_4-1&quot;: 0
   },
   &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 24, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/4-4/tess2021014055909-s0034-4-4-0204-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
-  &quot;review&quot;: &quot;Six scheduled triggers reviewed, no convincing kilonova. See ledger/33/summary.html and vet/34_4-3.html. Other sectors pending.&quot;,
+  &quot;review&quot;: &quot;Three peaks on sector 34 camera 2 CCD 2 under review. Two coincide with widespread changes after a gap. Checking full cadence and other sectors.&quot;,
   &quot;provisional_1_4&quot;: {
     &quot;searched&quot;: 297,
     &quot;edge&quot;: 5,

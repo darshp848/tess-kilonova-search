@@ -2,7 +2,7 @@ from calibration import *
 from scipy.stats import spearmanr
 def test(p):
     m=json.loads(p.read_text())
-    t,a,xy,meta=read(m['ra'],m['dec'],33)
+    t,a,xy,meta=read(m['ra'],m['dec'],int(p.parent.parent.name))
     diff=correct(a)
     ref=np.median(a,axis=0)
     peak=m['events'][0]['t']
@@ -29,6 +29,7 @@ def test(p):
         return [float(np.median(v[near])-np.median(v[pre])),float(mad(b))]
     data=dict(id=m['id'],star=[int(v)-8 for v in star[::-1]],star_flux=float(ref[star]),host_flux=float(ref[8,8]),pos=[int(v)-8 for v in pos[::-1]],neg=[int(v)-8 for v in neg[::-1]],positive=float(z[pos]),negative=float(z[neg]),rho=float(spearmanr(diff[train][:,pos[0],pos[1]],diff[train][:,neg[0],neg[1]]).statistic),raw=contrast(flux),resid=contrast(resid),delta=z.tolist())
     print({k:v for k,v in data.items() if k!='delta'})
-    atomic(f"vet/{m['id']}_morphology.json",json.dumps(data))
+    prefix='' if p.parent.parent.name=='33' else f'{p.parent.parent.name}_{p.parent.name}_'
+    atomic(f"vet/{prefix}{m['id']}_morphology.json",json.dumps(data))
 if __name__=='__main__':
     for p in P('ledger/33/2-2').glob('[0-9]*.json'):test(p)

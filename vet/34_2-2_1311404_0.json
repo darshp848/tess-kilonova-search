@@ -1,0 +1,71 @@
+{
+ "source": "ledger/34/2-2/1311404.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=118.003029+-27.531559&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "397b795974c590b2efe56ba3fe5a950833da820ab9e05a8d1124794a4fa95efb",
+   "count": 134,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "74.945\t5600778675591686784\t118.00131121242\t-27.55232131851\t19.704134\tNOT_AVAILABLE\t   0.4717\t   -1.468\t    0.432",
+    "73.482\t5600778675591688704\t118.00655497153\t-27.55172995643\t19.384993\tNOT_AVAILABLE\t   0.3035\t   -0.587\t    1.939",
+    "63.896\t5600778675591696000\t118.00690624630\t-27.54897165025\t19.281933\tNOT_AVAILABLE\t   0.2830\t   -1.404\t    2.652",
+    "57.182\t5600778675591700608\t118.00666608651\t-27.54711194036\t20.135933\tNOT_AVAILABLE\t  -0.1650\t   -1.274\t    2.514",
+    "55.574\t5600778679893314176\t117.99959796475\t-27.54669335561\t19.909243\tNOT_AVAILABLE\t   0.3612\t   -2.975\t    6.381",
+    "57.458\t5600778679893314304\t117.99993854120\t-27.54728262731\t20.706362\tNOT_AVAILABLE\t   1.9162\t   -3.006\t   -0.206",
+    "67.221\t5600778679894368640\t118.00058082560\t-27.55010484086\t20.416680\tNOT_AVAILABLE\t   1.1280\t   -9.926\t   11.878",
+    "42.763\t5600778679899652352\t118.00432388080\t-27.54338208792\t16.402493\tNOT_AVAILABLE\t   0.1123\t   -1.473\t    2.193",
+    "51.459\t5600778679899653248\t118.00325533042\t-27.54585182216\t16.586670\tNOT_AVAILABLE\t   0.2290\t   -1.938\t    2.528",
+    "63.498\t5600778679899655936\t117.99759273516\t-27.54852581028\t20.224943\tNOT_AVAILABLE\t  -0.6738\t   -0.959\t    1.227"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=118.003029+-27.531559&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "2a03bb0497898453822ac1e0a58efd51a724d50408cc13496e9c6779d7081b24",
+   "count": 2,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "27.52\tGaia DR3 5600778851698340480  \tROT                           \t                   \t118.00686\t-27.52471",
+    "47.09\tGaia DR3 5600778886058076672  \tE                             \t     1.329910000000\t118.01292\t-27.52185"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=118.003029+-27.531559&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "f8e6e13bf8444ecbccdfddfb82203c28536ef34c08e97481fd3f42cde7a12c16",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=118.003029+-27.531559&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "45ad4fedc92fbbb79c8fee2e4804cf6a8d22eacfbdc3fc7808838ff125caa0bf",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459243.125&-ra=118.003029&-dec=-27.531559&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "c1fd202cbe2826bee0c533a2ed080b98918309122f22c6687eb642cb391c5eaa",
+   "preview": "# Flag: -1\n# Ticket: 188564742228065602\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459243.125 not spanned by SkyBoT database\n"
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210127268",
+    "dt": -1.355946705196402,
+    "separation_deg": 84.83001843513397,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.954474859316083
+}
