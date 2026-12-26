@@ -1,5 +1,5 @@
 {
-  "phase": "Staging sector 33 detector 4-3",
+  "phase": "S33 detector streaming and independent TESSCut cross-check",
   "fields_processed": 4,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -10,12 +10,12 @@
     "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-26T06:09:56+00:00",
+  "next": "Complete staged ranges and validate first detector",
+  "utc": "2026-12-26T06:12:34+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 27,
-  "sectors_projected": 27,
-  "projected_visits": 318400,
+  "sectors_indexed": 41,
+  "sectors_projected": 40,
+  "projected_visits": 461708,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
@@ -34,7 +34,7 @@
   },
   "detectors_complete": 0,
   "staged_frames": {
-    "33_4-3": 108
+    "33_4-3": 198
   },
-  "error_log": ""
+  "error_log": "nce validated using Harvard mirror. Strasbourg ftp ReadMe returned 404.\nTNS SN page and getting-started endpoint returned HTTP 403. AAVSO redirect denied, use VizieR B/vsx. ALeRCE OpenAPI path returned 404, use IRSA light curves. ATLAS forcedphot page returned HTTP 404. ASAS-SN Sky Patrol requires job submission. No jobs requested.\nSkydex, MAST bulk scripts, TESSCut, HEASARC GBM and Swift BAT catalogs read. Swift supplied 8 entries with unavailable times. GWOSC page 14 HTTP 502, retry in gw.py.\n"
 }
