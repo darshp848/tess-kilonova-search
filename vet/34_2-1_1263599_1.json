@@ -44,6 +44,20 @@
    "sha": "e694a194daa74d236d79414781d4c41ae763c549049c10fb184357ce66779d94",
    "count": 0,
    "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459243.125&-ra=114.963142&-dec=-24.701267&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459243.125&-ra=114.963142&-dec=-24.701267&-rs=360&-mime=text&-observer=%40tess&-output=object"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+114.963142+-24.701267+0.016667&TIME=59232.625+59257.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+114.963142+-24.701267+0.016667&TIME=59232.625+59257.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295708348+..+1295924348",
+   "sha": "c2960d28b08031b069f1695623fd0e58d3a4e8cc37743186eed637e7a836146a",
+   "count": 0,
+   "ids": []
   }
  },
  "state": "awaiting review",
