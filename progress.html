@@ -1,6 +1,6 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
-  &quot;fields_processed&quot;: 4157,
+  &quot;phase&quot;: &quot;Sector 33 detector 4-4 analyzed&quot;,
+  &quot;fields_processed&quot;: 4774,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
     &quot;SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger&quot;
@@ -11,8 +11,8 @@
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T09:50:52+00:00&quot;,
+  &quot;next&quot;: &quot;Review triggers and advance detector queue&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T09:56:32+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -22,18 +22,18 @@
   &quot;initial_fast_injected&quot;: 96,
   &quot;initial_triggers&quot;: 0,
   &quot;bulk&quot;: {
-    &quot;searched&quot;: 4153,
-    &quot;edge&quot;: 60,
+    &quot;searched&quot;: 4770,
+    &quot;edge&quot;: 70,
     &quot;coverage&quot;: 0,
     &quot;development&quot;: 0,
-    &quot;positive&quot;: 2,
+    &quot;positive&quot;: 3,
     &quot;reverse&quot;: 4,
     &quot;negative&quot;: 7,
-    &quot;displaced&quot;: 4,
-    &quot;trials&quot;: 3510765,
-    &quot;reverse_trials&quot;: 3510765
+    &quot;displaced&quot;: 5,
+    &quot;trials&quot;: 4032747,
+    &quot;reverse_trials&quot;: 4032747
   },
-  &quot;detectors_complete&quot;: 5,
+  &quot;detectors_complete&quot;: 6,
   &quot;staged_frames&quot;: {
     &quot;33_4-2&quot;: 94,
     &quot;33_3-1&quot;: 0,
@@ -43,8 +43,7 @@
     &quot;33_3-4&quot;: 0,
     &quot;33_2-1&quot;: 0,
     &quot;33_4-1&quot;: 0,
-    &quot;33_1-2&quot;: 0,
-    &quot;33_4-4&quot;: 67
+    &quot;33_1-2&quot;: 0
   },
   &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2020/353/3-3/tess2020353052910-s0033-3-3-0203-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
