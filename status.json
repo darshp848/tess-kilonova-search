@@ -1,5 +1,5 @@
 {
-  "phase": "S33 detector streaming and independent TESSCut cross-check",
+  "phase": "Detector acquisition deferred",
   "fields_processed": 4,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -10,12 +10,12 @@
     "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Complete staged ranges and validate first detector",
-  "utc": "2026-12-26T06:12:34+00:00",
+  "next": "Retry after backoff while processing other detectors",
+  "utc": "2026-12-26T06:15:36+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 41,
-  "sectors_projected": 40,
-  "projected_visits": 461708,
+  "sectors_indexed": 44,
+  "sectors_projected": 44,
+  "projected_visits": 507165,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
@@ -34,7 +34,7 @@
   },
   "detectors_complete": 0,
   "staged_frames": {
-    "33_4-3": 198
+    "33_4-3": 226
   },
-  "error_log": "nce validated using Harvard mirror. Strasbourg ftp ReadMe returned 404.\nTNS SN page and getting-started endpoint returned HTTP 403. AAVSO redirect denied, use VizieR B/vsx. ALeRCE OpenAPI path returned 404, use IRSA light curves. ATLAS forcedphot page returned HTTP 404. ASAS-SN Sky Patrol requires job submission. No jobs requested.\nSkydex, MAST bulk scripts, TESSCut, HEASARC GBM and Swift BAT catalogs read. Swift supplied 8 entries with unavailable times. GWOSC page 14 HTTP 502, retry in gw.py.\n"
+  "error_log": ")\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 15, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n"
 }

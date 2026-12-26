@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;S33 detector streaming and independent TESSCut cross-check&quot;,
+  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
   &quot;fields_processed&quot;: 4,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -10,12 +10,12 @@
     &quot;TNS object HTTP 403, SN coordinates from arXiv 1903.08665&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Complete staged ranges and validate first detector&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T06:12:34+00:00&quot;,
+  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T06:15:36+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
-  &quot;sectors_indexed&quot;: 41,
-  &quot;sectors_projected&quot;: 40,
-  &quot;projected_visits&quot;: 461708,
+  &quot;sectors_indexed&quot;: 44,
+  &quot;sectors_projected&quot;: 44,
+  &quot;projected_visits&quot;: 507165,
   &quot;hosts&quot;: 235067,
   &quot;initial_fast_hits&quot;: 18,
   &quot;initial_fast_injected&quot;: 96,
@@ -34,8 +34,8 @@
   },
   &quot;detectors_complete&quot;: 0,
   &quot;staged_frames&quot;: {
-    &quot;33_4-3&quot;: 198
+    &quot;33_4-3&quot;: 226
   },
-  &quot;error_log&quot;: &quot;nce validated using Harvard mirror. Strasbourg ftp ReadMe returned 404.\nTNS SN page and getting-started endpoint returned HTTP 403. AAVSO redirect denied, use VizieR B/vsx. ALeRCE OpenAPI path returned 404, use IRSA light curves. ATLAS forcedphot page returned HTTP 404. ASAS-SN Sky Patrol requires job submission. No jobs requested.\nSkydex, MAST bulk scripts, TESSCut, HEASARC GBM and Swift BAT catalogs read. Swift supplied 8 entries with unavailable times. GWOSC page 14 HTTP 502, retry in gw.py.\n&quot;
+  &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n&quot;
 }
 </pre>
