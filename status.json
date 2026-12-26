@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Detector queue active",
   "fields_processed": 24874,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -10,9 +10,9 @@
     "TNS 403",
     "CDS 404, Harvard mirror used"
   ],
-  "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T18:58:45+00:00",
+  "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
+  "next": "Continue detector queue",
+  "utc": "2026-12-26T19:00:20+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -42,7 +42,7 @@
     "35_1-1": 0,
     "35_4-3": 129,
     "35_1-4": 0,
-    "35_3-2": 37,
+    "35_3-2": 161,
     "35_2-1": 0,
     "35_3-3": 0
   },
@@ -108,16 +108,25 @@
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
       "sector": 35,
-      "det": "1-2",
-      "utc": "2026-12-26T18:53:07+00:00",
-      "eligible_again_utc": "2026-12-26T19:23:07+00:00"
+      "det": "4-3",
+      "utc": "2026-12-26T18:56:33+00:00",
+      "eligible_again_utc": "2026-12-26T19:26:33+00:00"
     },
-    "previous_verified_push": "b039170a64593ecd0bcb63179198668bc8c27c01",
+    "previous_verified_push": "81c315297452c433785e7a46152667ba2599ce0b",
     "last_logged_frame": {
-      "utc": "2026-12-26T18:25:03+00:00",
+      "utc": "2026-12-26T19:00:20+00:00",
       "sector": 35,
       "det": "3-2",
-      "sample_index": 30
+      "sample_index": 160
+    },
+    "delivery_at_prepare": {
+      "utc": "2026-12-26T19:00:20+00:00",
+      "pending": 1,
+      "overdue": false,
+      "error": null,
+      "failures": 0,
+      "activity": "Detector queue active",
+      "mode": "preparing"
     }
   }
 }
