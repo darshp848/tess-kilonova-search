@@ -1,0 +1,34 @@
+{
+ "source": "ledger/34/2-1/1310752.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=114.086311+-26.524910&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=114.086311+-26.524910&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200"
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.707464417348092,
+    "separation_deg": 48.8503158742625,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.8559467053491971,
+    "separation_deg": 81.56301563221517,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -15.896405226731744
+}
