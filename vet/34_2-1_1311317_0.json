@@ -31,7 +31,7 @@
    "unavailable": "503 Server Error: Service Unavailable for url: https://gracedb.ligo.org/api/v2/superevents/?query=1295686748+..+1295902748"
   }
  },
- "state": "awaiting review",
+ "state": "Preliminary image review complete, archive checks pending",
  "temporal": {
   "grb": [
    {
@@ -54,5 +54,6 @@
   "swift_missing_times": 8,
   "gwtc": []
  },
- "uncorrected_absolute_mag": -12.169890100115117
+ "uncorrected_absolute_mag": -12.169890100115117,
+ "assessment": "34_2-1.html"
 }
