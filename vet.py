@@ -12,7 +12,7 @@ def probes(ra,dec,t):
     yield 'GraceDB','https://gracedb.ligo.org/api/v2/superevents/?'+urlencode({'query':f'{gps-172800} .. {gps+43200}'})
 def query(name,u):
     path=P('cache/vet-'+sha(u.encode()))
-    if path.exists() and (not path.stat().st_size or b"STDB_ERR" in path.read_bytes()):
+    if path.exists() and (not path.stat().st_size or b"STDB_ERR" in path.read_bytes() or (name in {"Gaia","VSX","ASASSN","AGN"} and b"#Table" not in path.read_bytes())):
         path.rename(path.with_suffix(".failed-"+str(int(time.time()))))
     if not path.exists():save(path,get(u,5000000))
     b=path.read_bytes()
