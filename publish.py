@@ -10,8 +10,14 @@ def publish(phase,next_work,cmd):
     stats['initial_fast_hits']=sum(i['hit'] for m in initial for i in m['injections'][:24])
     stats['initial_fast_injected']=len(initial)*24
     stats['initial_triggers']=sum(e['reason']=='pass' for m in initial for e in m['results']['positive']['events'])
-    status(phase=phase,fields_processed=len(initial),checks=['GLADE+ and S36 preflight passed','SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger'],invocation=cmd,next=next_work,**stats)
-    git('add','*.py','aliases.csv','index','initial','sn.json','progress.html','status.json')
+    done=[json.loads(p.read_text()) for p in P("ledger").glob("*/*/done.json")]
+    stats["bulk"]={key:sum(x[key] for x in done) for key in ["searched","edge","coverage","development","positive","reverse","negative","displaced","trials","reverse_trials"]}
+    stats["detectors_complete"]=len(done)
+    stats["staged_frames"]={p.name:len(list(p.glob("*.fits.json"))) for p in P("cache").glob("*_*") if p.is_dir() and not (p/"ready").exists()}
+    stats["error_log"]=P("failures.txt").read_text()[-500:] if P("failures.txt").exists() else ""
+    status(phase=phase,fields_processed=len(initial)+stats['bulk']['searched'],checks=['GLADE+ and S36 preflight passed','SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger'],invocation=cmd,next=next_work,**stats)
+    git('add','*.py','aliases.csv','index','initial','sn.json','notes.html','overlap.csv','ledger','batches.csv','progress.html','status.json')
+    if P('failures.txt').exists():git('add','failures.txt')
     git('commit','-m',phase+' '+utc())
     git('push','origin','survey')
     remote=git('ls-remote','origin','refs/heads/survey').split()[0]

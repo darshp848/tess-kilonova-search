@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Initial S33 science and calibration&quot;,
+  &quot;phase&quot;: &quot;Staging sector 33 detector 4-3&quot;,
   &quot;fields_processed&quot;: 4,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -9,16 +9,33 @@
     &quot;CDS ReadMe unavailable, used Harvard schema&quot;,
     &quot;TNS object HTTP 403, SN coordinates from arXiv 1903.08665&quot;
   ],
-  &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python calibration.py ; .venv/bin/python inventory.py ; .venv/bin/python project.py&quot;,
-  &quot;next&quot;: &quot;Stage detector samples and extend projections&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T06:06:39+00:00&quot;,
+  &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
+  &quot;next&quot;: &quot;Continue frame checks then analyze&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T06:09:56+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
-  &quot;sectors_indexed&quot;: 9,
-  &quot;sectors_projected&quot;: 7,
-  &quot;projected_visits&quot;: 81105,
+  &quot;sectors_indexed&quot;: 27,
+  &quot;sectors_projected&quot;: 27,
+  &quot;projected_visits&quot;: 318400,
   &quot;hosts&quot;: 235067,
   &quot;initial_fast_hits&quot;: 18,
   &quot;initial_fast_injected&quot;: 96,
-  &quot;initial_triggers&quot;: 0
+  &quot;initial_triggers&quot;: 0,
+  &quot;bulk&quot;: {
+    &quot;searched&quot;: 0,
+    &quot;edge&quot;: 0,
+    &quot;coverage&quot;: 0,
+    &quot;development&quot;: 0,
+    &quot;positive&quot;: 0,
+    &quot;reverse&quot;: 0,
+    &quot;negative&quot;: 0,
+    &quot;displaced&quot;: 0,
+    &quot;trials&quot;: 0,
+    &quot;reverse_trials&quot;: 0
+  },
+  &quot;detectors_complete&quot;: 0,
+  &quot;staged_frames&quot;: {
+    &quot;33_4-3&quot;: 108
+  },
+  &quot;error_log&quot;: &quot;&quot;
 }
 </pre>

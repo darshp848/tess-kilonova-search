@@ -1,5 +1,5 @@
 {
-  "phase": "Initial S33 science and calibration",
+  "phase": "Staging sector 33 detector 4-3",
   "fields_processed": 4,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -9,15 +9,32 @@
     "CDS ReadMe unavailable, used Harvard schema",
     "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
   ],
-  "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python calibration.py ; .venv/bin/python inventory.py ; .venv/bin/python project.py",
-  "next": "Stage detector samples and extend projections",
-  "utc": "2026-12-26T06:06:39+00:00",
+  "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T06:09:56+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 9,
-  "sectors_projected": 7,
-  "projected_visits": 81105,
+  "sectors_indexed": 27,
+  "sectors_projected": 27,
+  "projected_visits": 318400,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
-  "initial_triggers": 0
+  "initial_triggers": 0,
+  "bulk": {
+    "searched": 0,
+    "edge": 0,
+    "coverage": 0,
+    "development": 0,
+    "positive": 0,
+    "reverse": 0,
+    "negative": 0,
+    "displaced": 0,
+    "trials": 0,
+    "reverse_trials": 0
+  },
+  "detectors_complete": 0,
+  "staged_frames": {
+    "33_4-3": 108
+  },
+  "error_log": ""
 }
