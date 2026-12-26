@@ -1,6 +1,6 @@
 {
-  "phase": "Sector 35 detector 3-2 analyzed",
-  "fields_processed": 25168,
+  "phase": "Sector 35 detector 1-1 analyzed",
+  "fields_processed": 25686,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -12,7 +12,7 @@
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T19:02:28+00:00",
+  "utc": "2026-12-26T19:07:19+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,24 +22,23 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 25164,
-    "edge": 363,
+    "searched": 25682,
+    "edge": 369,
     "coverage": 0,
     "development": 0,
-    "positive": 28,
-    "reverse": 133,
+    "positive": 29,
+    "reverse": 135,
     "negative": 34,
-    "displaced": 44,
-    "trials": 20465595,
-    "reverse_trials": 20465595
+    "displaced": 45,
+    "trials": 20791935,
+    "reverse_trials": 20791935
   },
-  "detectors_complete": 37,
+  "detectors_complete": 38,
   "staged_frames": {
     "35_2-2": 0,
     "35_1-2": 0,
     "35_1-3": 0,
     "35_4-1": 0,
-    "35_1-1": 0,
     "35_4-3": 129,
     "35_1-4": 0,
     "35_2-1": 0,
@@ -47,7 +46,7 @@
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/051/4-3/tess2021051065907-s0035-4-3-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
-  "review": "Twenty-eight triggers reviewed including one sector 35 background residual. No compelling kilonova. See the follow-up ledger for archive gaps.",
+  "review": "All 28 bulk peaks assessed. None compelling. All 28 ZTF requests returned responses. Empty results provide no optical limit. Sector 35 acquisition continues.",
   "provisional_1_4": {
     "searched": 297,
     "edge": 5,
@@ -76,10 +75,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 28,
+    "bulk_events": 29,
     "with_assessment": 28,
     "ztf_responses": 28,
-    "ztf_unresolved": 0
+    "ztf_unresolved": 1
   },
   "completed_sectors": [
     33,
@@ -87,22 +86,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 294,
-      "edge": 4,
+      "searched": 518,
+      "edge": 6,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 0,
+      "positive": 1,
       "negative": 0,
-      "reverse": 0,
-      "displaced": 0,
-      "trials": 190512,
-      "reverse_trials": 190512,
+      "reverse": 2,
+      "displaced": 1,
+      "trials": 326340,
+      "reverse_trials": 326340,
       "frames": 283,
-      "good_frames": 238,
+      "good_frames": 235,
       "sector": 35,
-      "det": "3-2",
-      "utc": "2026-12-26T19:02:27+00:00"
+      "det": "1-1",
+      "utc": "2026-12-26T19:07:18+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -111,20 +110,20 @@
       "utc": "2026-12-26T18:56:33+00:00",
       "eligible_again_utc": "2026-12-26T19:26:33+00:00"
     },
-    "previous_verified_push": "28e52f8b2a04adc16edd44066096278e0ac7a5e6",
+    "previous_verified_push": "b60bcace7b71ec73516114efa30fc18882d502a9",
     "last_logged_frame": {
-      "utc": "2026-12-26T19:02:15+00:00",
+      "utc": "2026-12-26T19:06:58+00:00",
       "sector": 35,
-      "det": "3-2",
+      "det": "1-1",
       "sample_index": 280
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-26T19:02:28+00:00",
+      "utc": "2026-12-26T19:07:19+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 35 detector 3-2 analyzed",
+      "activity": "Sector 35 detector 1-1 analyzed",
       "mode": "preparing"
     }
   }

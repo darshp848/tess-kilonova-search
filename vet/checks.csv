@@ -3,7 +3,7 @@ sector,det,id,event,btjd,state,review,dense,Gaia,VSX,AGN,ASASSN,GraceDB,ZTF,SkyB
 33,2-2,8218531,0,2215.875,Rejected on full cadence,33_2-2.html,no nearby pass,76,0,0,0,0,361,unavailable,0.93882,8,33_2-2_8218531_0.json
 33,3-1,8320903,0,2212.125,"Rejected, recurring variable consistent with AGN AT20G J071043-385037",8320903.html,nearby pass,44,1,1,0,0,0,unavailable,,6,33_3-1_8320903_0.json
 33,4-4,8901961,0,2219.125,"Rejected, probable ASASSN-14jd dwarf nova outburst",8901961.html,nearby pass,28,0,0,0,0,0,unavailable,,37,33_4-4_8901961_0.json
-34,1-1,1351096,0,2247.375,"Rejected, full cadence fails, paired stellar residual",34_six.html,no nearby pass,68,0,0,0,0,988,unavailable,,3,34_1-1_1351096_0.json
+34,1-1,1351096,0,2247.375,"Rejected, full cadence fails, paired stellar residual",34_six.html,no nearby pass,68,0,0,0,0,988,unavailable,1.3586,3,34_1-1_1351096_0.json
 34,1-4,105198,0,2247.375,"Rejected, fails fade at full cadence",34_six.html,no nearby pass,21,0,0,0,0,394,unavailable,1.37422,3,34_1-4_105198_0.json
 34,2-1,1263599,0,2240.875,"Rejected, broad spatial residual across gap",34_2-1.html,nearby pass,125,1,0,0,0,475,unavailable,7.0591,7,34_2-1_1263599_0.json
 34,2-1,1263599,1,2243.125,"Rejected, broad spatial residual across gap",34_2-1.html,no nearby pass,125,1,0,0,0,466,unavailable,7.60554,7,34_2-1_1263599_1.json
@@ -26,4 +26,5 @@ sector,det,id,event,btjd,state,review,dense,Gaia,VSX,AGN,ASASSN,GraceDB,ZTF,SkyB
 34,4-2,7322380,0,2230.125,"Rejected, full cadence fails and broad early background change",../ledger/34/summary.html,no nearby pass,25,0,0,0,0,0,unavailable,,40,34_4-2_7322380_0.json
 34,4-3,6679013,0,2242.375,"Rejected, likely scattered light and detector background residual",34_4-3.html,no nearby pass,200,1,0,0,0,0,unavailable,,42,34_4-3_6679013_0.json
 34,4-3,6785231,0,2242.375,"Rejected, likely scattered light and detector background residual",34_4-3.html,nearby pass,44,0,0,0,0,0,unavailable,,42,34_4-3_6785231_0.json
-35,2-4,9318326,0,2257.125,"Rejected, likely background gradient with unresolved residual",35_2-4.html,nearby pass,43,1,unavailable,0,0,370,unavailable,0.62726,8,35_2-4_9318326_0.json
+35,1-1,9678982,0,2257.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
+35,2-4,9318326,0,2257.125,"Rejected, likely background gradient with unresolved residual",35_2-4.html,nearby pass,43,1,0,0,0,370,unavailable,0.62726,8,35_2-4_9318326_0.json
