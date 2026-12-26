@@ -21,6 +21,16 @@
   "SkyBoT": {
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "unavailable": "503 Server Error: Service Unavailable for url: https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+111.692993+-23.85268+0.016667&TIME=59237.375+59262.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "HTTPSConnectionPool(host='irsa.ipac.caltech.edu', port=443): Read timed out. (read timeout=120)"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1296118748+..+1296334748",
+   "sha": "5277738569656b3996bedbfd063aa8ba4a3e8c000cb59529bc20ffab8bbf1006",
+   "count": 0,
+   "ids": []
   }
  },
  "state": "awaiting review",
