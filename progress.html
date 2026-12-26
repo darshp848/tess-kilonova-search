@@ -3,7 +3,7 @@
 <style>
 body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;margin:4vw auto;padding:0 20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h2{margin-top:1.65em}header{border-top:5px solid #087971;padding-top:1rem}small,a{color:#00635f}strong{font-variant-numeric:tabular-nums}pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{width:100%;accent-color:#087971}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}td,th{text-align:right;padding:.45em;border-bottom:1px solid #d7dfe4}th:first-child,td:first-child{text-align:left}section{overflow:auto}nav a{display:inline-block;margin-right:1em}code{overflow-wrap:anywhere}summary{cursor:pointer}
 </style>
-<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T20:43:10+00:00</small>
+<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T20:46:21+00:00</small>
 <h1>Fast transients near TESS galaxies</h1>
 <p><strong>Detector acquisition deferred</strong></p></header>
 <p><strong>29,615</strong> processed detector visits · <strong>42 of 1,792</strong> detector batches complete · <strong>68</strong> bulk triggers before review</p>
@@ -21,7 +21,7 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
 <h2>Operations</h2>
 <p>Last analysis at 2026-12-26T20:16:05+00:00 · Sector 35 detector 2-2 · 964 searched.</p>
-<p>Most recent deferral · Sector 35 detector 3-1 at 2026-12-26T20:43:10+00:00. Eligible to retry from 2026-12-26T21:13:10+00:00. Earlier retries may already have completed.</p><p>Retry after backoff while processing other detectors</p>
+<p>Most recent deferral · Sector 35 detector 4-2 at 2026-12-26T20:46:20+00:00. Eligible to retry from 2026-12-26T21:16:20+00:00. Earlier retries may already have completed.</p><p>Retry after backoff while processing other detectors</p>
 <p><code>ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
 <p>Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt · TNS 403 · CDS 404, Harvard mirror used</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{
@@ -38,7 +38,7 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
   ],
   &quot;invocation&quot;: &quot;ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
   &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T20:43:10+00:00&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T20:46:21+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -70,7 +70,7 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;36_4-4&quot;: 0,
     &quot;35_2-1&quot;: 180
   },
-  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/acquisition/transfer.py\&quot;, line 106, in fetch\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/040/3-1/tess2021040113908-s0035-3-1-0205-s_ffic.fits\n\n&quot;,
+  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/acquisition/transfer.py\&quot;, line 106, in fetch\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/040/4-2/tess2021040125908-s0035-4-2-0205-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
   &quot;review&quot;: &quot;Thirty bulk peaks reviewed. No compelling kilonova. Latest peak fails the full-cadence fade test. See the query ledger for outstanding checks.&quot;,
   &quot;provisional_1_4&quot;: {
@@ -132,9 +132,9 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;retry_policy&quot;: &quot;Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.&quot;,
     &quot;last_deferral&quot;: {
       &quot;sector&quot;: 35,
-      &quot;det&quot;: &quot;3-1&quot;,
-      &quot;utc&quot;: &quot;2026-12-26T20:43:10+00:00&quot;,
-      &quot;eligible_again_utc&quot;: &quot;2026-12-26T21:13:10+00:00&quot;
+      &quot;det&quot;: &quot;4-2&quot;,
+      &quot;utc&quot;: &quot;2026-12-26T20:46:20+00:00&quot;,
+      &quot;eligible_again_utc&quot;: &quot;2026-12-26T21:16:20+00:00&quot;
     },
     &quot;previous_verified_push&quot;: &quot;1d8349dea1db92d365f81bfffaff58c928c39886&quot;,
     &quot;last_logged_frame&quot;: {
@@ -144,15 +144,15 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
       &quot;sample_index&quot;: 30
     },
     &quot;delivery_at_prepare&quot;: {
-      &quot;utc&quot;: &quot;2026-12-26T20:43:10+00:00&quot;,
-      &quot;pending&quot;: 6,
+      &quot;utc&quot;: &quot;2026-12-26T20:46:20+00:00&quot;,
+      &quot;pending&quot;: 7,
       &quot;overdue&quot;: true,
       &quot;error&quot;: &quot;CalledProcessError&quot;,
-      &quot;failures&quot;: 9,
+      &quot;failures&quot;: 10,
       &quot;activity&quot;: &quot;Detector acquisition deferred&quot;,
       &quot;mode&quot;: &quot;preparing&quot;
     },
-    &quot;next_git_retry_utc&quot;: &quot;2026-12-26T20:44:05+00:00&quot;
+    &quot;next_git_retry_utc&quot;: &quot;2026-12-26T20:47:10+00:00&quot;
   }
 }
 </pre></details></html>
