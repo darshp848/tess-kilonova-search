@@ -3,9 +3,9 @@
 <style>
 body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;margin:4vw auto;padding:0 20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h2{margin-top:1.65em}header{border-top:5px solid #087971;padding-top:1rem}small,a{color:#00635f}strong{font-variant-numeric:tabular-nums}pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{width:100%;accent-color:#087971}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}td,th{text-align:right;padding:.45em;border-bottom:1px solid #d7dfe4}th:first-child,td:first-child{text-align:left}section{overflow:auto}nav a{display:inline-block;margin-right:1em}code{overflow-wrap:anywhere}summary{cursor:pointer}
 </style>
-<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T21:14:03+00:00</small>
+<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-26T21:21:05+00:00</small>
 <h1>Fast transients near TESS galaxies</h1>
-<p><strong>Sector 35 detector 1-3 analyzed</strong></p></header>
+<p><strong>Staging sector 35 detector 4-1</strong></p></header>
 <p><strong>31,794</strong> processed detector visits · <strong>45 of 1,792</strong> detector batches complete · <strong>151</strong> bulk triggers before review</p>
 <progress value="45" max="1792"></progress>
 <p>The frozen footprint includes 1,281,792 galaxy-sector pairs. Repeated visits and detector overlaps are counted separately. Counts exclude partial scans. No rate constraint has been established.</p>
@@ -21,11 +21,11 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
 <h2>Operations</h2>
 <p>Last analysis at 2026-12-26T21:14:03+00:00 · Sector 35 detector 1-3 · 1021 searched.</p>
-<p>Most recent deferral · Sector 35 detector 1-4 at 2026-12-26T20:58:48+00:00. Eligible to retry from 2026-12-26T21:28:48+00:00. Earlier retries may already have completed.</p><p>Review triggers and advance detector queue</p>
+<p>Most recent deferral · Sector 35 detector 1-4 at 2026-12-26T20:58:48+00:00. Eligible to retry from 2026-12-26T21:28:48+00:00. Earlier retries may already have completed.</p><p>Continue frame checks then analyze</p>
 <p><code>ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
 <p>Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt · TNS 403 · CDS 404, Harvard mirror used</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{
-  &quot;phase&quot;: &quot;Sector 35 detector 1-3 analyzed&quot;,
+  &quot;phase&quot;: &quot;Staging sector 35 detector 4-1&quot;,
   &quot;fields_processed&quot;: 31794,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -37,8 +37,8 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Review triggers and advance detector queue&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T21:14:03+00:00&quot;,
+  &quot;next&quot;: &quot;Continue frame checks then analyze&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T21:21:05+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -66,7 +66,7 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;36_3-3&quot;: 0,
     &quot;36_4-3&quot;: 0,
     &quot;35_3-1&quot;: 0,
-    &quot;35_4-1&quot;: 0,
+    &quot;35_4-1&quot;: 212,
     &quot;35_1-4&quot;: 279,
     &quot;36_4-4&quot;: 0
   },
@@ -136,20 +136,20 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
       &quot;utc&quot;: &quot;2026-12-26T20:58:48+00:00&quot;,
       &quot;eligible_again_utc&quot;: &quot;2026-12-26T21:28:48+00:00&quot;
     },
-    &quot;previous_verified_push&quot;: &quot;7a8111bc6b54e72a9fe9cec23a81568064f98452&quot;,
+    &quot;previous_verified_push&quot;: &quot;a0d6cec59b66bd60c901ed11e119c1638732d379&quot;,
     &quot;last_logged_frame&quot;: {
-      &quot;utc&quot;: &quot;2026-12-26T21:13:36+00:00&quot;,
+      &quot;utc&quot;: &quot;2026-12-26T21:21:03+00:00&quot;,
       &quot;sector&quot;: 35,
-      &quot;det&quot;: &quot;1-3&quot;,
-      &quot;sample_index&quot;: 280
+      &quot;det&quot;: &quot;4-1&quot;,
+      &quot;sample_index&quot;: 210
     },
     &quot;delivery_at_prepare&quot;: {
-      &quot;utc&quot;: &quot;2026-12-26T21:14:03+00:00&quot;,
+      &quot;utc&quot;: &quot;2026-12-26T21:21:04+00:00&quot;,
       &quot;pending&quot;: 0,
       &quot;overdue&quot;: false,
       &quot;error&quot;: null,
       &quot;failures&quot;: 0,
-      &quot;activity&quot;: &quot;Sector 35 detector 1-3 analyzed&quot;,
+      &quot;activity&quot;: &quot;Staging sector 35 detector 4-1&quot;,
       &quot;mode&quot;: &quot;preparing&quot;
     }
   }
