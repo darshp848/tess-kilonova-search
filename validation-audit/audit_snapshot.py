@@ -222,3 +222,26 @@ print('T bins',pd.crosstab(B.mag.astype(int),B.hit))
 for p in Path('ledger').glob('*/*/blind.json'):
     b=read(p)
     assert sum(e['prior'] for e in b['trials'])==0
+# Guard the main report numbers, joins and local evidence links.
+import re
+assert len(F)==24870 and len(H)==18151
+assert len(set(zip(F.sector,F.id))|{(33,i) for i in I})==24872
+assert (len(live),len(usable))==(2391970,1927590)
+assert F.trials.sum()==20275083 and F.eligible.sum()*9==17349696
+assert len(B)==864 and B.hit.sum()==184 and not B[B.mag>=18].hit.any()
+assert len(R)==28 and (R.dense=='pass').sum()==13
+assert E[E['mode']=='positive'].shape[0]==31211
+assert set(zip(R.sector,R.det,R.id,R.btjd))==set(zip(P[P['mode']=='positive'].sector,
+    P[P['mode']=='positive'].det,P[P['mode']=='positive'].id,P[P['mode']=='positive'].t))
+radius=np.hypot(B.x,B.y)
+print(B.groupby(radius>1).hit.agg(['sum','size']))
+for row in pd.read_csv('validation.csv').itertuples():
+    z=1.959964
+    n,h=row.N,row.hits
+    center=(h+z*z/2)/(n+z*z)
+    half=z*np.sqrt(h*(n-h)/n+z*z/4)/(n+z*z)
+    assert abs(row.low95-(center-half))<.000006 and abs(row.high95-(center+half))<.000006
+html=(out/'report.html').read_text()
+for url in re.findall('href="(.*?)"',html):
+    assert ('id="'+url[1:]+'"' in html) if url.startswith('#') else (out/url).is_file()
+print('Report checks OK')
