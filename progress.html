@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
+  &quot;phase&quot;: &quot;Localize 4-4 trigger to ASASSN-14jd and verify repeat outbursts&quot;,
   &quot;fields_processed&quot;: 6622,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -11,8 +11,8 @@
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T10:52:15+00:00&quot;,
+  &quot;next&quot;: &quot;Resume all scheduled S33 ranges, vet newly completed fields&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T10:53:12+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -43,12 +43,12 @@
     &quot;33_3-4&quot;: 0,
     &quot;33_4-1&quot;: 0,
     &quot;33_1-3&quot;: 0,
-    &quot;33_1-2&quot;: 35,
+    &quot;33_1-2&quot;: 72,
     &quot;34_3-1&quot;: 0
   },
   &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/2-4/tess2021014055909-s0034-2-4-0204-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
-  &quot;review&quot;: &quot;Two final 2-2 triggers rejected with uncertainty. 4-4 GLADE+ 8901961 lead 81.65 arcsec off host, vetting at measured position and checking recurrence.&quot;,
+  &quot;review&quot;: &quot;Three completed-field triggers reviewed. Two 2-2 image or sampling artifacts and one 4-4 recurrent dwarf nova. Provisional 4-3 failed full cadence. Repeat checks ongoing.&quot;,
   &quot;provisional_1_4&quot;: {
     &quot;searched&quot;: 297,
     &quot;edge&quot;: 5,

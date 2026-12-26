@@ -27,7 +27,7 @@ def evaluate(p):
 if __name__=='__main__':
     for p in sorted(P('vet/recurrence').glob('8901961_*.json')):
         q=p.with_name('columns_'+p.name)
-        if q.exists():continue
+        if q.exists() or "state" in json.loads(p.read_text()):continue
         m=evaluate(p)
         print(*[round(v,2) for v in list(m.values())[:8]],flush=True)
         atomic(q,json.dumps(m))

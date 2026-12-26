@@ -25,7 +25,9 @@ def recurrence(d,s):
         t=data['TIME'].astype(float)
         a=data['FLUX'][:,y-4:y+5,x-4:x+5].astype('f')
         ok=(data['QUALITY']==0)&np.isfinite(t)&np.isfinite(a).all((1,2))
-        assert a.shape[1:]==(9,9) and sum(ok)>30
+        if a.shape[1:]!=(9,9) or sum(ok)<=30:
+            atomic(dest,json.dumps(dict(sector=s,url=u,sha=sha(p.read_bytes()),good=int(sum(ok)),state="insufficient full 9x9 support")))
+            return
         t,a=t[ok],a[ok]
         delta=a-np.median(a,axis=0)
         grid=np.arange(-4,5)
