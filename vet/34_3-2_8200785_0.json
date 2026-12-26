@@ -1,0 +1,80 @@
+{
+ "source": "ledger/34/3-2/8200785.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=106.604665+-34.991372&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "330eaf6cd15328452e2124e3140302c5fd103ca86c8c712af203982bc8500d33",
+   "count": 48,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "62.043\t5602561602412711296\t106.61606382901\t-35.00585734155\t18.439564\tNOT_AVAILABLE\t   0.6560\t   -2.356\t    4.561",
+    "55.671\t5602561606710622464\t106.60796557497\t-35.00659811001\t20.956000\tNOT_AVAILABLE\t         \t         \t",
+    "64.527\t5602561705491936000\t106.62254549585\t-35.00170267714\t19.638840\tNOT_AVAILABLE\t   0.7938\t   15.113\t  -17.791",
+    "56.625\t5602561705491947136\t106.62285626719\t-34.99640429367\t18.558237\tNOT_AVAILABLE\t   0.2765\t   -0.665\t    1.627",
+    "55.307\t5602561705491959808\t106.62320836167\t-34.98908263522\t19.357107\tNOT_AVAILABLE\t  -0.1375\t   -1.104\t    2.821",
+    "68.029\t5602561705495926912\t106.62381926739\t-35.00190258442\t19.995008\tNOT_AVAILABLE\t   0.3609\t   -0.592\t    3.308",
+    "35.605\t5602561709787020416\t106.61420547664\t-34.99743277317\t19.265383\tNOT_AVAILABLE\t   0.4553\t   -1.261\t    2.453",
+    "55.368\t5602561709787028864\t106.62274725641\t-34.99550853947\t20.495030\tNOT_AVAILABLE\t   0.7123\t   -1.441\t   10.338",
+    "64.909\t5602561709787037312\t106.61787985688\t-35.00579112568\t18.720882\tNOT_AVAILABLE\t   0.2051\t   -3.560\t    3.821",
+    "71.546\t5602561709787038336\t106.62837894630\t-34.99556331538\t20.574562\tNOT_AVAILABLE\t   0.9556\t   -2.838\t    1.470"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=106.604665+-34.991372&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "92a2d68603441bd2adeb0b092b0de59f93b998edf6f03b9022e9ffe1734598fd",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=106.604665+-34.991372&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "69117e82826c8de94150e3ea61c472d564ada0f75ff8cada1783a321b7d7089d",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=106.604665+-34.991372&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "21e410258a5b6e025fb829f7ba9bb2a33d2c610849b6dfb648a0b88dd58087bf",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459242.625&-ra=106.604665&-dec=-34.991372&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "889aa8e6d86dad3c9aed4eeed1df99bb320790f08cfd0a90b1624a8c57080ef5",
+   "preview": "# Flag: -1\n# Ticket: 188565560827712602\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459242.625 not spanned by SkyBoT database\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295665148+..+1295881148",
+   "sha": "629a92369f05cc45a845014aa847396887316a84d6f2cc02932ab6f2473d316e",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected on full cadence, event origin uncertain",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.707464417348092,
+    "separation_deg": 38.68142382170173,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.8559467053491971,
+    "separation_deg": 83.10277297167308,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.246333867678224,
+ "assessment": "34_3-2.html"
+}

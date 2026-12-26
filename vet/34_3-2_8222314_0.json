@@ -1,0 +1,80 @@
+{
+ "source": "ledger/34/3-2/8222314.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=105.901355+-36.172553&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "8de2c63df67fbff81c8e19f0297a870edd37e03ddb306209010aa092e51d64f8",
+   "count": 42,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "47.278\t5578336887352881920\t105.89011925540\t-36.18205098718\t17.721375\tNOT_AVAILABLE\t   0.1043\t   -1.611\t    3.785",
+    "49.324\t5578336887352882944\t105.88817368023\t-36.18118520271\t20.134594\tNOT_AVAILABLE\t   1.0087\t    0.091\t   -1.904",
+    "34.830\t5578336887352888064\t105.89238023598\t-36.17896554578\t19.731014\tNOT_AVAILABLE\t   0.0958\t    0.543\t    1.518",
+    "45.323\t5578336887352902144\t105.88587977189\t-36.17098976503\t17.407682\tNOT_AVAILABLE\t   0.7801\t   -6.278\t   -3.670",
+    "46.726\t5578336891648428032\t105.88803572936\t-36.17982459662\t21.044952\tNOT_AVAILABLE\t         \t         \t",
+    "67.697\t5578336891648428544\t105.88190175741\t-36.18289938485\t20.885973\tNOT_AVAILABLE\t  -0.8095\t   -6.292\t    5.253",
+    "68.187\t5578336891648428800\t105.88046405868\t-36.18117812425\t20.955510\tNOT_AVAILABLE\t         \t         \t",
+    "31.998\t5578336891650134400\t105.89644126378\t-36.18050734377\t18.235708\tNOT_AVAILABLE\t   0.2784\t   -0.916\t    2.664",
+    "44.369\t5578336891650135680\t105.88622229594\t-36.17091971232\t18.517431\tNOT_AVAILABLE\t   0.9460\t   -6.229\t   -2.135",
+    "62.741\t5578336921712606080\t105.90918598491\t-36.18879439988\t19.880844\tNOT_AVAILABLE\t   0.7330\t   -0.985\t    3.256"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=105.901355+-36.172553&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "60ad896df9e41447646880f8672401a169e6cb4aab7e4dc11c156423f8cc8b32",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=105.901355+-36.172553&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "f8bfcbf770abaf352f58b72b51d39d06b8fd46189eeb6aa011859fd4807149d0",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=105.901355+-36.172553&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "8bb8a435067c09ae8ab64eece189f5a14d7505a1c9e6cf99f3ce2954dbf56a5b",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459242.625&-ra=105.901355&-dec=-36.172553&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "2632bcc6e3bd3cec41a23e8d99678ccb66214665794fcb0896220de76478122c",
+   "preview": "# Flag: -1\n# Ticket: 188565561810512902\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459242.625 not spanned by SkyBoT database\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295665148+..+1295881148",
+   "sha": "629a92369f05cc45a845014aa847396887316a84d6f2cc02932ab6f2473d316e",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected on full cadence, event origin uncertain",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.707464417348092,
+    "separation_deg": 37.374167914581015,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.8559467053491971,
+    "separation_deg": 83.60823773085615,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -15.808783675630142,
+ "assessment": "34_3-2.html"
+}
