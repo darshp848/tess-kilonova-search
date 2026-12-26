@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><title>Skydex survey · scheduled stop and recovery</title>
+<style>body{max-width:50rem;margin:4rem auto;font:17px/1.55 system-ui;color:#142741}code{overflow-wrap:anywhere}a{color:#006567}</style>
+<h1>Scheduled stop and recovery</h1>
+<p>The user requested a stop by 2026-12-26 21:40:50 UTC. This is a partial survey. Check the timestamp and phase in <a href="../status.json">status.json</a> for the state of this commit. During an outage, the Cloud checkout can be ahead of the remote.</p>
+<p><a href="../progress.html">Coverage and controls</a> · <a href="../batches.csv">Completed detectors</a> · <a href="../validation.csv">Recovery by stratum</a> · <a href="../vet/checks.csv">Open follow-up</a> · <a href="../vet/36_2-3.html">Sector 36 cluster</a></p>
+<h2>Manual resume only after new authorization</h2>
+<p>Use the existing private survey branch under <code>/workspace/tess-kilonova-search</code>. Check for running workers and inspect <code>scratch/checkpoints.json</code> before changing Git state. Preserve the queue, cache and logs. The coordinator verifies the local tip and replays pending commits in order. Only completed detector ledgers count toward coverage. Partially staged files remain available for verification and reuse.</p>
+<p><code>ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
+<p>Once the coordinator holds the run lock, start the follow-up monitor separately with <code>OPENBLAS_NUM_THREADS=1 .venv/bin/python -u track.py &gt;&gt;scratch/track.log 2&gt;&amp;1</code>. Check unresolved requests individually. No automatic restart is scheduled.</p>
