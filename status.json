@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 35 detector 4-1 analyzed",
+  "phase": "Detector acquisition deferred",
   "fields_processed": 32355,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T21:22:27+00:00",
+  "next": "Retry after backoff while processing other detectors",
+  "utc": "2026-12-26T21:26:13+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -35,7 +35,7 @@
   },
   "detectors_complete": 46,
   "staged_frames": {
-    "35_1-2": 0,
+    "35_1-2": 41,
     "35_4-2": 0,
     "36_3-3": 0,
     "36_4-3": 0,
@@ -43,7 +43,7 @@
     "35_1-4": 279,
     "36_4-4": 0
   },
-  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/065/1-4/tess2021065065907-s0035-1-4-0205-s_ffic.fits\n\n",
+  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/043/1-2/tess2021043205908-s0035-1-2-0205-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Thirty bulk peaks reviewed. No compelling kilonova. Latest peak fails the full-cadence fade test. See the query ledger for outstanding checks.",
   "provisional_1_4": {
@@ -105,24 +105,24 @@
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
       "sector": 35,
-      "det": "1-4",
-      "utc": "2026-12-26T20:58:48+00:00",
-      "eligible_again_utc": "2026-12-26T21:28:48+00:00"
+      "det": "1-2",
+      "utc": "2026-12-26T21:26:13+00:00",
+      "eligible_again_utc": "2026-12-26T21:56:13+00:00"
     },
-    "previous_verified_push": "f0ca7b9a92e6cc1880b2c33f7211b93717dc41a3",
+    "previous_verified_push": "264b3e445a8518598a92225cc995cd1f920ca866",
     "last_logged_frame": {
-      "utc": "2026-12-26T21:22:09+00:00",
+      "utc": "2026-12-26T21:23:02+00:00",
       "sector": 35,
-      "det": "4-1",
-      "sample_index": 280
+      "det": "1-2",
+      "sample_index": 40
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-26T21:22:27+00:00",
+      "utc": "2026-12-26T21:26:13+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 35 detector 4-1 analyzed",
+      "activity": "Detector acquisition deferred",
       "mode": "preparing"
     }
   }
