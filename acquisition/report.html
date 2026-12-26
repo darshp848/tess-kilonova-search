@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TESS detector acquisition | Astra reliability audit</title>
+<style>
+body{max-width:850px;margin:4vw auto;padding:0 5vw 4rem;font:17px/1.55 system-ui;color:#183246;background:#fbfcfc}
+header{border-top:6px solid #096a63;padding-top:1em}h1,h2{line-height:1.16;letter-spacing:-.03em}
+h2{margin-top:1.7em}small,a,strong{color:#00605a}code,pre{overflow-wrap:anywhere;white-space:pre-wrap;font-size:.9em}
+pre,aside{padding:1em;background:#e6f3f1}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:.5em;border-bottom:1px solid #bbcfd2}th:first-child,td:first-child{text-align:left}
+section{overflow:auto}li{margin:.6em 0}summary{cursor:pointer}footer{margin-top:2rem;border-top:1px solid #96b6ba}
+</style></head><body>
+<header><small>ASTRA &nbsp; / &nbsp; PRIVATE ENGINEERING REVIEW &nbsp; / &nbsp; CODEX CLOUD</small>
+<h1>What slows TESS detector staging?</h1>
+<p>Survey input <code>b039170a64593ecd0bcb63179198668bc8c27c01</code><br>
+Branch <code>astra-acquisition</code> · first verified push <code>17905fe</code> · tested patch <code>87c5125</code></p></header>
+<aside><strong>Checkpoint retries account for the largest directly measurable delay during failures.</strong>
+Repeated deferral checkpoints span 3 h 51 min 12 s. A typical 201-second failure cycle includes 130 seconds of checkpoint waits and at least 65 seconds of archive backoff. Fixing the downloader alone cannot recover that time or restore an unavailable service.</aside>
+<h2>What the logs establish</h2>
+<p>On 26 December 2026 UTC, <a href="../failures.txt">failures.txt</a> records 109 terminal staging HTTP 503 errors for 56 distinct stpubdata S3 URLs. Sectors 33, 34 and 35 account for 37, 52 and 20 respectively. These are truncated exception tails, one per failed stage. They omit intermediate attempts, error XML, request IDs, headers and byte counts. The local stage log is ignored by Git.</p>
+<p>From 17:32:25 to 17:52:31 seven different sector 35 detectors failed at 201-second intervals on the same first timestamp. Two detectors finished by 18:09:48 and another by 18:19:32. The pattern supports intermittent unavailability along the request path. <a href="../status.json">Status</a> reports trouble on other archives and Git too. S3 can return 503 SlowDown, but neither that specific cause, a proxy outage nor a global AWS incident is established. No evidence here supports raising concurrency or changing endpoints.</p>
+<p><a href="evidence.py">Grouping history</a> by the Git blob ID of failures.txt gives 109 groups across 429 deferral commits. Of these, 106 have four commits, two have two, and one has one. The 320 gaps are 10–11, 30–31 or 90–91 seconds. At <code>d6e1b05..b039170</code> only the status timestamp changed in status.json. <a href="../run.py">run.py</a> retries checkpoint publication synchronously after 10, 30 and 90 seconds. <a href="../publish.py">publish.py</a> commits before pushing and verifying. This strongly implicates checkpoint retries, though the exact failing operation is absent from these logs.</p>
+<section><table><thead><tr><th>Survey interval or quantity</th><th>Estimate</th></tr></thead><tbody>
+<tr><td>First staging commit 1131fee through input SHA</td><td>44,078 s</td></tr>
+<tr><td>Within-group deferral spans</td><td>13,872 s · 31.5%</td></tr>
+<tr><td>Minimum scheduled waits for 109 failed four-attempt calls</td><td>7,085 s · 16.1%</td></tr>
+<tr><td>36 completed batches · 10,508 frames</td><td>187.04 GB · 4.24 MB/s</td></tr>
+<tr><td>35 / 3-4 · 0 to 227 staged in 422 s</td><td>9.57 MB/s</td></tr>
+</tbody></table></section>
+<p>Rates use decimal selected bytes per elapsed second. The shorter window uses status snapshots <code>0f97530</code> and <code>4c2b320</code>. Staged counts are metadata files. The long window includes analysis, checkpointing, development and stalls. Backoff follows the 5 + 15 + 45 second schedule and can overlap sibling work. These are wall-time indicators, not a CPU profile. The logs cannot split transfer, server latency, extraction and analysis exactly. No direct bandwidth measurement was made.</p>
+<p><a href="../ranges.csv">Frozen ranges</a> require 548,888 prefixes across 1,792 detectors, or 9.770 TB before retries. The 538,380 frames outside completed batches represent 9.583 TB before cache credit, including 129 staged records at 35 / 4-3. These counts describe processing work, not independent exposure.</p>
+<h2>Patch boundaries and behavior</h2>
+<p>Repeated fetches of survey still resolved to the pinned SHA during development. Existing code already hashes the ordered names, uses two archive slots after freeze, saves stamps atomically and retries. The patch retains those mechanisms. Only <a href="../stage.py">stage.py</a> uses the new <a href="transfer.py">transfer module</a>. Inventory, other archive callers, coordinator, analysis, selections and frozen files remain unchanged.</p>
+<ul>
+<li>Reuse one Requests session per worker under the existing archive slot locks. Keep the exact 17,800,000-byte prefix, unchanged URL and 15/120-second connect/read timeouts. Close sessions after workers finish. A read timeout measures inactivity, not total elapsed time.</li>
+<li>Allow four attempts for transport interruptions and HTTP 408, 429, 500, 502, 503 or 504. Share the longest delay across staging workers via atomic <code>scratch/ffi-until</code>. Use 5/15/45 seconds plus up to one second jitter and a final 120-second cooldown, extended by valid Retry-After seconds or dates. Beyond 300 cumulative seconds of waiting per fetch, defer without shortening the deadline. Permanent errors, TLS failures and malformed ranges fail closed. Already issued requests can finish. Other programs do not read this stage-only deadline.</li>
+<li>Require 206, exact inclusive offsets, numeric consistent total, identity encoding and matching declared length if present. Reject ignored ranges before consuming the image body. Count received bytes and reject overrun. On interruption, retain complete chunks in memory and request the missing suffix with If-Match only for a strong ETag. Verify the returned ETag and total again. Missing or weak validators require a fresh prefix. No extra HEAD, multipart request or raw image cache.</li>
+<li>Collect completed futures immediately. On failure stop submitting, save successful siblings, then propagate failure without writing ready. Restart checks name, required metadata and pixel digest. Completed stamps survive process loss on the same disk. In-flight bytes do not. The original ordered list still defines ready and analysis order. A fresh machine cannot recover ignored caches from Git.</li>
+</ul>
+<h2>Cloud fixtures and measured gains</h2>
+<p>Python 3.12.14 · Requests 2.34.2 · Astropy 8.0.3 · NumPy 2.5.5 · pandas 3.1.2. Each trial staged 12 synthetic 2136 × 2078 float images with 700 positions, two workers, real extraction and disk writes. HTTP/1.1 ran on loopback with 15 ms per response. Five trials per version per scenario alternated execution order. Medians include staging overhead. The baseline loads the pinned stage source and checks archive.py against Git.</p>
+<section><table><thead><tr><th>Fixture</th><th>Base</th><th>Patch</th><th>Time saved</th></tr></thead><tbody>
+<tr><td>Uniform responses</td><td>805 ms</td><td>634 ms</td><td>21%</td></tr>
+<tr><td>60 ms extra per connection</td><td>1,027 ms</td><td>720 ms</td><td>30%</td></tr>
+<tr><td>Every third response takes 120 ms</td><td>1,029 ms</td><td>866 ms</td><td>16%</td></tr>
+</tbody></table></section>
+<p>All 30 trials used exactly 12 GETs each. Connections fell from 12 to 2. Every filename, stamp file, metadata record and ready list contributed to the same combined SHA-256 <code>04dfed624e70b2c3092cb8b13df3473c10fe6ab7c6a2926ff4f41c6c3868f0db</code>. The fixture repeats one image to isolate transport and staging. It does not validate astrophysical sensitivity.</p>
+<details><summary>Individual times in seconds, baseline then patch</summary><pre>Uniform
+1.1287 0.8053 0.7519 0.7458 1.0354
+0.6264 0.5692 0.6341 0.8475 0.7263
+Connection cost
+0.9885 1.1353 0.9168 1.0272 1.0370
+1.1608 0.7204 0.7952 0.6803 0.6386
+Uneven responses
+0.9422 1.0292 1.4201 0.8758 1.0393
+0.8338 0.8742 0.8662 1.0993 0.8432</pre></details>
+<p><strong>Interrupted transfer.</strong> A loopback server closed TCP after 10,485,760 bytes. The original retried from zero, receiving 28,285,760 body bytes total. The patch resumed at 10,485,760 and received 17,800,000 total, saving 37.1% with two GETs in both cases. Both returned SHA-256 <code>3c2aa50fc38e21cd44d947a2642f4bf78575441c09b7e9d1ac7d589696fce405</code>. A separate failed-sibling test avoided one 17.8 MB refetch. The logs do not quantify how often either saving applies.</p>
+<p><strong>Likely scale.</strong> If each avoided connection saves 60 ms and two lanes overlap perfectly, eliminating roughly 535,000 handshakes could save about 4.5 hours over the remaining queue. At 9.57 MB/s that is around 1.6% of transfer time. Actual connection costs and reuse are unknown. Local timing varies and omits WAN bandwidth and TLS. During sustained 503s expect zero useful throughput and potentially longer pauses. Checkpoint delays could overlap future work only where service has recovered and verified-checkpoint rules permit it.</p>
+<h2>Reproduce offline</h2>
+<p>From the branch root with full Git history and project dependencies, run the following. All 26 tests passed, including detection regressions, bad ranges, transient and permanent statuses, dates, long cooldowns, changed objects, corrupt caches and interrupted staging.</p>
+<pre>export NO_PROXY=127.0.0.1
+.venv/bin/python -m pytest -q acquisition test_detect.py
+.venv/bin/python -m acquisition.evidence
+.venv/bin/python -m acquisition.interruption
+.venv/bin/python -m acquisition.bench</pre>
+<h2>Integration and rollback for the survey owner</h2>
+<ol>
+<li>At a quiet detector boundary, compare current stage.py, archive.py and run.py with the pinned SHA. If equivalent changes landed, audit those against these tests and skip duplicate changes. Otherwise review commits 17905fe and 87c5125 together on a private integration branch. Rerun the offline commands. Preserve all existing cooldowns and locks.</li>
+<li>Only the survey owner should enable the patch on the next already scheduled detector. Check ordered names, sample count, hashes, unchanged frame quality records and batch audit before accepting it. Compare normal stage log timestamps, bytes resumed, retries, response IDs and time to verified checkpoint. Keep at most two archive requests. Treat validation failures as incomplete acquisition.</li>
+<li>On mismatch, repeated protocol errors or regression, stop at a safe boundary, retain logs and caches, honor any outstanding deadline and revert the integration change. Recheck affected partial records before using the previous stage implementation. Never mark failed work complete or release caches before verification.</li>
+<li>Separately instrument checkpoint failure location and elapsed push/verification time. Consider retrying the same immutable commit under the sole writer instead of regenerating identical status commits. Removing commits alone saves little if synchronous retry sleeps remain. Preserve verification before cleanup and the required checkpoint cadence. No coordinator changes were made.</li>
+</ol>
+<footer><h2>Primary references</h2>
+<p><a href="https://www.rfc-editor.org/rfc/rfc9110.html#section-10.2.3">RFC 9110 §10.2.3</a> on Retry-After,
+<a href="https://www.rfc-editor.org/rfc/rfc9110.html#section-14.4">§14.4</a> on Content-Range,
+<a href="https://www.rfc-editor.org/rfc/rfc9110.html#section-15.6.4">§15.6.4</a> on 503,
+<a href="https://github.com/boto/botocore/blob/develop/botocore/data/s3/2006-03-01/service-2.json">AWS S3 service model</a> for GetObject Range, IfMatch and SlowDown,
+<a href="https://github.com/psf/requests/blob/main/docs/user/advanced.rst">Requests advanced usage</a> on streaming and keep-alive. Documentation was read from project sources. No astronomy service was queried.</p></footer>
+</body></html>
