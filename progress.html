@@ -1,5 +1,5 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Staging sector 33 detector 1-4&quot;,
+  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
   &quot;fields_processed&quot;: 1747,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -11,8 +11,8 @@
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Continue frame checks then analyze&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T08:02:47+00:00&quot;,
+  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T08:02:52+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 83,
   &quot;sectors_projected&quot;: 83,
@@ -37,7 +37,7 @@
   &quot;staged_frames&quot;: {
     &quot;33_1-4&quot;: 274
   },
-  &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits\n\n&quot;,
+  &quot;error_log&quot;: &quot;)\n      ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/archive.py\&quot;, line 15, in get\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/011/1-4/tess2021011125909-s0033-1-4-0203-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
   &quot;review&quot;: &quot;6767975 provisional trigger failed full cadence support test&quot;
 }

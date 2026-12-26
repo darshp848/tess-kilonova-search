@@ -14,3 +14,16 @@ Skydex, MAST bulk scripts, TESSCut, HEASARC GBM and Swift BAT catalogs read. Swi
     raise HTTPError(http_error_msg, response=self)
 requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/007/4-3/tess2021007125909-s0033-4-3-0203-s_ffic.fits
 
+2026-12-26T08:02:52+00:00 33 1-4 ile "/workspace/tess-kilonova-search/stage.py", line 47, in <module>
+    stage(int(sys.argv[1]),sys.argv[2])
+  File "/workspace/tess-kilonova-search/stage.py", line 42, in stage
+    extract(n,m,root)
+  File "/workspace/tess-kilonova-search/stage.py", line 23, in extract
+    b=get(url(n),span=17800000)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/tess-kilonova-search/archive.py", line 15, in get
+    r.raise_for_status()
+  File "/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0033/2021/011/1-4/tess2021011125909-s0033-1-4-0203-s_ffic.fits
+
