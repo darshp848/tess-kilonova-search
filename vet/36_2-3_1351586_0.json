@@ -1,0 +1,56 @@
+{
+ "source": "ledger/36/2-3/1351586.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=167.883000+-33.791850&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "967d0d6397d80e663af1de5a32731dfbe08bde89dad05222227c8e6fcde7d406",
+   "count": 17,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "30.712\t5402479421352770944\t167.87519984950\t-33.79739606259\t21.084910\tNOT_AVAILABLE\t         \t         \t",
+    "64.003\t5402479451417277952\t167.86421700590\t-33.80036118133\t20.013110\tNOT_AVAILABLE\t   0.4189\t    0.577\t   -5.994",
+    "58.153\t5402479451417279104\t167.86555699179\t-33.79897878841\t19.827036\tNOT_AVAILABLE\t   0.4597\t  -10.803\t    3.023",
+    "10.861\t5402479485776276352\t167.87969320641\t-33.79060507839\t17.792753\tNOT_AVAILABLE\t   0.3202\t   -3.389\t   -0.150",
+    "13.741\t5402479490072247040\t167.87878426892\t-33.79336456117\t20.739843\tNOT_AVAILABLE\t   1.6882\t  -17.401\t    2.318",
+    "64.352\t5402479588856233728\t167.90291577788\t-33.79860403719\t18.359575\tNOT_AVAILABLE\t   5.7784\t    8.762\t    3.798",
+    "56.188\t5402479588856235392\t167.90113933510\t-33.79589454028\t19.771124\tNOT_AVAILABLE\t   0.3926\t   -8.839\t    1.493",
+    "46.761\t5402479593150806912\t167.89476454234\t-33.80040191247\t20.317085\tNOT_AVAILABLE\t   0.5654\t   -7.716\t   -0.251",
+    "45.425\t5402479795014672000\t167.89262152409\t-33.78208936375\t19.881910\tNOT_AVAILABLE\t   0.3580\t    3.270\t   -3.078",
+    " 3.806\t5402479799308640768\t167.88292562376\t-33.79079457079\t19.983067\tNOT_AVAILABLE\t   0.2262\t   -5.481\t    0.831"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=167.883000+-33.791850&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=167.883000+-33.791850&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=167.883000+-33.791850&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300114748+..+1300330748",
+   "sha": "4673a8a74f4dd16c2dc277ff8c32740682778270be252898fe75bff3635cbc13",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459294.125&-ra=167.883&-dec=-33.79185&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "10dcb4c660a327ce24885445ef679f2ea00568907602a3a56106a93cbb072c07",
+   "preview": "# Flag: -1\n# Ticket: 188567105592693602\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459294.125 not spanned by SkyBoT database\n"
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.712573483250527
+}
