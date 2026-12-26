@@ -33,7 +33,12 @@ def inventory(s):
                 p=P('cache/'+n+'.hdr')
                 if not p.exists():save(p,get(url(n),span=28800))
                 b=p.read_bytes()
-                h,_=header(b)
+                try:h,_=header(b)
+                except OSError as ex:
+                    if "missing END" not in str(ex):raise
+                    b=get(url(n),span=115200)
+                    h,_=header(b)
+                    save(p,b)
                 if h.get('DQUALITY')==0 and 'CRVAL1' in h:break
             else:raise ValueError(('WCS',s,k))
             rows[k]=dict(name=n,sha256=sha(b),count=len(sub),ra=h['CRVAL1'],dec=h['CRVAL2'])

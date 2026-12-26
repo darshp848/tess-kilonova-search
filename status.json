@@ -1,5 +1,5 @@
 {
-  "phase": "Reviewed both 2-2 triggers, staging 2-4 and projecting remaining sectors",
+  "phase": "Freeze all 112 sector footprints and host denominators",
   "fields_processed": 3481,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,12 +11,12 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Recover missing ranges, check repeats and freeze all projections",
-  "utc": "2026-12-26T09:08:13+00:00",
+  "next": "Complete staged detector ranges and review remaining triggers",
+  "utc": "2026-12-26T09:14:06+00:00",
   "initial_tiles": 4,
-  "sectors_indexed": 108,
-  "sectors_projected": 108,
-  "projected_visits": 1240233,
+  "sectors_indexed": 112,
+  "sectors_projected": 112,
+  "projected_visits": 1282734,
   "hosts": 235067,
   "initial_fast_hits": 18,
   "initial_fast_injected": 96,
@@ -37,7 +37,7 @@
   "staged_frames": {
     "33_4-2": 94,
     "33_2-3": 0,
-    "33_2-4": 24,
+    "33_2-4": 241,
     "33_1-1": 0,
     "33_3-4": 0,
     "33_2-1": 0,
@@ -64,5 +64,14 @@
     "sector": 33,
     "det": "1-4",
     "utc": "2026-12-26T08:00:07+00:00"
+  },
+  "manifest": {
+    "sectors": 112,
+    "galaxy_sectors": 1281792,
+    "unique_hosts_projected": 228754,
+    "no_footprint": 6313,
+    "detectors": 1792,
+    "checksum": "1bc91b47c4b7f929af458a6efcbb897d995a2e417fc588580a71cc88ab4a1bfa",
+    "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   }
 }
