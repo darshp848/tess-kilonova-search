@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 33 detector 1-2 analyzed",
+  "phase": "Staging sector 33 detector 3-4",
   "fields_processed": 6874,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T10:58:39+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T11:01:00+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -40,7 +40,7 @@
     "34_2-4": 0,
     "33_1-1": 0,
     "33_3-3": 0,
-    "33_3-4": 0,
+    "33_3-4": 96,
     "33_4-1": 0,
     "33_1-3": 0,
     "34_3-1": 0

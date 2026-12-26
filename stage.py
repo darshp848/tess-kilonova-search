@@ -16,11 +16,9 @@ def positions(s,k):
     m['iy']=np.rint(m.y).astype(int)
     m['edge']=~(m.ix.between(52,2083)&m.iy.between(8,2039))
     return m.reset_index(drop=True)
-def extract(n,m,root):
+def extract(n,m,root,b):
     out=root/(n+'.npy')
     rec=root/(n+'.json')
-    if rec.exists() and out.exists():return
-    b=get(url(n),span=17800000)
     h,start=header(b)
     assert h['NAXIS1']==2136 and h['NAXIS2']==2078 and h['BITPIX']==-32 and str(h['CAMERA'])==n[24] and str(h['CCD'])==n[26]
     a=np.frombuffer(b,dtype='>f4',count=2136*2078,offset=start).reshape(2078,2136)
@@ -38,9 +36,29 @@ def stage(s,k):
     names=samples(s,k)
     assert len(names)>0
     print(utc(),s,k,len(m),len(names),flush=True)
-    for j,n in enumerate(names):
-        extract(n,m,root)
-        if j%10==0:print(utc(),s,k,j,n,flush=True)
+    from concurrent.futures import ThreadPoolExecutor
+    from collections import deque
+    schedule=pd.read_csv("ranges.csv")
+    row=schedule[(schedule.sector==s)&(schedule.det==k)].iloc[0]
+    assert row.samples==len(names) and sha(("\n".join(names)+"\n").encode())==row.names_sha256
+    def need(n):
+        p=root/(n+".npy")
+        rec=root/(n+".json")
+        return not (p.exists() and rec.exists() and sha(p.read_bytes())==json.loads(rec.read_text())["pixels"])
+    queue=iter([(j,n) for j,n in enumerate(names) if need(n)])
+    parallel=2 if P("manifest.csv").exists() else 1
+    with ThreadPoolExecutor(max_workers=parallel) as pool:
+        pending=deque()
+        def submit():
+            try:j,n=next(queue)
+            except StopIteration:return
+            pending.append((j,n,pool.submit(get,url(n),span=17800000)))
+        for _ in range(parallel):submit()
+        while pending:
+            j,n,task=pending.popleft()
+            extract(n,m,root,task.result())
+            if j%10==0:print(utc(),s,k,j,n,flush=True)
+            submit()
     atomic(root/'ready',json.dumps(names))
 if __name__=='__main__':
     guard=lock('stage')
