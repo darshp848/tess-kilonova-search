@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 35 archive backoff after HTTP 503",
+  "phase": "Detector acquisition deferred",
   "fields_processed": 24874,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Resume partial ranges, retry deferred detectors and synchronize private checkpoints",
-  "utc": "2026-12-26T18:51:05+00:00",
+  "next": "Retry after backoff while processing other detectors",
+  "utc": "2026-12-26T18:51:57+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
