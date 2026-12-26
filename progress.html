@@ -1,16 +1,24 @@
 <!doctype html><meta charset=utf-8><title>Survey progress</title><style>body{font:17px system-ui;margin:6%;color:#183548}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>TESS nearby galaxy survey</h1><pre>{
-  &quot;phase&quot;: &quot;Calibration and footprint inventory&quot;,
-  &quot;fields_processed&quot;: 0,
+  &quot;phase&quot;: &quot;Initial S33 science and calibration&quot;,
+  &quot;fields_processed&quot;: 4,
   &quot;checks&quot;: [
-    &quot;GLADE+ OK&quot;,
-    &quot;Hydra I development S36 C2 CCD4 3467 usable cadences&quot;
+    &quot;GLADE+ and S36 preflight passed&quot;,
+    &quot;SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger&quot;
   ],
   &quot;errors&quot;: [
     &quot;CDS ReadMe unavailable, used Harvard schema&quot;,
     &quot;TNS object HTTP 403, SN coordinates from arXiv 1903.08665&quot;
   ],
-  &quot;invocation&quot;: &quot;.venv/bin/python archive.py&quot;,
-  &quot;next&quot;: &quot;Verify SN and project 239153 catalog rows after deduplication&quot;,
-  &quot;utc&quot;: &quot;2026-12-26T06:04:16+00:00&quot;
+  &quot;invocation&quot;: &quot;OPENBLAS_NUM_THREADS=1 .venv/bin/python calibration.py ; .venv/bin/python inventory.py ; .venv/bin/python project.py&quot;,
+  &quot;next&quot;: &quot;Stage detector samples and extend projections&quot;,
+  &quot;utc&quot;: &quot;2026-12-26T06:06:39+00:00&quot;,
+  &quot;initial_tiles&quot;: 4,
+  &quot;sectors_indexed&quot;: 9,
+  &quot;sectors_projected&quot;: 7,
+  &quot;projected_visits&quot;: 81105,
+  &quot;hosts&quot;: 235067,
+  &quot;initial_fast_hits&quot;: 18,
+  &quot;initial_fast_injected&quot;: 96,
+  &quot;initial_triggers&quot;: 0
 }
 </pre>

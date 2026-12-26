@@ -1,15 +1,23 @@
 {
-  "phase": "Calibration and footprint inventory",
-  "fields_processed": 0,
+  "phase": "Initial S33 science and calibration",
+  "fields_processed": 4,
   "checks": [
-    "GLADE+ OK",
-    "Hydra I development S36 C2 CCD4 3467 usable cadences"
+    "GLADE+ and S36 preflight passed",
+    "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
   ],
   "errors": [
     "CDS ReadMe unavailable, used Harvard schema",
     "TNS object HTTP 403, SN coordinates from arXiv 1903.08665"
   ],
-  "invocation": ".venv/bin/python archive.py",
-  "next": "Verify SN and project 239153 catalog rows after deduplication",
-  "utc": "2026-12-26T06:04:16+00:00"
+  "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python calibration.py ; .venv/bin/python inventory.py ; .venv/bin/python project.py",
+  "next": "Stage detector samples and extend projections",
+  "utc": "2026-12-26T06:06:39+00:00",
+  "initial_tiles": 4,
+  "sectors_indexed": 9,
+  "sectors_projected": 7,
+  "projected_visits": 81105,
+  "hosts": 235067,
+  "initial_fast_hits": 18,
+  "initial_fast_injected": 96,
+  "initial_triggers": 0
 }
