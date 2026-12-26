@@ -1,6 +1,6 @@
 {
-  "phase": "Sector 35 detector 2-3 analyzed",
-  "fields_processed": 23525,
+  "phase": "Sector 35 detector 2-4 analyzed",
+  "fields_processed": 24463,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -12,7 +12,7 @@
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T18:09:22+00:00",
+  "utc": "2026-12-26T18:09:48+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 23521,
-    "edge": 341,
+    "searched": 24459,
+    "edge": 351,
     "coverage": 0,
     "development": 0,
-    "positive": 27,
+    "positive": 28,
     "reverse": 133,
-    "negative": 32,
-    "displaced": 43,
-    "trials": 19400931,
-    "reverse_trials": 19400931
+    "negative": 34,
+    "displaced": 44,
+    "trials": 20008755,
+    "reverse_trials": 20008755
   },
-  "detectors_complete": 34,
+  "detectors_complete": 35,
   "staged_frames": {
     "35_2-2": 0,
     "35_3-4": 0,
@@ -74,10 +74,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 27,
+    "bulk_events": 28,
     "with_assessment": 27,
     "ztf_responses": 19,
-    "ztf_unresolved": 8
+    "ztf_unresolved": 9
   },
   "completed_sectors": [
     33,
