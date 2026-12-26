@@ -1,6 +1,6 @@
 {
-  "phase": "Detector acquisition deferred",
-  "fields_processed": 7731,
+  "phase": "Sector 33 detector 4-1 analyzed",
+  "fields_processed": 8351,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T11:52:17+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T11:55:06+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 7727,
-    "edge": 139,
+    "searched": 8347,
+    "edge": 149,
     "coverage": 0,
     "development": 0,
     "positive": 3,
     "reverse": 8,
     "negative": 8,
-    "displaced": 5,
-    "trials": 6529770,
-    "reverse_trials": 6529770
+    "displaced": 8,
+    "trials": 7054290,
+    "reverse_trials": 7054290
   },
-  "detectors_complete": 12,
+  "detectors_complete": 13,
   "staged_frames": {
     "33_3-1": 0,
     "34_2-2": 0,
@@ -42,7 +42,6 @@
     "34_2-4": 0,
     "34_3-4": 0,
     "33_3-3": 0,
-    "33_4-1": 156,
     "33_1-3": 0,
     "34_3-1": 0
   },
