@@ -4,19 +4,39 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=172.912000+-35.382070&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "9d308dc83685387fcedced58f838348c75be6d0464f17ca929b46f6d66ca3150",
+   "count": 16,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "48.323\t5398557390362470528\t172.90814844931\t-35.39512056324\t20.545350\tNOT_AVAILABLE\t   1.5135\t   14.421\t   -8.605",
+    "72.564\t5398557390363163392\t172.91080347016\t-35.40220306286\t19.945465\tNOT_AVAILABLE\t  -0.8541\t   -6.557\t   -0.305",
+    "52.492\t5398557394658321024\t172.90993178373\t-35.39655332803\t11.365904\tNOT_AVAILABLE\t   4.4867\t  -10.863\t   -9.487",
+    "64.445\t5398557424721214976\t172.92163826446\t-35.39815484261\t19.820726\tNOT_AVAILABLE\t   0.3152\t  -25.842\t   -7.790",
+    "54.600\t5398557424721217280\t172.92171471443\t-35.39500449126\t21.025011\tNOT_AVAILABLE\t         \t         \t",
+    "45.953\t5398557424721221504\t172.92559478227\t-35.38840190147\t19.742838\tNOT_AVAILABLE\t   0.4092\t   -2.612\t   -2.260",
+    "56.102\t5398557429018926208\t172.91722561260\t-35.39706034342\t19.593565\tNOT_AVAILABLE\t  -0.1012\t  -12.017\t   -1.810",
+    "59.858\t5398557459080967296\t172.93225510299\t-35.38013530112\t18.010880\tNOT_AVAILABLE\t   0.3421\t   -3.076\t   -0.529",
+    "72.244\t5398557463378745728\t172.93469276788\t-35.38984433945\t21.389332\tNOT_AVAILABLE\t         \t         \t",
+    "46.242\t5398557497735530240\t172.91265646635\t-35.39490371281\t19.646765\tNOT_AVAILABLE\t   0.5434\t   -5.159\t   -1.304"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=172.912000+-35.382070&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "176ba4bc925edeec94673a4a5eb414441a68ed97c1244c001f0cef0c38b83710",
+   "count": 0,
+   "preview": []
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=172.912000+-35.382070&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=172.912000+-35.382070&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+   "sha": "97db57939ad03aa0c43aa821e27f0965cb6dda662c2ca3a6b1735c5c386eef8c",
+   "count": 0,
+   "preview": []
   },
   "GraceDB": {
    "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
