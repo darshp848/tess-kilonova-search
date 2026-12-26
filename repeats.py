@@ -29,10 +29,11 @@ def check(m,s):
 if __name__=='__main__':
     guard=lock('source')
     pending=[]
-    for p in P('ledger/33/2-2').glob('[0-9]*.json'):
+    for p in P('ledger').glob('*/*/[0-9]*.json'):
+        if p.stem=='8901961':continue
         m=json.loads(p.read_text())
         for index in P('index').glob('*.fields'):
-            if index.stem!='33' and re.search(r'^'+p.stem+',',index.read_text(),re.M):pending.append((m,int(index.stem)))
+            if index.stem!=p.parent.parent.name and re.search(r'^'+p.stem+',',index.read_text(),re.M):pending.append((m,int(index.stem)))
     while pending:
         m,s=pending.pop(0)
         try:check(m,s)

@@ -12,6 +12,8 @@ def probes(ra,dec,t):
     yield 'GraceDB','https://gracedb.ligo.org/api/v2/superevents/?'+urlencode({'query':f'{gps-172800} .. {gps+43200}'})
 def query(name,u):
     path=P('cache/vet-'+sha(u.encode()))
+    if path.exists() and (not path.stat().st_size or b"STDB_ERR" in path.read_bytes()):
+        path.rename(path.with_suffix(".failed-"+str(int(time.time()))))
     if not path.exists():save(path,get(u,5000000))
     b=path.read_bytes()
     text=b.decode(errors='replace')
@@ -22,7 +24,7 @@ def query(name,u):
         data=json.loads(b)
         out=dict(count=len(data['superevents']),ids=[v['superevent_id'] for v in data['superevents']])
     elif name=='SkyBoT':
-        if not text.startswith('#'):raise ValueError(text[:100])
+        if not text.startswith('#'):raise ValueError(text[:100] or "empty response")
         out=dict(preview=text[:1800])
     else:
         if '#Table' not in text or '#ERROR' in text:raise ValueError(text[-240:])
