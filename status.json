@@ -1,6 +1,6 @@
 {
-  "phase": "Sector 33 detector 3-4 analyzed",
-  "fields_processed": 7472,
+  "phase": "Sector 33 detector 1-1 analyzed",
+  "fields_processed": 7731,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -12,7 +12,7 @@
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T11:08:11+00:00",
+  "utc": "2026-12-26T11:15:05+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,23 +22,22 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 7468,
-    "edge": 136,
+    "searched": 7727,
+    "edge": 139,
     "coverage": 0,
     "development": 0,
     "positive": 3,
     "reverse": 8,
     "negative": 8,
     "displaced": 5,
-    "trials": 6312987,
-    "reverse_trials": 6312987
+    "trials": 6529770,
+    "reverse_trials": 6529770
   },
-  "detectors_complete": 11,
+  "detectors_complete": 12,
   "staged_frames": {
     "33_3-1": 0,
     "34_4-3": 0,
     "34_2-4": 0,
-    "33_1-1": 0,
     "33_3-3": 0,
     "33_4-1": 0,
     "33_1-3": 0,
