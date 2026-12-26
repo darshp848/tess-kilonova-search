@@ -1,0 +1,87 @@
+{
+ "source": "ledger/34/3-3/1161186.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=92.045418+-46.859886&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "ebe239cc06b6c62c1057dcdf40a166479c651a176f3ba1d2a014e999c33b2886",
+   "count": 14,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "63.152\t5566616784890236800\t092.04798441158\t-46.87734020921\t15.357781\tNOT_AVAILABLE\t   0.9833\t    0.741\t    7.153",
+    "68.223\t5566617089831746816\t092.06603873380\t-46.87254967855\t19.957182\tNOT_AVAILABLE\t   1.9212\t   -1.404\t    3.444",
+    "55.017\t5566617158551183488\t092.05338539903\t-46.87416487761\t16.912556\tNOT_AVAILABLE\t   0.2789\t   -1.036\t    7.100",
+    "56.991\t5566617158551186048\t092.06392797233\t-46.86939663325\t19.638777\tNOT_AVAILABLE\t  -0.3103\t    3.261\t   -1.338",
+    "52.797\t5566617162846135808\t092.06674008867\t-46.85830100464\t20.044714\tNOT_AVAILABLE\t   0.7419\t    1.385\t   11.302",
+    "62.204\t5566617162847357568\t092.07066946671\t-46.85923729318\t15.207542\tNOT_AVAILABLE\t   1.0283\t    0.696\t    0.951",
+    "65.733\t5566617502148569856\t092.02320704039\t-46.87002416012\t19.681496\tNOT_AVAILABLE\t   0.0048\t    4.537\t    0.286",
+    " 0.230\t5566617540805001856\t092.04551064462\t-46.85987825533\t20.019632\tNOT_AVAILABLE\t         \t         \t",
+    "55.437\t5566617575164213888\t092.02381750442\t-46.85553194960\t16.138634\tNOT_AVAILABLE\t   1.8378\t   22.178\t   -5.335",
+    "43.744\t5566617605227796864\t092.04179523129\t-46.84799020402\t19.694845\tNOT_AVAILABLE\t   0.1111\t    5.525\t   -2.505"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=92.045418+-46.859886&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "80fb6d00774accac7732f992c8a4633ee18638cee1eee70b4e07ad552a41c338",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=92.045418+-46.859886&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "785827a04babc614f9b11d0a61487ad0d7cc322f7726912a452679b9cfa083a6",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=92.045418+-46.859886&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "97a01b815b7121a7036fae05fb0dcafcd570b27c6d136daff570595cf8913a67",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459234.875&-ra=92.045418&-dec=-46.859886&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1294995548+..+1295211548",
+   "sha": "b39908c0f586adc78d5935ebfa235c76b48e4e3dd77415e2ea0aabd957ea2b25",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected, probable V0356 Pup eclipse contamination",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210119121",
+    "dt": -1.2532522658002563,
+    "separation_deg": 70.9952940645757,
+    "error": "0.05",
+    "error_unit": "deg",
+    "t90": "0.048"
+   },
+   {
+    "name": "bn210120299",
+    "dt": -0.07507073180022417,
+    "separation_deg": 88.8870208381379,
+    "error": "0",
+    "error_unit": "deg",
+    "t90": "22.2047"
+   },
+   {
+    "name": "210119A",
+    "dt": -1.2532617537945043,
+    "separation_deg": 71.02783260383409,
+    "error": "1.5",
+    "error_unit": "arcmin",
+    "t90": "0.06"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -21.52624468362208,
+ "assessment": "34_six.html"
+}

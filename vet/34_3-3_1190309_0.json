@@ -1,0 +1,80 @@
+{
+ "source": "ledger/34/3-3/1190309.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=94.776726+-42.937466&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "50915b5f8305b973218cda2086a655acaf4df5f1c0d2cd94cb9102d9c7e9922c",
+   "count": 16,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "58.781\t5568575388759896704\t094.77854259735\t-42.95373992061\t21.603266\tNOT_AVAILABLE\t         \t         \t",
+    "50.022\t5568575393056919296\t094.78539739743\t-42.94982647215\t18.960999\tNOT_AVAILABLE\t   0.3481\t    1.360\t    7.133",
+    "64.808\t5568575423119640192\t094.79955658822\t-42.94415549683\t19.346740\tNOT_AVAILABLE\t   1.7633\t    1.562\t   17.434",
+    "61.208\t5568575427415248768\t094.79967262192\t-42.94008751005\t21.088865\tNOT_AVAILABLE\t         \t         \t",
+    "70.356\t5568575427415249280\t094.80341616124\t-42.93784367986\t20.931608\tNOT_AVAILABLE\t         \t         \t",
+    "62.912\t5568586761833300096\t094.75997994994\t-42.94992075372\t15.792760\tNOT_AVAILABLE\t   0.7095\t   -0.649\t    4.095",
+    "69.295\t5568586761834094848\t094.76250495068\t-42.95365698011\t20.035196\tNOT_AVAILABLE\t   0.5082\t    8.209\t    8.010",
+    "50.388\t5568587036712003328\t094.75770420688\t-42.93606229841\t19.984165\tNOT_AVAILABLE\t   1.9682\t    4.626\t   15.472",
+    "62.056\t5568587041006778368\t094.75672731265\t-42.92836940593\t20.288847\tNOT_AVAILABLE\t   0.4095\t   -2.874\t    7.036",
+    "66.881\t5568587041008215040\t094.75138370055\t-42.93843274329\t12.463665\tNOT_AVAILABLE\t  13.6887\t  199.519\t   76.820"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=94.776726+-42.937466&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "e7be0133da567f1cb6a7f9e5658df16f6882d08592b8bfb6b1e2c03e437fcd0a",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=94.776726+-42.937466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "4a72db96a507e05f0d8ab15dd0cdd7d2ad4b83d747263bf1cfd4a5c2250989b3",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=94.776726+-42.937466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "6e33573baf65881eeacdc14c699dfd0d77f8de89373aa20a6707a325fa11f0d4",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459242.375&-ra=94.776726&-dec=-42.937466&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "baeacea1f5aa7185d31035877fe475e2d8a3ac1d864a962989de8f3a69dcbf77",
+   "preview": "# Flag: -1\n# Ticket: 188565953512099702\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459242.375 not spanned by SkyBoT database\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295643548+..+1295859548",
+   "sha": "38b28b97d1bdc19431c84b61ddda708724ff6385b0664b2957e7b6dd3ff0e876",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected, likely mixed stellar and sky residual, moderate confidence",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.4574644174281275,
+    "separation_deg": 28.075467535356843,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.6059467054292327,
+    "separation_deg": 83.81518252634451,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -19.07648656190015,
+ "assessment": "34_six.html"
+}

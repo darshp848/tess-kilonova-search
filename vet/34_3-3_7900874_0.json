@@ -1,0 +1,80 @@
+{
+ "source": "ledger/34/3-3/7900874.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=98.836563+-43.010764&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "e52d376bb1ef439f8b1ddffb7eac3998782ffa0ece25fcbe6bad896973a5530a",
+   "count": 19,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "45.067\t5569283646046825728\t098.82127591084\t-43.01640044282\t19.123722\tNOT_AVAILABLE\t   1.4387\t  -14.413\t    7.313",
+    "63.766\t5569283646046827648\t098.81316038140\t-43.01533826038\t19.280863\tNOT_AVAILABLE\t   0.7324\t   -1.834\t    1.094",
+    "64.553\t5569283650342779264\t098.81504549165\t-43.01936664488\t20.110847\tNOT_AVAILABLE\t         \t         \t",
+    "63.929\t5569283650344344448\t098.81529464857\t-43.01933834345\t16.802418\tNOT_AVAILABLE\t   0.8264\t    2.752\t    9.279",
+    "59.658\t5569284852935193600\t098.84474197454\t-43.02621923808\t16.744236\tNOT_AVAILABLE\t   0.6663\t    1.259\t    4.054",
+    "60.380\t5569285054796090240\t098.82975289688\t-43.02678005191\t17.602926\tNOT_AVAILABLE\t   0.2344\t   -0.087\t    5.187",
+    "54.327\t5569285059093621376\t098.83021248369\t-43.02512270705\t16.115137\tNOT_AVAILABLE\t   0.4149\t   -1.624\t   11.361",
+    "49.547\t5569285059094227840\t098.83311402659\t-43.02429420711\t21.062582\tNOT_AVAILABLE\t         \t         \t",
+    "47.910\t5569285089155842944\t098.85463142495\t-43.01236267813\t19.351538\tNOT_AVAILABLE\t   0.0443\t    1.749\t    4.434",
+    "52.234\t5569285089155852288\t098.85419473362\t-43.00410967799\t17.123384\tNOT_AVAILABLE\t   1.3336\t   -4.336\t    8.049"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=98.836563+-43.010764&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "0a9fdc4cd52a2f78b53baa31add2bc744611edb3d57ec59dc261db6c1c3b058e",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=98.836563+-43.010764&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "0bab3d851f2351caf5451e99e508c4c9f259d20377c5455b938de95283d40800",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=98.836563+-43.010764&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "b1a9767ea6a408e1871225bfb1e02cb50f8156c473019b42d66e62dca88c26c2",
+   "count": 0,
+   "preview": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459242.375&-ra=98.836563&-dec=-43.010764&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "9b3b79dfb3f724a3f637d661fb649da3ba06d0b6493f2235ef8c3e0f179d95dc",
+   "preview": "# Flag: -1\n# Ticket: 188565951855045402\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459242.375 not spanned by SkyBoT database\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1295643548+..+1295859548",
+   "sha": "38b28b97d1bdc19431c84b61ddda708724ff6385b0664b2957e7b6dd3ff0e876",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Rejected, full cadence fails, off-center change",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210126417",
+    "dt": -1.4574644174281275,
+    "separation_deg": 29.03427481779513,
+    "error": "3.85",
+    "error_unit": "deg",
+    "t90": "61.4412"
+   },
+   {
+    "name": "bn210127268",
+    "dt": -0.6059467054292327,
+    "separation_deg": 85.55450245614554,
+    "error": "7.06",
+    "error_unit": "deg",
+    "t90": "33.28"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.66504292574634,
+ "assessment": "34_six.html"
+}
