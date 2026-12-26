@@ -27,10 +27,10 @@ def dense_check(p):
         r,d,u,b=score(t,a)
         m.update(results=r,bins=u.tolist(),apertures=b.tolist())
         atomic(file,json.dumps(m))
-def catalog_check(p):
+def catalog_check(p,group=None):
     f=json.loads(p.read_text())
     for j,e in enumerate(f['events']):
-        inspect_event(p,j)
+        inspect_event(p,j,group)
 def checks(p):
     dense_check(p)
     catalog_check(p)

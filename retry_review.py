@@ -1,6 +1,8 @@
 from review import *
 import traceback
 from dossier import render
+groups=[{'Gaia','VSX','ASASSN','AGN','GraceDB'},{'SkyBoT'},{'ZTF'}]
+required=set.union(*groups)
 def unresolved(p):
     f=json.loads(p.read_text())
     prefix=f'{p.parent.parent.name}_{p.parent.name}_{p.stem}'
@@ -9,7 +11,9 @@ def unresolved(p):
         path=P(f'vet/{prefix}_{j}.json')
         if not path.exists():return True
         m=json.loads(path.read_text())
-        if any(k!='SkyBoT' and 'unavailable' in v for k,v in m['checks'].items()):return True
+        if required-m['checks'].keys():return True
+        for k,v in m['checks'].items():
+            if 'unavailable' in v and (k!='SkyBoT' or '503' in v['unavailable'] or 'timed out' in v['unavailable']):return True
     return False
 if __name__=='__main__':
     guard=lock('vet')
@@ -22,8 +26,10 @@ if __name__=='__main__':
                 render(p)
             if unresolved(p):pending.append(p)
         if not pending:break
-        for action in (dense_check,catalog_check):
+        for group in [None,*groups]:
             for p in pending:
-                try:action(p)
+                try:
+                    if group is None:dense_check(p)
+                    else:catalog_check(p,group)
                 except Exception:traceback.print_exc()
         if any(unresolved(p) for p in pending):time.sleep(300)

@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 34 detector 4-1 analyzed",
+  "phase": "Staging sector 34 detector 1-2",
   "fields_processed": 15650,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-26T15:02:47+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-26T15:09:51+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -41,7 +41,7 @@
     "34_2-3": 0,
     "34_1-4": 0,
     "34_3-2": 0,
-    "34_1-2": 0,
+    "34_1-2": 187,
     "34_4-2": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/archive.py\", line 24, in get\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0034/2021/014/1-1/tess2021014055909-s0034-1-1-0204-s_ffic.fits\n\n",

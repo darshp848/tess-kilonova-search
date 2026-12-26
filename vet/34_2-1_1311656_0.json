@@ -4,23 +4,53 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=111.692993+-23.852680&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=111.692993+-23.852680&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200"
+   "sha": "5a4aeb72c20d73e62f1c4996ba4e699182344416d8cffe8e53690866d71af7f9",
+   "count": 113,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "74.181\t5617025269855742208\t111.68363022513\t-23.87142253343\t21.098640\tNOT_AVAILABLE\t         \t         \t",
+    "54.986\t5617025471721540352\t111.68335161726\t-23.86515188078\t20.359058\tNOT_AVAILABLE\t  -0.1929\t   -1.092\t    1.808",
+    "69.952\t5617025471721541888\t111.67536350324\t-23.86352512268\t19.802270\tNOT_AVAILABLE\t   0.1352\t   -2.126\t    0.477",
+    "71.776\t5617025471721543168\t111.67364243593\t-23.86186262677\t18.166920\tNOT_AVAILABLE\t   0.7014\t   -3.426\t    7.243",
+    "63.800\t5617025471721544832\t111.67549418514\t-23.86029305803\t19.271004\tNOT_AVAILABLE\t   0.6113\t   -0.504\t    1.527",
+    "60.013\t5617025476014165888\t111.68525040657\t-23.86777183009\t19.064898\tNOT_AVAILABLE\t   0.0877\t   -1.392\t    0.855",
+    "57.394\t5617025476014167168\t111.68250207608\t-23.86541250694\t19.630417\tNOT_AVAILABLE\t  -0.0679\t   -1.774\t    1.507",
+    "66.832\t5617025476014172544\t111.68151288800\t-23.86799058702\t20.078770\tNOT_AVAILABLE\t  -0.5541\t   -1.385\t    2.029",
+    "74.612\t5617025476014177408\t111.67686096138\t-23.86723636857\t20.177504\tNOT_AVAILABLE\t   0.1410\t   -1.298\t    1.448",
+    "53.633\t5617025476016019328\t111.68016278521\t-23.86185952454\t21.097890\tNOT_AVAILABLE\t         \t         \t"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=111.692993+-23.852680&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=111.692993+-23.852680&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200"
+   "sha": "d0a7bcde3d2d7dc3fb816760a3c45c24e66f6385dbad8ab4300d089cbe50cc86",
+   "count": 4,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "73.40\tGaia DR3 5617025544742593152  \tROT                           \t     9.182900000000\t111.67139\t-23.85770",
+    "46.35\tGaia DR3 5618526683048129920  \tROT                           \t     1.327520000000\t111.67994\t-23.85750",
+    "66.19\tGaia DR3 5618526790432604160  \tE                             \t     3.890670000000\t111.68426\t-23.83612",
+    "50.39\tGaia DR3 5618526721713118720  \tROT                           \t     1.771520000000\t111.70721\t-23.84749"
+   ]
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+   "sha": "a0289418352813c819eb4435e2df83085c756fd696aaa85d78dd58435b345b45",
+   "count": 0,
+   "preview": []
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=111.692993+-23.852680&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+   "sha": "bb9e81cab7f8aa3a994a60d2653d84250c9c74a13c6457acc802009712ffcdb6",
+   "count": 0,
+   "preview": []
   },
   "SkyBoT": {
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459247.875&-ra=111.692993&-dec=-23.85268&-rs=360&-mime=text&-observer=%40tess&-output=object"
+   "unavailable": "empty response"
   },
   "ZTF": {
    "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+111.692993+-23.85268+0.016667&TIME=59237.375+59262.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",

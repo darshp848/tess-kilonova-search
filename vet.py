@@ -31,7 +31,7 @@ def query(name,u):
         rows=[l for l in text.splitlines() if l.strip() and not l.startswith('#')]
         out=dict(count=max(len(rows)-3,0),preview=rows[:13])
     return dict(sha=sha(b),**out)
-def inspect_event(p,j):
+def inspect_event(p,j,group=None):
     f=json.loads(p.read_text())
     e=f['events'][j]
     ra,dec,t=f['ra'],f['dec'],e['t']
@@ -41,7 +41,10 @@ def inspect_event(p,j):
     m['temporal']=nearby(ra,dec,t)
     m['uncorrected_absolute_mag']=20.44-2.5*math.log10(e['flux'])-5*math.log10(f['distance'])-25
     for name,u in probes(ra,dec,t):
-        if 'sha' in m['checks'].get(name,{}):continue
+        if group is not None and name not in group:continue
+        old=m['checks'].get(name,{})
+        if 'sha' in old:continue
+        if name=='SkyBoT' and old.get('unavailable')=='empty response':continue
         try:result=query(name,u)
         except Exception as ex:result=dict(unavailable=str(ex)[:300])
         m['checks'][name]=dict(url=u,**result)
