@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Health and tested range recovery for sector 35",
   "fields_processed": 24874,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-26T18:53:48+00:00",
+  "next": "Retry HTTP 503 on incomplete detectors and verify every batch before release",
+  "utc": "2026-12-26T18:54:18+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -108,9 +108,9 @@
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
       "sector": 35,
-      "det": "4-1",
-      "utc": "2026-12-26T18:49:46+00:00",
-      "eligible_again_utc": "2026-12-26T19:19:46+00:00"
+      "det": "1-2",
+      "utc": "2026-12-26T18:53:07+00:00",
+      "eligible_again_utc": "2026-12-26T19:23:07+00:00"
     },
     "previous_verified_push": "b039170a64593ecd0bcb63179198668bc8c27c01",
     "last_logged_frame": {

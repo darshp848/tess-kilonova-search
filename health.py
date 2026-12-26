@@ -24,4 +24,11 @@ def health(done):
             if stamps:
                 t,s,k,i=stamps[-1]
                 state['last_logged_frame']={'utc':t,'sector':int(s),'det':k,'sample_index':int(i)}
+    journal=P('scratch/checkpoint-health.json')
+    if journal.exists():
+        from checkpoint import json
+        j=json.loads(journal.read_text())
+        if j.get('verified'):state['previous_verified_push']=j['verified']
+        state['delivery_at_prepare']={key:j[key] for key in ('utc','pending','overdue','error','failures','activity','mode')}
+        if j['retry_at']:state['next_git_retry_utc']=datetime.datetime.fromtimestamp(j['retry_at'],datetime.timezone.utc).isoformat(timespec='seconds')
     return state
