@@ -1,6 +1,6 @@
 {
-  "phase": "Staging sector 35 detector 3-4",
-  "fields_processed": 24463,
+  "phase": "Sector 35 detector 3-4 analyzed",
+  "fields_processed": 24874,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-26T18:17:01+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-26T18:19:32+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,21 +22,20 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 24459,
-    "edge": 351,
+    "searched": 24870,
+    "edge": 359,
     "coverage": 0,
     "development": 0,
     "positive": 28,
     "reverse": 133,
     "negative": 34,
     "displaced": 44,
-    "trials": 20008755,
-    "reverse_trials": 20008755
+    "trials": 20275083,
+    "reverse_trials": 20275083
   },
-  "detectors_complete": 35,
+  "detectors_complete": 36,
   "staged_frames": {
     "35_2-2": 0,
-    "35_3-4": 227,
     "35_1-1": 0,
     "35_4-3": 0,
     "35_3-2": 0,
@@ -76,8 +75,8 @@
   "followup": {
     "bulk_events": 28,
     "with_assessment": 28,
-    "ztf_responses": 25,
-    "ztf_unresolved": 3
+    "ztf_responses": 27,
+    "ztf_unresolved": 1
   },
   "completed_sectors": [
     33,
