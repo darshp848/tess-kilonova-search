@@ -1,7 +1,62 @@
 {
  "source": "ledger/36/4-3/7402242.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=87.951331+-65.319832&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "3c4ffe8a6f533e486c83a0f25eef32c1d5553a24b27c40adf9d18b232c1fc384",
+   "count": 200,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "53.242\t4755915521370986880\t087.98576065586\t-65.32330747869\t18.594017\tNOT_AVAILABLE\t  -0.2152\t    1.287\t    0.914",
+    "74.092\t4755915521372225664\t087.99664897952\t-65.32793280993\t20.033669\tNOT_AVAILABLE\t  -0.0011\t    1.168\t    1.043",
+    "69.437\t4755915525657306112\t087.98849122855\t-65.33129374116\t20.598309\tNOT_AVAILABLE\t   1.5592\t    1.662\t    0.216",
+    "74.980\t4755915525657307520\t087.98687998587\t-65.33444643062\t20.824558\tNOT_AVAILABLE\t  -0.0256\t    1.504\t    0.921",
+    "60.336\t4755915525658306560\t087.98798059041\t-65.32667113394\t20.872065\tNOT_AVAILABLE\t   3.3940\t    1.908\t    2.242",
+    "72.566\t4755915525658312576\t087.98973416677\t-65.33205099163\t20.621166\tNOT_AVAILABLE\t  -0.4398\t    2.276\t    0.207",
+    "69.150\t4755915525662333696\t087.99440168290\t-65.32658506634\t20.412012\tNOT_AVAILABLE\t   1.3442\t    1.096\t    0.031",
+    "68.349\t4755927272390749056\t087.98448539274\t-65.33282841867\t20.015076\tNOT_AVAILABLE\t   0.4912\t    2.015\t    1.207",
+    "69.250\t4755921396870853888\t087.99714814963\t-65.31783180008\t19.008770\tNOT_AVAILABLE\t   0.8811\t    0.653\t   -7.341",
+    "67.546\t4755921396870859648\t087.99294633979\t-65.31275955593\t18.832481\tNOT_AVAILABLE\t  -0.0191\t    1.288\t    0.919"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=87.951331+-65.319832&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "1f0b40c9aa787ee345b23c496dd58c127325873427db01315bbcf210d09a1572",
+   "count": 6,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "60.98\tGaia DR3 4755927345412300800  \tL                             \t                   \t 87.91871\t-65.30977",
+    "54.01\tGaia DR3 4755927311045925504  \tE                             \t     2.689460000000\t 87.91986\t-65.32707",
+    "43.78\tGaia DR3 4755927345412302464  \tRRAB                          \t     0.581600000000\t 87.92674\t-65.31332",
+    "32.97\tGaia DR3 4755927311052573056  \tE                             \t     0.982700000000\t 87.92940\t-65.31993",
+    "27.43\tGaia DR3 4755927311052576384  \tE                             \t     0.203605000000\t 87.93501\t-65.32324",
+    "63.24\tGaia DR3 4755921401177592064  \tL                             \t                   \t 87.99340\t-65.31986"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=87.951331+-65.319832&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "70e1f17693126ed344a8168c87f3a141ca4521a0e245f2f6d5434abfc38c87d9",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=87.951331+-65.319832&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "470530e9b0808d696eb4cf26bc52037a1c5f21771ce4b95bfcaf4ecd554b89b5",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  }
+ },
  "uncorrected_absolute_mag": -19.205676807598067,
  "temporal": {
   "grb": [],

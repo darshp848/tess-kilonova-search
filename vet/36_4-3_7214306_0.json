@@ -1,7 +1,52 @@
 {
  "source": "ledger/36/4-3/7214306.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=83.771171+-63.608947&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "9ab4da8a489b59e23ecc44dcedc32ac94abc80af694be524a04994e815261e94",
+   "count": 151,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "72.935\t4757099970254874752\t083.79847121609\t-63.62517294865\t18.937920\tNOT_AVAILABLE\t  -0.2360\t   -0.212\t    0.350",
+    "62.131\t4757099970254878592\t083.80394463834\t-63.61820523038\t18.194336\tNOT_AVAILABLE\t  -0.1468\t    1.758\t    0.251",
+    "41.674\t4757099970254880384\t083.79118618013\t-63.61635470111\t17.751364\tNOT_AVAILABLE\t  -0.1563\t    1.426\t    0.255",
+    "71.384\t4757099970255445504\t083.80626076924\t-63.62119493242\t19.280943\tNOT_AVAILABLE\t   0.1137\t    1.394\t    0.582",
+    "56.170\t4757099970264514560\t083.79629895140\t-63.61984395712\t19.346128\tNOT_AVAILABLE\t   0.0475\t    1.860\t    0.375",
+    "54.803\t4757099974553793408\t083.79303440642\t-63.62066625954\t20.115278\tNOT_AVAILABLE\t   0.1038\t    2.411\t    0.542",
+    "61.448\t4757099974553798272\t083.80134040340\t-63.61951001486\t20.211384\tNOT_AVAILABLE\t  -0.6550\t    1.280\t    0.089",
+    "57.433\t4757099974553798912\t083.78926619867\t-63.62272574880\t20.220340\tNOT_AVAILABLE\t  -0.0277\t    1.675\t    0.949",
+    "67.603\t4757099974553802752\t083.80612456231\t-63.61949856843\t20.786970\tNOT_AVAILABLE\t   2.3437\t    1.820\t   -0.460",
+    "65.157\t4757099974553808640\t083.79685959748\t-63.62299203707\t20.559536\tNOT_AVAILABLE\t   0.3469\t    0.102\t    1.762"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=83.771171+-63.608947&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "9125169001620b5862245a9296cbe8999e2e8000e9879d9917a77146aba565ad",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=83.771171+-63.608947&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "db7fe09611b85c6a211195e72719fb3883d2d25d980666b3289a9be8ac19280c",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=83.771171+-63.608947&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "bf6578728bf99f09a60403280ad651cdd8796f9f4503474b0168daf7e06c6347",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300179548+..+1300395548",
+   "sha": "468f797ce1d155b551619a4b7c424f598af1953b4b966305d00a0bf079482efa",
+   "count": 0,
+   "ids": []
+  }
+ },
  "uncorrected_absolute_mag": -17.76990498235876,
  "temporal": {
   "grb": [

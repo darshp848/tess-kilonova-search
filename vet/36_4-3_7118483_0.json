@@ -1,0 +1,51 @@
+{
+ "source": "ledger/36/4-3/7118483.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=80.696803+-58.089454&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "cf71c525947c335a16686cfc29d1eba90a7f1cbb76dc64e681b924e623d31eab",
+   "count": 4,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "60.537\t4763178555865264640\t080.69582443288\t-58.10626195830\t15.440309\tNOT_AVAILABLE\t   1.2118\t   -7.758\t   -7.953",
+    "58.492\t4763178555865264896\t080.70037954876\t-58.10559150784\t15.255487\tNOT_AVAILABLE\t   1.3628\t   18.217\t   15.476",
+    "74.533\t4763178585928533376\t080.66561945145\t-58.10198501569\t19.210089\tNOT_AVAILABLE\t  -0.0427\t   -0.856\t    3.755",
+    "55.243\t4763178624584740736\t080.69273391912\t-58.10464782672\t19.247760\tNOT_AVAILABLE\t   0.9980\t    2.893\t    3.024"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=80.696803+-58.089454&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "8f0ebc95a2d967c5f31c8faf881c338ec2ed288d7686dff02483906c8d1cd010",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=80.696803+-58.089454&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "fa640cf64bed3820d84f7af45ebed8643f48856b165db7ff184f644189e9b776",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=80.696803+-58.089454&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "bd8631036a6f4a56004c875fdc74363d29454d5dad49e7b8fe16ff2cfe8c7936",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.767442090065355
+}
