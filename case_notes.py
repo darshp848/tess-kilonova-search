@@ -22,6 +22,7 @@ def render(records):
         base,uid,j=key.rsplit('_',2)
         if key=="36_4-1_8901961_0":links.append('<a href="8901961.html">Outburst comparison</a>')
         if key=="37_1-2_1153264_0":links.append('<a href="1153264.html">Dwarf nova localization</a>')
+        if key.startswith("37_4-3_7150195_"):links.append('<a href="7150195.html">Map comparison</a>')
         if key in {"37_1-3_1195142_0","36_4-4_7222587_0"}:links.append('<a href="stellar.html">Stellar check</a>')
         if key in {"36_1-1_11174680_0","36_4-3_7132798_0"}:links.append('<a href="sky_profiles.html">Illumination check</a>')
         if j=='0' and P(f'vet/{base}_{uid}_track.json').exists():
