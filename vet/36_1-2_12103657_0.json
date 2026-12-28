@@ -19,6 +19,30 @@
     "53.754\t3481243792827607680\t176.78087259450\t-27.78836174693\t20.237467\tNOT_AVAILABLE\t   0.6607\t   -2.814\t   -5.503",
     "57.719\t3481243792828851328\t176.78354408572\t-27.78706291414\t17.300453\tNOT_AVAILABLE\t   0.8863\t  -16.802\t    4.417"
    ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=176.783608+-27.803096&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "671347591336cd8f545f513af436073e4a89885457e19eba03228e062270e4a7",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=176.783608+-27.803096&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "d2bf0cf96b6fb35bd0386063a58a8966467d01dc335cde398a9b36f6387902f4",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=176.783608+-27.803096&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "9ce6598d31035a72780a1d61779d5c8b9ba7eeb16b1c7fb00cc77117bcd2ebfc",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
   }
  },
  "state": "awaiting review",
