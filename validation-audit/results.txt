@@ -3,171 +3,240 @@
 sector                                                                                                                                      
 33         10285   175         0            0        4         4         8        9          9  8689779         8689779    4688         4644
 34         11580   135         0            0        0        23        24      123         33  9638064         9638064    4688         4620
-35          3005    49         0            0        0         1         2        1          2  1947240         1947240    1132          952
-bulk 597992.5 481897.5 17349696.0 18150 24868
-unique 18151 count    18151.000000
-mean        97.419119
-std         38.668236
+35         11615   189         0            0        0         4         6       22          8  7462188         7462188    4528         3795
+36          1170    21         0            0        0       121        66      248        119   961065          961065     584          569
+bulk 800849.25 626853.0 22568589.0 24149 34647
+unique 24150 count    24150.000000
+mean        97.466185
+std         38.451119
 min          0.097602
-25%         69.643324
-50%        104.717906
-75%        130.431301
+25%         69.883902
+50%        104.495721
+75%        130.445398
 max        149.999673
 Name: d, dtype: float64 flag
-1    15520
-3     2620
-2       11
+1    20076
+3     4053
+2       21
 Name: count, dtype: int64
--15 [np.int64(487), np.int64(947), np.int64(1984)] [138, 105, 244, 460, 1037, 16167]
--16 [np.int64(947), np.int64(1984), np.int64(3846)] [243, 244, 460, 1037, 1862, 14305]
--17 [np.int64(1984), np.int64(3846), np.int64(8322)] [487, 460, 1037, 1862, 4476, 9829]
+-15 [np.int64(615), np.int64(1221), np.int64(2608)] [166, 129, 320, 606, 1387, 21542]
+-16 [np.int64(1221), np.int64(2608), np.int64(5084)] [295, 320, 606, 1387, 2476, 19066]
+-17 [np.int64(2608), np.int64(5084), np.int64(11126)] [615, 606, 1387, 2476, 6042, 13024]
 reason     coverage  isolated  merged  no_fade  pass  short  slow_or_gap
 mode                                                                    
-displaced      3165     12601      19     5905    44    341        18497
-negative       5657     15018       8     2403    34    366        15175
-positive       2704     12360       5     2428    28    430        13256
-reverse       13517     22427      15     1533   133  10263          538
-               id   epoch      sn       
-          nunique nunique  median    max
-mode                                    
-displaced      43      23  6.7130  16.94
-negative       33      19  6.4530  17.79
-positive       27      15  6.6025  16.13
-reverse       132      18  7.6420  48.51
+displaced     10440     34574     125    14963   169   3696        30068
+negative      19015     34467      20     7730   104   1993        24445
+positive       9884     30268      43     8734   152   1768        22761
+reverse       30761     29324     591     7108   402  12849         4037
+               id   epoch       sn        
+          nunique nunique   median     max
+mode                                      
+displaced     167      32   8.7160   51.80
+negative      103      31   8.0390   45.15
+positive      150      27   7.9145   87.21
+reverse       401      30  10.8250  246.70
 mode    displaced  negative  positive  reverse
 sector                                        
 33              9         8         4        9
 34             33        24        23      123
-35              2         2         1        1
-6 {'displaced': 44, 'negative': 34, 'positive': 28, 'reverse': 133}
-7 {'displaced': 18, 'negative': 10, 'positive': 9, 'reverse': 87}
-8 {'displaced': 9, 'negative': 8, 'positive': 4, 'reverse': 60}
-10 {'displaced': 4, 'negative': 3, 'positive': 1, 'reverse': 21}
-15 {'displaced': 1, 'negative': 1, 'positive': 1, 'reverse': 5}
-      kind         x         y            t  ...  regime       id  bg          field
-671  flare  1.262709  0.449635  2242.572565  ...    bulk  1264477   2  ledger/34/2-1
+35              8         6         4       22
+36            119        66       121      248
+6 {'displaced': 169, 'negative': 104, 'positive': 152, 'reverse': 402}
+7 {'displaced': 123, 'negative': 66, 'positive': 100, 'reverse': 324}
+8 {'displaced': 97, 'negative': 53, 'positive': 75, 'reverse': 281}
+10 {'displaced': 70, 'negative': 25, 'positive': 44, 'reverse': 217}
+15 {'displaced': 30, 'negative': 8, 'positive': 19, 'reverse': 160}
+       kind         x         y  ...       id  bg          field
+671   flare  1.262709  0.449635  ...  1264477   2  ledger/34/2-1
+1339  flare  0.049506  0.215785  ...  1327311   2  ledger/35/3-2
 
-[1 rows x 15 columns]
+[2 rows x 15 columns]
 hit  False  True 
 mag              
-14      42     77
-15      70     68
-16      82     34
-17     131      5
-18     115      0
-19     107      0
-20     133      0
-faint hits 17.372549928354847
-34 [0.17401961 0.25245098] count    36.000000
-mean      0.212963
-std       0.127855
+14      59    102
+15     110     91
+16     122     48
+17     177     11
+18     152      0
+19     154      0
+20     174      0
+faint hits 17.542707539503738
+45 [0.17176871 0.24685535] count    50.000000
+mean      0.210000
+std       0.133355
 min       0.000000
-25%       0.114583
-50%       0.229167
+25%       0.125000
+50%       0.208333
 75%       0.291667
 max       0.500000
 Name: hit, dtype: float64
        sum  size
 rise            
-False   84   398
-True   100   466
+False  122   555
+True   130   645
        sum  size
 fade            
-False   70   298
-True   114   566
+False   93   410
+True   159   790
        sum  size
 width           
-False  103   440
-True    81   424
+False  137   620
+True   115   580
        sum  size
 gap             
-False  182   811
-True     2    53
+False  249  1098
+True     3   102
     sum  size
 bg           
-1    20    72
-2   164   792
-     id  sector det    btjd    sn  early  late  late_bins       dense  dense_sn  shift  controls  peak_radius  distance      M
-8067433      33 2-2 2215.88  6.46   0.37  0.27         33        pass      6.40   0.02         1         3.61    104.00 -19.09
-8218531      33 2-2 2215.88  6.46   0.41  0.22         33 below/local       NaN    NaN         1         7.81    100.51 -17.77
-8320903      33 3-1 2212.12  6.81   0.49  0.13         28        pass      6.22   0.06         0         2.00    145.38 -19.36
-8901961      33 4-4 2219.12  7.65   0.49  0.17         27        pass     10.45   0.98         0         4.24    145.24 -18.39
-1351096      34 1-1 2247.38  6.84   0.19  0.27         20 below/local       NaN    NaN        12         8.54     38.78 -15.61
- 105198      34 1-4 2247.38  7.49   0.20  0.28         20     no_fade      6.14    NaN         4         2.83    135.01 -20.50
-1263599      34 2-1 2240.88  8.93   0.57  0.17         33        pass     15.51   1.00         0         8.54    115.64 -19.06
-1263599      34 2-1 2243.12  7.39   0.55 -0.27         33 below/local       NaN    NaN         3         7.00    115.64 -18.86
-1310752      34 2-1 2242.62  6.08   0.50  0.02         33        pass      6.26   0.00         7         8.06     21.17 -15.90
-1311317      34 2-1 2242.88  6.32   0.48 -0.10         33 slow_or_gap    105.23    NaN         7        10.63      7.43 -12.17
-1311379      34 2-1 2242.62  6.45   0.50 -0.31         33        pass      7.69   0.00         7         9.43    100.91 -20.00
-1311656      34 2-1 2247.88  6.95   0.46  0.35         18        pass      8.06   0.00        12         7.62     79.36 -17.80
-8156172      34 2-1 2230.62  6.16   0.46  0.44         33 below/local       NaN    NaN         0        10.00    146.36 -19.42
-1275737      34 2-2 2242.62  6.51   0.74 -0.06         33        pass      9.71   0.00         3         7.62     96.03 -18.57
-1311404      34 2-2 2243.12  6.13   0.44  0.07         33 below/local       NaN    NaN         2         8.54    144.94 -18.95
-1312607      34 2-2 2242.62  6.40   0.55 -0.32         33        pass      8.00   0.00         3         1.41     17.18 -16.67
-1264837      34 2-3 2247.38  9.92   0.18  0.46         20       short      8.42    NaN         7         8.00     63.81 -17.80
-8200785      34 3-2 2242.62  7.04   0.42  0.15         33 below/local       NaN    NaN         3         8.94    117.76 -17.25
-8222314      34 3-2 2242.62  6.15   0.38  0.27         33 below/local       NaN    NaN         3         6.00     51.37 -15.81
-8278550      34 3-2 2231.38  6.28   0.24  0.17         31    isolated      6.07    NaN         1         7.81     54.01 -15.87
-1161186      34 3-3 2234.88  6.16   0.93 -0.17         29 below/local       NaN    NaN         1         5.10    132.48 -21.53
-1190309      34 3-3 2242.38  7.15   0.43  0.20         33        pass      7.29   0.00         7         4.47    131.17 -19.08
-7661741      34 3-3 2242.38  8.78   0.24  0.10         33        pass      7.65   0.00         7        11.31    144.20 -18.31
-7900874      34 3-3 2242.38  6.54   0.34  0.20         33 below/local       NaN    NaN         7         5.39    146.31 -18.67
-7322380      34 4-2 2230.12  6.41   0.40  0.43         33 below/local       NaN    NaN         2         7.28    147.48 -17.68
-6679013      34 4-3 2242.38  6.70   0.42  0.38         33 slow_or_gap     88.94    NaN        40         9.90     43.16 -16.18
-6785231      34 4-3 2242.38 16.13   0.17  0.12         33        pass     18.69   0.00        40         2.24     81.96 -18.42
-9318326      35 2-4 2257.12  6.67   0.25 -0.21         33        pass      8.95   0.00         1         8.54     48.85 -17.12
+1    28   120
+2   224  1080
+sector
+33      4
+34     23
+35      4
+36    121
+dtype: int64
 26.87930002820587 0.1842625849270353 []
 seed replay OK
-controls nearby 24 far peak 24
-nearby ZTF 4 13
+controls nearby 145 far peak 141
+nearby ZTF 6 17
 tiles 399
 partial/33/1-4/provisional.json {'negative': 1, 'reverse': 5} 229878
 partial/33/4-3/provisional.json {'negative': 1, 'positive': 1} 1113777
 [{'t': 2210.625, 'dx': -1, 'dy': 1, 'sn': 7.157256233893129, 'flux': 10.515645742416382, 'error': 1.4692286259949205, 'reason': 'isolated'}, {'t': 2215.625, 'dx': -1, 'dy': 1, 'sn': 6.823771823007427, 'flux': 10.025680899620056, 'error': 1.4692286259949205, 'reason': 'pass'}]
 years by T for -16 d
-[-100, 14)      18.658453
-[14, 15)        16.160849
-[15, 16)        32.574264
-[16, 17)        72.015058
-[17, 18)       132.050650
-[18, 100)     1047.904175
+[-100, 14)      23.551677
+[14, 15)        21.453799
+[15, 16)        43.793977
+[16, 17)        94.249829
+[17, 18)       175.791923
+[18, 100)     1357.388775
 dtype: float64
-nearby 1993 3526
-gap 2
+nearby 2622 4676
+gap 3
 tile trials 3411
-validation distances count    34.000000
-mean     25.397680
-std      19.023516
-min       2.791488
-25%      13.544903
-50%      19.235313
-75%      33.058611
-max      77.829452
+validation distances count     45.000000
+mean      26.576631
+std       25.666391
+min        2.791488
+25%       13.140503
+50%       18.475184
+75%       31.593189
+max      146.097880
 Name: d, dtype: float64
 partial/33/1-4/blind.json 5 0 0
 partial/33/4-3/blind.json 1 0 0
-positive 28 1.3810054439727817 11.258544431041415
-negative 34 1.6769351819669494 13.671089666264576
-reverse 133 6.559775858870713 53.47808604744672
-displaced 44 2.1701514119572285 17.69199839163651
+positive 152 5.682010187545213 43.867243867243864
+negative 104 3.887691180951988 30.014430014430015
+reverse 402 15.02742168021826 116.01731601731602
+displaced 169 6.3174981690469805 48.77344877344877
 total masks valid_bits
-*    24870
+*    34650
 Name: count, dtype: int64
 occupied bins per sector         min  max
 sector          
 33       98   99
 34       96   98
-35       82   82
+35       80   82
+36       95   98
 T bins hit  False  True 
 mag              
-14      42     77
-15      70     68
-16      82     34
-17     131      5
-18     115      0
-19     107      0
-20     133      0
+14      59    102
+15     110     91
+16     122     48
+17     177     11
+18     152      0
+19     154      0
+20     174      0
        sum  size
-False   90   427
-True    94   437
-Report checks OK
+False  122   579
+True   130   621
+50
+sector  dense      
+33      below/local     1
+        pass            3
+34      below/local     9
+        isolated        1
+        no_fade         1
+        pass            9
+        short           1
+        slow_or_gap     2
+35      below/local     1
+        no_fade         1
+        pass            2
+36      below/local     1
+        no_fade         2
+        pass           63
+        short          21
+        slow_or_gap    34
+dtype: int64
+count    77.000000
+mean      0.358924
+std       0.607521
+min       0.000335
+25%       0.001466
+50%       0.002018
+75%       0.998231
+max       2.234879
+Name: shift, dtype: float64 0.15016753986860856 0.45825680919460143
+mode       epoch   
+displaced  2293.875     69
+           2294.125     23
+           2294.875     13
+           2247.375      7
+negative   2293.875     38
+           2294.125     10
+           2294.875      9
+           2247.375      5
+positive   2293.875     56
+           2294.875     26
+           2294.125     17
+           2295.125      9
+reverse    2294.875    223
+           2242.125     59
+           2247.625     32
+           2247.375     21
+Name: count, dtype: int64
+count    50.00000
+mean      5.04000
+std       3.20051
+min       0.00000
+25%       3.00000
+50%       5.00000
+75%       7.00000
+max      12.00000
+Name: hit, dtype: float64
+              sum  size
+regime kind            
+bulk   flare    2   200
+       slow     0   200
+tile   flare    0    16
+       slow     0    16
+unique exposures 34651
+hit       False  True 
+possible              
+False       199      0
+True        749    252 hit                False  True 
+controls_at_truth              
+False                854    232
+True                  94     20
+bright subgroup sum     112
+size    213
+Name: hit, dtype: int64
+timing by mag mag
+14    135
+15    163
+16    148
+17    157
+18    126
+19    124
+20    148
+Name: possible, dtype: object
+radius            id        dense  controls    distance
+40   11174680         pass        92  117.327121
+55   11352467         pass       245  125.419776
+64    1155064  slow_or_gap        92   51.925715
+68    1160539        short        91   99.091669
+83    1261326         pass       245   50.711214
+140   1261977         pass        65   20.527616
+141   1262522         pass        30  134.866922

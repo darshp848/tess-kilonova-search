@@ -47,3 +47,30 @@ y,x=np.mgrid[-8:9,-8:9]
 a=100+np.maximum(0,1-(x*x+y*y)/128)[None,:,:]*np.where(d>=0,10*np.exp(-d/2),0)[:,None,None]
 assert passed(score(t,a)[0])
 print('smooth background false positive',passed(score(t,a)[0]))
+# Paired offline pixel experiment at three real sampling patterns.
+# Identical artificial cube and injection truths within each pair.
+import pandas as pd
+from detect import inject,validation
+trials=[]
+for path in ['33/1-1','35/1-1','36/1-1']:
+    frame=pd.read_csv('ledger/'+path+'/frames.csv')
+    v=frame.t[frame.q==0].values
+    rng=np.random.default_rng(681)
+    sky=200+80*np.exp(-((x-1)**2+(y-1)**2)/2)
+    cube=sky+rng.normal(size=(len(v),17,17))
+    dt=v-2293.8 if path.startswith('36') else v-v[len(v)//2]
+    curve=np.exp(-np.maximum(dt,0)/2)*(dt>=0)
+    for label,data in [('quiet',cube),('gradient',cube+curve[:,None,None]*10*(1-(x*x+y*y)/128))]:
+        original=passed(score(v,data)[0])
+        for i,((truth,px),result) in enumerate(zip(inject(v,data,147,[.2,.1]),validation(v,data,147,[.2,.1],original))):
+            hits=passed(score(v,px,False)[0])
+            def match(q):
+                return abs(q['t']-truth['t'])<=.75 and (q['dx']-truth['x'])**2+(q['dy']-truth['y'])**2<=2.25
+            assert result['prior']==any(map(match,original))
+            assert result['hit']==(any(map(match,hits)) and not result['prior'])
+            trials.append(dict(path=path,case=label,i=i,original=len(original),**result))
+df=pd.DataFrame(trials)
+df.to_csv('validation-audit/synthetic.csv',index=False,float_format='%.10g')
+print(df.groupby(['path','case','kind']).agg({'original':'first','prior':'sum','hit':'sum'}))
+fast=df[df.kind=='fast'].pivot(index=['path','i'],columns='case',values='hit')
+print(pd.crosstab(fast.quiet,fast.gradient))

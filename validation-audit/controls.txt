@@ -11,3 +11,27 @@ only three post-peak bins from day one onward ['pass']
 8 2 [[0, 7], [0, 493]]
 8 0.65 [[287, 39], [153, 21]]
 smooth background false positive [{'t': 10.125, 'dx': -1, 'dy': -1, 'sn': 255.12429097600548, 'flux': 34.3359375, 'error': 0.13458513640016076, 'reason': 'pass'}]
+                       original  prior  hit
+path   case     kind                       
+33/1-1 gradient fast          1      0    5
+                flare         1      0    0
+                slow          1      0    0
+       quiet    fast          0      0    9
+                flare         0      0    0
+                slow          0      0    0
+35/1-1 gradient fast          1      1    3
+                flare         1      0    0
+                slow          1      0    0
+       quiet    fast          0      0    6
+                flare         0      0    0
+                slow          0      0    0
+36/1-1 gradient fast          1      2    4
+                flare         1      0    0
+                slow          1      0    0
+       quiet    fast          0      0    7
+                flare         0      0    0
+                slow          0      0    0
+gradient  False  True 
+quiet                 
+False        50      0
+True         10     12
