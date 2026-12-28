@@ -1,0 +1,38 @@
+{
+ "source": "ledger/37/1-3/2015265.json",
+ "event": 0,
+ "checks": {},
+ "uncorrected_absolute_mag": -16.627252241492272,
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210415284",
+    "dt": -0.3406333242674009,
+    "separation_deg": 63.20623170283767,
+    "error": "11.52",
+    "error_unit": "deg",
+    "t90": "16.896"
+   },
+   {
+    "name": "bn210413991",
+    "dt": -1.6333143932642997,
+    "separation_deg": 73.30745203533357,
+    "error": "18.41",
+    "error_unit": "deg",
+    "t90": "2.048"
+   },
+   {
+    "name": "210413B",
+    "dt": -1.6333196106352261,
+    "separation_deg": 80.01466638098199,
+    "error": "3",
+    "error_unit": "arcmin",
+    "t90": "1.088"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "assessment": "individual.html#37_1-3_2015265_0",
+ "state": "Provisional review \u00b7 follow-up open"
+}
