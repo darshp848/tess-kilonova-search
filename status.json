@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 38 detector 3-4 analyzed",
+  "phase": "Detector acquisition deferred",
   "fields_processed": 67865,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-28T17:15:15+00:00",
+  "next": "Retry after backoff while processing other detectors",
+  "utc": "2026-12-28T17:22:16+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -37,13 +37,13 @@
   "staged_frames": {
     "39_4-1": 0,
     "39_2-3": 0,
-    "38_4-2": 0,
+    "38_4-2": 141,
     "38_1-3": 0,
     "39_4-4": 0,
     "39_2-4": 0,
     "38_4-3": 0
   },
-  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0039/2021/147/2-3/tess2021147085904-s0039-2-3-0210-s_ffic.fits\n\n",
+  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/131/4-2/tess2021131025904-s0038-4-2-0209-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Individual review in progress. See vet/checks.csv for pending checks.",
   "provisional_1_4": {
@@ -75,9 +75,9 @@
   },
   "followup": {
     "bulk_events": 4440,
-    "with_assessment": 2168,
-    "ztf_responses": 870,
-    "ztf_unresolved": 3570
+    "with_assessment": 2223,
+    "ztf_responses": 873,
+    "ztf_unresolved": 3567
   },
   "completed_sectors": [
     33,
@@ -104,25 +104,25 @@
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
-      "sector": 39,
-      "det": "2-3",
-      "utc": "2026-12-28T16:53:36+00:00",
-      "eligible_again_utc": "2026-12-28T17:23:36+00:00"
-    },
-    "previous_verified_push": "f5ea93627bd7808e6f298f27f4c98f23c51dcee9",
-    "last_logged_frame": {
-      "utc": "2026-12-28T17:14:38+00:00",
       "sector": 38,
-      "det": "3-4",
-      "sample_index": 300
+      "det": "4-2",
+      "utc": "2026-12-28T17:22:07+00:00",
+      "eligible_again_utc": "2026-12-28T17:52:07+00:00"
+    },
+    "previous_verified_push": "652be8ca09757e2cef9e3b152b3427b549eec110",
+    "last_logged_frame": {
+      "utc": "2026-12-28T17:18:51+00:00",
+      "sector": 38,
+      "det": "4-2",
+      "sample_index": 140
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T17:15:07+00:00",
+      "utc": "2026-12-28T17:22:07+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 38 detector 3-4 analyzed",
+      "activity": "Detector acquisition deferred",
       "mode": "preparing"
     }
   },
