@@ -1,6 +1,6 @@
 {
-  "phase": "Detector acquisition deferred",
-  "fields_processed": 58592,
+  "phase": "Sector 38 detector 2-2 analyzed",
+  "fields_processed": 58679,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T13:51:35+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-28T13:56:55+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 58588,
+    "searched": 58675,
     "edge": 871,
     "coverage": 0,
     "development": 155,
-    "positive": 3474,
-    "reverse": 2332,
-    "negative": 2670,
-    "displaced": 2765,
-    "trials": 46933362,
-    "reverse_trials": 46933362
+    "positive": 3478,
+    "reverse": 2333,
+    "negative": 2675,
+    "displaced": 2771,
+    "trials": 47011662,
+    "reverse_trials": 47011662
   },
-  "detectors_complete": 81,
+  "detectors_complete": 82,
   "staged_frames": {
     "38_2-3": 0,
     "38_4-1": 132,
@@ -44,7 +44,6 @@
     "37_4-2": 175,
     "38_3-1": 0,
     "38_4-4": 0,
-    "38_2-2": 134,
     "38_2-1": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/119/1-4/tess2021119085905-s0038-1-4-0209-s_ffic.fits\n\n",
@@ -78,10 +77,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 3474,
-    "with_assessment": 1474,
+    "bulk_events": 3478,
+    "with_assessment": 1477,
     "ztf_responses": 739,
-    "ztf_unresolved": 2735
+    "ztf_unresolved": 2739
   },
   "completed_sectors": [
     33,
@@ -89,22 +88,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 612,
-      "edge": 4,
+      "searched": 87,
+      "edge": 0,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 106,
-      "negative": 87,
-      "reverse": 33,
-      "displaced": 181,
-      "trials": 517752,
-      "reverse_trials": 517752,
-      "frames": 292,
-      "good_frames": 290,
-      "sector": 37,
-      "det": "3-3",
-      "utc": "2026-12-28T13:11:40+00:00"
+      "positive": 4,
+      "negative": 5,
+      "reverse": 1,
+      "displaced": 6,
+      "trials": 78300,
+      "reverse_trials": 78300,
+      "frames": 310,
+      "good_frames": 309,
+      "sector": 38,
+      "det": "2-2",
+      "utc": "2026-12-28T13:56:50+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -115,21 +114,21 @@
     },
     "previous_verified_push": "acda0f5a8dbb69a750310dbe1f893c6b81a94490",
     "last_logged_frame": {
-      "utc": "2026-12-28T13:16:12+00:00",
+      "utc": "2026-12-28T13:56:35+00:00",
       "sector": 38,
       "det": "2-2",
-      "sample_index": 130
+      "sample_index": 300
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T13:51:30+00:00",
-      "pending": 9,
+      "utc": "2026-12-28T13:56:50+00:00",
+      "pending": 10,
       "overdue": true,
       "error": "CalledProcessError",
-      "failures": 12,
-      "activity": "Detector acquisition deferred",
+      "failures": 13,
+      "activity": "Sector 38 detector 2-2 analyzed",
       "mode": "preparing"
     },
-    "next_git_retry_utc": "2026-12-28T13:53:40+00:00"
+    "next_git_retry_utc": "2026-12-28T13:56:46+00:00"
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }
