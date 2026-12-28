@@ -16,7 +16,7 @@ def apply():
             m['uncorrected_absolute_mag']=20.44-2.5*math.log10(field['events'][int(j)]['flux'])-5*math.log10(field['distance'])-25
             m['temporal']=json.loads(P(f'vet/{event}_diagnostics.json').read_text())['temporal']
         m.update(assessment='individual.html#'+event,state='Provisional review · follow-up open')
-        if event in {'37_1-3_13990339_0','37_1-3_13613859_0'}:
+        if event in {'36_1-4_1346568_0','37_1-3_13990339_0','37_1-3_13613859_0'}:
             m['state']='Rejected as stationary · moving source, identity unresolved'
         atomic(path,json.dumps(m,indent=1))
     print(len(records))
