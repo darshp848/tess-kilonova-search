@@ -15,12 +15,20 @@ def empirical(A):
  a/=a.sum()
  stamp=np.zeros_like(A[0]);stamp[19:26,19:26]=a
  return stamp, (a*x).sum(),(a*y).sum()
+def designs(u,sky):
+ dt=u-p
+ take=(dt>=-3)&(dt<=4)&((dt<=-.75)|(dt>=0))
+ m=np.c_[np.ones(len(dt)),dt,shape(dt)]
+ point=np.array(read(prefix+'_0_pointing.json')['fit'])[:,1:3]
+ return take,dict(linear=m,step=np.c_[m,dt>=0],quadratic=np.c_[m,dt**2],illumination=np.c_[m,sky],pointing=np.c_[m,point])
 def go():
  t,f,ok,*_=get('wide');t=t[ok];f=f[ok]
  def preprocess(f):
   return detect.bins(t,f-np.median(f,(1,2))[:,None,None])
  u,A=preprocess(f);A=A.astype(float);pre,before,delta=contrasts(u)
  stamp,sx,sy=empirical(A)
+ take,matrices=designs(u,detect.bins(t,np.median(f,(1,2)))[1])
+ operators={k:np.linalg.pinv(m[take])[2] for k,m in matrices.items()}
  records=[];rng=np.random.default_rng(1261326)
  for x,y in sites:
   null=model(u,A,cx=x,cy=y)[0]
@@ -40,7 +48,13 @@ def go():
    ideal=detect.bins(t,lc)[1]
    resp=measured-base
    opt=stat(inj-null,x,y,g)
-   records.append(dict(x=x,y=y,dx=float(dx),dy=float(dy),profile=['empirical','0.65','1.05'][i%3],truth=amplitude,ideal_peak=delta(ideal),null_peak=delta(base),injected_peak=delta(measured),fixed_peak_fraction=delta(resp)/delta(ideal),matched_peak_fraction=delta(opt)/delta(ideal),null_fade=fading(u,base),injected_fade=fading(u,measured),fixed_fade_fraction=fading(u,resp)/fading(u,ideal),matched_fade_fraction=fading(u,opt)/fading(u,ideal)))
+   temporal={k:dict(null=op@base[take],injected=op@measured[take],matched_fraction=(op@opt[take])/(op@ideal[take])) for k,op in operators.items()}
+   alternatives={}
+   if (x,y) in sites[:2] and i<3:
+    for style in ['plain','shift','scale']:
+     diff=model(u,B.astype(float),style)[0]-model(u,A,style)[0]
+     alternatives[style]=delta(stat(diff,x,y,g))/delta(ideal)
+   records.append(dict(temporal=temporal,alternatives=alternatives,x=x,y=y,dx=float(dx),dy=float(dy),profile=['empirical','0.65','1.05'][i%3],truth=amplitude,ideal_peak=delta(ideal),null_peak=delta(base),injected_peak=delta(measured),fixed_peak_fraction=delta(resp)/delta(ideal),matched_peak_fraction=delta(opt)/delta(ideal),null_fade=fading(u,base),injected_fade=fading(u,measured),fixed_fade_fraction=fading(u,resp)/fading(u,ideal),matched_fade_fraction=fading(u,opt)/fading(u,ideal)))
   print(x,y,'null',round(delta(base),2),round(fading(u,base),2),'fraction',round(delta(resp)/delta(ideal),3),flush=True)
   write('injections.json',records)
 if __name__=='__main__':go()
