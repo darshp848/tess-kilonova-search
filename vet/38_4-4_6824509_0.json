@@ -51,6 +51,21 @@
    "sha": "28cfffc79fc220311e08570f50b51984324702a6d355329e7bbb5324c33a37c7",
    "count": 0,
    "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459349.875&-ra=74.483411&-dec=-66.721723&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "7179c7e450a4bdcbf0a13c064842695f533b00834a85c0cb82e2d5642fcfe021",
+   "preview": "# Flag: -1\n# Ticket: 188583684563428502\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459349.875 not spanned by SkyBoT database\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+74.483411+-66.721723+0.016667&TIME=59339.375+59364.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
   }
  },
  "state": "Provisional review \u00b7 follow-up open",
