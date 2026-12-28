@@ -1,0 +1,15 @@
+<!doctype html><meta charset=utf-8><title>Sensitivity to the first bin after an observing gap</title>
+<style>body{font:17px/1.55 system-ui;color:#18384a;max-width:760px;margin:5vh auto}a{color:#00645f}td,th{border-bottom:1px solid #ccd;padding:.45em;text-align:right}th:first-child,td:first-child{text-align:left}</style>
+<h1>What changes when the first bin after a gap is removed?</h1>
+<p>The most concentrated group so far is on sector 37, camera 2, CCD 3. Of 205 positive triggers, 182 peak in the quarter day centered on BTJD 2320.125. That bin has a single selected sample at 2320.231, just after a 1.201-day gap. The sampled sky rises from 128 to 428. The same bin contains 173 negative, 165 displaced and 25 time-reversed passes. See the <a href="../ledger/37/2-3/frames.csv">frames</a> and <a href="../ledger/37/2-3/events.csv">events</a>.</p>
+<p>Only <a href="37_2-3_13058065_0.html">13058065</a> and <a href="37_2-3_13148951_0.html">13148951</a> of the 182 retain a nearby pass when the bin is removed. Both move half a day later. Across the whole detector, 16 of 205 retain a match. Both surviving cluster peaks also pass at full cadence. Their displaced apertures change by −81 and +17 robust units, respectively. Both have negative contrasts after regression on neighboring pixels. This suggests contamination without resolving their nature.</p>
+<table><tr><th>Sector and detector<th>Peaking in bin<th>Of those, still passing<th>All still passing
+<tr><td><a href="37_2-3_gap_test.csv">37 · 2-3</a><td>182<td>2<td>16 / 205
+<tr><td><a href="36_1-1_gap_test.csv">36 · 1-1</a><td>35<td>0<td>25 / 83
+<tr><td><a href="36_1-2_gap_test.csv">36 · 1-2</a><td>2<td>0<td>1 / 4
+<tr><td><a href="36_2-1_gap_test.csv">36 · 2-1</a><td>29<td>1<td>49 / 168
+<tr><td><a href="36_2-2_gap_test.csv">36 · 2-2</a><td>16<td>0<td>18 / 84
+<tr><td><a href="36_2-3_gap_test.csv">36 · 2-3</a><td>21<td>0<td>5 / 38
+<tr><td><a href="36_4-3_gap_test.csv">36 · 4-3</a><td>82<td>1<td>84 / 192
+<tr><td><a href="36_4-4_gap_test.csv">36 · 4-4</a><td>37<td>3<td>41 / 116</table>
+<p>The diagnostic first reproduces the original positive events from each saved aperture series. It then omits the quarter day containing the first selected good frame after the longest gap and reruns the same scan. A match must be within 0.75 day and 1.5 pixels of the original peak. Removing data can erase real signals or remove the evidence for a rise. This post-selection check changes no frozen cut or trigger disposition.</p>
