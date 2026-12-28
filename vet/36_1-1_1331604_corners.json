@@ -1,0 +1,50 @@
+{
+ "sha": "efbe82181f3a3304eb06a93369765470486053d5ba201a18461e3b95b2860654",
+ "runs": [
+  {
+   "region": "original",
+   "positive": [],
+   "peak_minus_pre": [
+    9.389472007751465
+   ]
+  },
+  {
+   "region": "upper_right",
+   "positive": [],
+   "peak_minus_pre": [
+    8.748685836791992
+   ]
+  },
+  {
+   "region": "upper_left",
+   "positive": [],
+   "peak_minus_pre": [
+    7.984193801879883
+   ]
+  },
+  {
+   "region": "lower_right",
+   "positive": [
+    {
+     "t": 2294.875,
+     "dx": 1,
+     "dy": 1,
+     "sn": 6.824055746857755,
+     "flux": 5.845731735229492,
+     "error": 0.8566359877586365,
+     "reason": "pass"
+    }
+   ],
+   "peak_minus_pre": [
+    9.965810775756836
+   ]
+  },
+  {
+   "region": "lower_left",
+   "positive": [],
+   "peak_minus_pre": [
+    9.964743614196777
+   ]
+  }
+ ]
+}
