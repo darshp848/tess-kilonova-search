@@ -4,19 +4,41 @@
  "checks": {
   "Gaia": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=68.582400+-59.993430&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=68.582400+-59.993430&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200"
+   "sha": "c9c5c0fae683e7580919706775005c0b41a94c7149735b9850ea70bdb325e840",
+   "count": 11,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "32.043\t4677953790392710528\t068.58424020493\t-60.00228315084\t16.359776\tNOT_AVAILABLE\t   3.6204\t    5.143\t  -20.430",
+    "50.096\t4677953790392967936\t068.58815631390\t-60.00704456537\t18.355170\tNOT_AVAILABLE\t   0.8656\t    2.721\t    0.872",
+    "49.516\t4677953794686888320\t068.58315641486\t-60.00717928644\t19.914268\tNOT_AVAILABLE\t  -0.1195\t    2.757\t   -4.729",
+    "31.083\t4677953794688102016\t068.58389390339\t-60.00203182650\t17.011745\tNOT_AVAILABLE\t   4.2694\t    6.360\t  -19.874",
+    "50.514\t4677953794688102656\t068.58584946728\t-60.00735538535\t16.145624\tNOT_AVAILABLE\t   0.4748\t   -0.458\t   -1.622",
+    "28.583\t4677953996551141504\t068.56726757696\t-59.99583247350\t18.451890\tNOT_AVAILABLE\t   0.5928\t   19.124\t   11.459",
+    "40.091\t4677953996551142656\t068.56108045549\t-59.99021577778\t19.424606\tNOT_AVAILABLE\t   2.2291\t   -8.148\t   26.190",
+    "51.789\t4677954000846070400\t068.55364288257\t-59.99307868744\t20.619090\tNOT_AVAILABLE\t   1.6578\t   10.594\t    4.382",
+    "56.667\t4677954030910883200\t068.56672123473\t-59.97978213046\t19.009800\tNOT_AVAILABLE\t   0.0150\t    1.104\t  -11.019",
+    "48.224\t4677954202709574016\t068.60260273992\t-59.98463589144\t18.184502\tNOT_AVAILABLE\t   0.1870\t    5.745\t    3.450"
+   ]
   },
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=68.582400+-59.993430&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=68.582400+-59.993430&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200"
+   "sha": "57e2763ed77391ff3d9974a3a383f99894174d82b3ef3c7be5a0b6d5515300b8",
+   "count": 0,
+   "preview": []
   },
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=68.582400+-59.993430&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=68.582400+-59.993430&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+   "sha": "72ead1330b9f284caff6a9cfc91f581739bd5bdfa4636bbee58f11fb3e00fb9e",
+   "count": 0,
+   "preview": []
   },
   "AGN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=68.582400+-59.993430&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
-   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=68.582400+-59.993430&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+   "sha": "4f7d3f5a8fa1eb109fd03d3637dc083595a2ba96479ee03a19b58c4cd425b491",
+   "count": 0,
+   "preview": []
   },
   "GraceDB": {
    "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304607548+..+1304823548",
@@ -25,7 +47,7 @@
    "ids": []
   }
  },
- "state": "awaiting review",
+ "state": "Provisional review \u00b7 follow-up open",
  "temporal": {
   "grb": [
    {
@@ -56,5 +78,6 @@
   "swift_missing_times": 8,
   "gwtc": []
  },
- "uncorrected_absolute_mag": -18.04019429705214
+ "uncorrected_absolute_mag": -18.04019429705214,
+ "assessment": "individual.html#38_4-4_1325720_0"
 }
