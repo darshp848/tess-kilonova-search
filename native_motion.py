@@ -13,7 +13,8 @@ def screen(p,alternate=False):
     if out.exists():return
     s,d,k=key.split('_')
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
-    if not P(f"cache/{s}_{m['ra']}_{m['dec']}_21.zip").is_file():return
+    from pixel_cache import location
+    if not location(m["ra"],m["dec"],int(s)).exists() and not P(f"cache/{s}_{m['ra']}_{m['dec']}_21.zip").is_file():return
     t,a,xy,meta=read(m['ra'],m['dec'],int(s))
     assert meta['sha256']==json.loads(p.read_text())['sha256']
     diff=correct(a)

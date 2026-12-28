@@ -22,6 +22,8 @@ def render(records):
         base,uid,j=key.rsplit('_',2)
         if j=='0' and P(f'vet/{base}_{uid}_track.json').exists():
             links.append(f'<a href="{base}_{uid}_track.csv">Motion track</a>')
+        if P(f'vet/{base}_{uid}_pair.json').exists():
+            links.append(f'<a href="{base}_{uid}_pair.json">Paired peaks</a>')
         morph=base+'_'+('' if j=='0' else j+'_')+uid+'_morphology.json'
         if P('vet/'+morph).exists():links.append(f'<a href="{morph}">Pixel model</a>')
         cells=''.join('<td>'+html.escape(row[k] or '—') for k in ('btjd','offset_z','peer_abs_corr','dense'))

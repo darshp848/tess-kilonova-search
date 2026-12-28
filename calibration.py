@@ -1,6 +1,9 @@
 from tiles import *
 from detect import *
 def read(ra,dec,s):
+    from pixel_cache import location,restore
+    if not P(f'cache/{s}_{ra}_{dec}_21.zip').exists() and location(ra,dec,s).exists():
+        return restore(ra,dec,s)
     p,u=cut(ra,dec,s,21)
     with fits.open(p) as h:
         d=h[1].data

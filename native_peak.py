@@ -5,7 +5,8 @@ def trace(key):
     s,d,k,j=key.split('_')
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
     f=P(f"cache/{s}_{m['ra']}_{m['dec']}_21.zip")
-    assert f.is_file()
+    from pixel_cache import location
+    assert f.is_file() or location(m['ra'],m['dec'],int(s)).exists()
     t,a,xy,meta=read(m['ra'],m['dec'],int(s))
     assert meta['sha256']==json.loads(P(f'vet/{s}_{d}_{k}_dense.json').read_text())['sha256']
     e=m['events'][int(j)]
