@@ -1,13 +1,16 @@
 """Reconcile frozen passes, review links and native matching for a committed survey snapshot."""
 from checkpoint import P,json,atomic
 from collections import Counter
-import csv,io,math,re,subprocess,sys
+import posixpath,csv,io,math,re,subprocess,sys
 
 def audit(ref):
     tip=subprocess.check_output(['git','rev-parse','--verify',ref+'^{commit}'],text=True).strip()
+    tree=subprocess.check_output(['git','ls-tree','-r','--format=%(path)%x09%(objectname)',tip,'vet','ledger','status.json','batches.csv'],text=True)
+    blobs=dict(line.split('\t') for line in tree.splitlines())
+    del tree
     proc=subprocess.Popen(['git','cat-file','--batch'],stdin=subprocess.PIPE,stdout=subprocess.PIPE)
     def read(path):
-        proc.stdin.write(f'{tip}:{path}\n'.encode())
+        proc.stdin.write(f'{blobs[posixpath.normpath(path)]}\n'.encode())
         proc.stdin.flush()
         header=proc.stdout.readline().split()
         assert header[1]==b'blob',path
@@ -32,7 +35,6 @@ def audit(ref):
     w.writerow(['event','btjd','assessment','match','accepted','sha256'])
     unique=set()
     counts=Counter()
-    source=None
     for r in rows('vet/checks.csv'):
         s,d,k,j=(r[x] for x in ['sector','det','id','event'])
         key='_'.join((s,d,k,j))
