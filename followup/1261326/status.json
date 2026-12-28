@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-28T02:01:56+00:00",
+  "utc": "2026-12-28T02:03:55+00:00",
   "base": "effc30c7b7174c2440b7bdc7e65d49673acba518",
   "target": 1261326,
   "ra": 167.876877,
@@ -16,6 +16,6 @@
   "dense_rows": 3290,
   "sector9_rows": 1084,
   "source_sha": "31a61878df912a9e96aa63d2e29c0c27efe2f3c1acec625cfda194970ec1dc0d",
-  "phase": "Saved ledger and dense photometry read. Pinned files verified. Raw download hash not yet independently checked.",
-  "next": "Reproduce score, test spatial and temporal common modes and injected source recovery."
+  "phase": "Reproduce all 3420 aperture values exactly from new TESSCut despite ZIP hash mismatch",
+  "next": "Fit scene, offsets, common modes and injections, test independent coverage"
 }

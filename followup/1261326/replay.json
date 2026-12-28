@@ -1,0 +1,46 @@
+{
+  "expected_zip": "31a61878df912a9e96aa63d2e29c0c27efe2f3c1acec625cfda194970ec1dc0d",
+  "current_zip": "a643e37639b4a5a4afee7738da4ea9933457503e17261a606e3883c80660cd23",
+  "fits": "f79b21115b1802f69407305d196bdcc1bec4c43b17badd68b129dd96943ddca3",
+  "xy": [
+    10.097150504408615,
+    10.214052766309301
+  ],
+  "bulk": {
+    "pass_list": [
+      {
+        "t": 2294.875,
+        "dx": 1,
+        "dy": 1,
+        "sn": 6.23791300831793,
+        "flux": 54.37766647338867,
+        "error": 8.71728515625,
+        "reason": "pass"
+      }
+    ],
+    "n": 277,
+    "bins": 95,
+    "max_abs_error": 0.0,
+    "apertures": 1710,
+    "cube_sha": "71ab4e2565d304c3105764e0e4f72bdae8d1e580ae7273e54223e26f52c029c4"
+  },
+  "dense": {
+    "pass_list": [
+      {
+        "t": 2294.875,
+        "dx": 1,
+        "dy": 1,
+        "sn": 6.228482595947796,
+        "flux": 56.63800048828125,
+        "error": 9.09338665008545,
+        "reason": "pass"
+      }
+    ],
+    "n": 3290,
+    "bins": 95,
+    "max_abs_error": 0.0,
+    "apertures": 1710,
+    "cube_sha": "26da37c60349b9b2e67685ccdb4001098753b638a21e948a6467ecd95bc71288"
+  },
+  "utc_peak": "2021-03-21T08:51:18.542"
+}
