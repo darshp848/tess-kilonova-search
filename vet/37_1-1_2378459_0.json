@@ -1,0 +1,77 @@
+{
+ "source": "ledger/37/1-1/2378459.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=187.792053+-35.877457&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "5ee35969388f0941644897241dc167213d246539f1e29c8b0a9d3773232a8235",
+   "count": 0,
+   "preview": []
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=187.792053+-35.877457&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "2e5020aca147ff7bfbf5fd7ff58a923bc9b6fd57c446184272301b0bf2203b70",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=187.792053+-35.877457&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "46c7829cb9faee86a1d89cf5a33f9df6980c0da8f7345bc68c5cce6799dc9f0e",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=187.792053+-35.877457&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "da717589b0c60f3d99fe75c299f314595dffd19374c9cbb26aa08f4df8ef32fd",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1301432348+..+1301648348",
+   "sha": "31c2311203393476f50c5caa6aa81934b90e912b398e6f80cbcf9d37b292e175",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210404141",
+    "dt": -0.7329677799280034,
+    "separation_deg": 39.891648906310195,
+    "error": "18.57",
+    "error_unit": "deg",
+    "t90": "1.344"
+   },
+   {
+    "name": "bn210405351",
+    "dt": 0.4764838150731521,
+    "separation_deg": 155.49393922721845,
+    "error": "14.97",
+    "error_unit": "deg",
+    "t90": "14.848"
+   },
+   {
+    "name": "bn210402920",
+    "dt": -1.9545582849314087,
+    "separation_deg": 80.9486243080091,
+    "error": "0.001",
+    "error_unit": "deg",
+    "t90": "76.032"
+   },
+   {
+    "name": "210403A",
+    "dt": -1.5219654436368728,
+    "separation_deg": 110.94118893312064,
+    "error": "2.6",
+    "error_unit": "arcmin",
+    "t90": "168.3"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.493518799623157,
+ "assessment": "individual.html#37_1-1_2378459_0"
+}
