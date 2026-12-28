@@ -12,7 +12,7 @@
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T10:27:42+00:00",
+  "utc": "2026-12-28T10:30:52+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -45,7 +45,7 @@
     "37_1-1": 0,
     "37_3-4": 0
   },
-  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0037/2021/092/1-1/tess2021092185906-s0037-1-1-0208-s_ffic.fits\n\n",
+  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0037/2021/092/3-3/tess2021092185906-s0037-3-3-0208-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Individual review in progress. See vet/checks.csv for pending checks.",
   "provisional_1_4": {
@@ -107,9 +107,9 @@
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
       "sector": 37,
-      "det": "1-1",
-      "utc": "2026-12-28T10:27:38+00:00",
-      "eligible_again_utc": "2026-12-28T10:57:38+00:00"
+      "det": "3-3",
+      "utc": "2026-12-28T10:30:48+00:00",
+      "eligible_again_utc": "2026-12-28T11:00:48+00:00"
     },
     "previous_verified_push": "76d3814d7211753ea26b26d7c9a1597c076412c3",
     "last_logged_frame": {
@@ -119,15 +119,15 @@
       "sample_index": 40
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T10:27:38+00:00",
-      "pending": 2,
+      "utc": "2026-12-28T10:30:48+00:00",
+      "pending": 3,
       "overdue": false,
       "error": "CalledProcessError",
-      "failures": 5,
+      "failures": 6,
       "activity": "Detector acquisition deferred",
       "mode": "preparing"
     },
-    "next_git_retry_utc": "2026-12-28T10:29:58+00:00"
+    "next_git_retry_utc": "2026-12-28T10:33:08+00:00"
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }
