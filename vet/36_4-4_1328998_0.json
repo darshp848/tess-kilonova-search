@@ -1,7 +1,46 @@
 {
  "source": "ledger/36/4-4/1328998.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=61.299500+-65.840670&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "dc5149c2fae60652f3ade9d0d15fcbddddd3a14d09ed814a0ff9e5ba0c61a9c2",
+   "count": 12,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "65.148\t4669702367942963968\t061.28000994404\t-65.85691515225\t17.343266\tNOT_AVAILABLE\t   0.3004\t    8.795\t   -4.267",
+    "60.431\t4669702367942966528\t061.27431732964\t-65.85392189081\t17.829740\tNOT_AVAILABLE\t   0.5518\t   21.545\t   10.505",
+    "15.653\t4669702406598752640\t061.29989121244\t-65.84501505864\t15.890317\tNOT_AVAILABLE\t   1.3741\t   -4.672\t    6.733",
+    "72.501\t4669702471023682176\t061.34817986194\t-65.84361789296\t18.435368\tNOT_AVAILABLE\t   1.8701\t    8.316\t   -1.953",
+    "11.169\t4669702509678201600\t061.30611421821\t-65.84218613550\t21.089455\tNOT_AVAILABLE\t         \t         \t",
+    " 4.069\t4669702509678510848\t061.30137921977\t-65.83984188078\t19.842500\tNOT_AVAILABLE\t   1.8256\t   -1.934\t   -1.879",
+    "45.960\t4669702539741670912\t061.32688779591\t-65.83456142564\t19.697327\tNOT_AVAILABLE\t   0.7947\t    2.625\t    9.563",
+    "65.112\t4669702544037706368\t061.33128407735\t-65.82810709182\t16.422129\tNOT_AVAILABLE\t   0.6800\t    5.299\t    9.622",
+    "74.588\t4669702574101399296\t061.25572264343\t-65.85108068444\t18.424337\tNOT_AVAILABLE\t   0.1941\t    2.548\t    3.557",
+    "55.767\t4669702574101668096\t061.26912411273\t-65.84991467764\t20.710068\tNOT_AVAILABLE\t   1.6411\t    3.310\t   -2.796"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=61.299500+-65.840670&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=61.299500+-65.840670&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=61.299500+-65.840670&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300136348+..+1300352348",
+   "sha": "8f95838b42ef81caa18e21a329e339386b2c168175adf001e9b6f73e8a20b5ce",
+   "count": 0,
+   "ids": []
+  }
+ },
  "uncorrected_absolute_mag": -15.311079444989772,
  "temporal": {
   "grb": [
