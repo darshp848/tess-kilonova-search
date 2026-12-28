@@ -21,6 +21,7 @@ def render(records):
             if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
         if key in ('38_2-4_1152199_0','38_2-4_14053526_0'):links.append('<a href="pre_gap38.html">Image shape</a>')
         base,uid,j=key.rsplit('_',2)
+        if uid in ("7223009","15469193"):links.append(f'<a href="{uid}.html">Repeat comparison</a>')
         for label,suffix in [('Corner replay','_corners.json'),('Variable star','_vsx_light.csv'),('Periodic light','_oscillations.json'),('Stellar fit','_stellar.json')]:
             file=base+'_'+uid+suffix
             if P('vet/'+file).exists():links.append(f'<a href="{file}">{label}</a>')

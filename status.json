@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Staging sector 38 detector 2-1",
   "fields_processed": 61042,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T14:53:31+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-28T15:00:31+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -44,7 +44,7 @@
     "38_1-3": 0,
     "38_3-1": 0,
     "38_4-4": 167,
-    "38_2-1": 0,
+    "38_2-1": 219,
     "38_4-3": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/119/1-1/tess2021119085905-s0038-1-1-0209-s_ffic.fits\n\n",
@@ -79,7 +79,7 @@
   },
   "followup": {
     "bulk_events": 3742,
-    "with_assessment": 1564,
+    "with_assessment": 1624,
     "ztf_responses": 819,
     "ztf_unresolved": 2923
   },
@@ -113,23 +113,22 @@
       "utc": "2026-12-28T14:53:24+00:00",
       "eligible_again_utc": "2026-12-28T15:23:24+00:00"
     },
-    "previous_verified_push": "c795860480d74d0d8d9af3f7e9142e2d8dbe4876",
+    "previous_verified_push": "69e0d1af83dac68afb9088e05ae1931d6863fb36",
     "last_logged_frame": {
-      "utc": "2026-12-28T14:16:32+00:00",
+      "utc": "2026-12-28T15:00:00+00:00",
       "sector": 38,
-      "det": "4-1",
-      "sample_index": 300
+      "det": "2-1",
+      "sample_index": 210
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T14:53:24+00:00",
-      "pending": 12,
-      "overdue": true,
-      "error": "CalledProcessError",
-      "failures": 14,
-      "activity": "Detector acquisition deferred",
+      "utc": "2026-12-28T15:00:24+00:00",
+      "pending": 0,
+      "overdue": false,
+      "error": null,
+      "failures": 0,
+      "activity": "Staging sector 38 detector 2-1",
       "mode": "preparing"
-    },
-    "next_git_retry_utc": "2026-12-28T14:54:09+00:00"
+    }
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }

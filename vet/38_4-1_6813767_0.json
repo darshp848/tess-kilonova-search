@@ -13,9 +13,21 @@
   "ASASSN": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=73.679336+-73.748782&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
    "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=73.679336+-73.748782&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=73.679336+-73.748782&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "f2bf50a0a4b94c7111bb4d8f04109b9db9164e38513bf5cb065ec3beb7045185",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304866748+..+1305082748",
+   "sha": "6a3e8e2f17116e938fa517617e6f75eae9c4742969929c609bbc50dfa0568e3e",
+   "count": 0,
+   "ids": []
   }
  },
- "state": "awaiting review",
+ "state": "Provisional review \u00b7 follow-up open",
  "temporal": {
   "grb": [
    {
@@ -38,5 +50,6 @@
   "swift_missing_times": 8,
   "gwtc": []
  },
- "uncorrected_absolute_mag": -17.865941916131902
+ "uncorrected_absolute_mag": -17.865941916131902,
+ "assessment": "individual.html#38_4-1_6813767_0"
 }
