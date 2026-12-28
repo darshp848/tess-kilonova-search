@@ -1,0 +1,356 @@
+{
+ "detectors": 50,
+ "manifest_sha256": "1bc91b47c4b7f929af458a6efcbb897d995a2e417fc588580a71cc88ab4a1bfa",
+ "searched_visits": 34654,
+ "galaxy_sectors": 34651,
+ "distinct_catalog_hosts": 24150,
+ "hosts_in_multiple_sectors": 7233,
+ "visit_bins": 3204068,
+ "galaxy_sector_bins": 3203796,
+ "unique_host_bins": 3203796,
+ "unit": "Distinct (catalog host, floor(4 \u00d7 BTJD)) with at least one selected sample. Neither continuous exposure nor detection efficiency. Shared pixels for different host IDs are not independent.",
+ "sector_visit_states": {
+  "1": {
+   "pending": 12017
+  },
+  "2": {
+   "pending": 10564
+  },
+  "3": {
+   "pending": 10820
+  },
+  "4": {
+   "pending": 11355
+  },
+  "5": {
+   "pending": 10716
+  },
+  "6": {
+   "pending": 10262
+  },
+  "7": {
+   "pending": 11755
+  },
+  "8": {
+   "pending": 11400
+  },
+  "9": {
+   "pending": 11946
+  },
+  "10": {
+   "pending": 12075
+  },
+  "11": {
+   "pending": 13104
+  },
+  "12": {
+   "pending": 9836
+  },
+  "13": {
+   "pending": 15304
+  },
+  "14": {
+   "pending": 9787
+  },
+  "15": {
+   "pending": 10323
+  },
+  "16": {
+   "pending": 10296
+  },
+  "17": {
+   "pending": 9706
+  },
+  "18": {
+   "pending": 10893
+  },
+  "19": {
+   "pending": 10034
+  },
+  "20": {
+   "pending": 12000
+  },
+  "21": {
+   "pending": 11512
+  },
+  "22": {
+   "pending": 14263
+  },
+  "23": {
+   "pending": 14385
+  },
+  "24": {
+   "pending": 9580
+  },
+  "25": {
+   "pending": 10119
+  },
+  "26": {
+   "pending": 11439
+  },
+  "27": {
+   "pending": 15655
+  },
+  "28": {
+   "pending": 11647
+  },
+  "29": {
+   "pending": 10095
+  },
+  "30": {
+   "pending": 10863
+  },
+  "31": {
+   "pending": 11475
+  },
+  "32": {
+   "pending": 10943
+  },
+  "33": {
+   "searched": 10285,
+   "edge": 175,
+   "initial": 4
+  },
+  "34": {
+   "searched": 11580,
+   "edge": 135
+  },
+  "35": {
+   "searched": 11615,
+   "edge": 189
+  },
+  "36": {
+   "searched": 1170,
+   "edge": 21,
+   "pending": 10761
+  },
+  "37": {
+   "pending": 12711
+  },
+  "38": {
+   "pending": 12309
+  },
+  "39": {
+   "pending": 10150
+  },
+  "40": {
+   "pending": 11177
+  },
+  "41": {
+   "pending": 9683
+  },
+  "42": {
+   "pending": 9422
+  },
+  "43": {
+   "pending": 9490
+  },
+  "44": {
+   "pending": 11828
+  },
+  "45": {
+   "pending": 15122
+  },
+  "46": {
+   "pending": 17152
+  },
+  "47": {
+   "pending": 11548
+  },
+  "48": {
+   "pending": 11400
+  },
+  "49": {
+   "pending": 15676
+  },
+  "50": {
+   "pending": 13087
+  },
+  "51": {
+   "pending": 13466
+  },
+  "52": {
+   "pending": 10100
+  },
+  "53": {
+   "pending": 11573
+  },
+  "54": {
+   "pending": 12303
+  },
+  "55": {
+   "pending": 11955
+  },
+  "56": {
+   "pending": 10607
+  },
+  "57": {
+   "pending": 9684
+  },
+  "58": {
+   "pending": 10996
+  },
+  "59": {
+   "pending": 9989
+  },
+  "60": {
+   "pending": 12006
+  },
+  "61": {
+   "pending": 11507
+  },
+  "62": {
+   "pending": 11841
+  },
+  "63": {
+   "pending": 11628
+  },
+  "64": {
+   "pending": 13373
+  },
+  "65": {
+   "pending": 11381
+  },
+  "66": {
+   "pending": 11562
+  },
+  "67": {
+   "pending": 15648
+  },
+  "68": {
+   "pending": 11872
+  },
+  "69": {
+   "pending": 10000
+  },
+  "70": {
+   "pending": 9737
+  },
+  "71": {
+   "pending": 11013
+  },
+  "72": {
+   "pending": 15335
+  },
+  "73": {
+   "pending": 10630
+  },
+  "74": {
+   "pending": 11212
+  },
+  "75": {
+   "pending": 9599
+  },
+  "76": {
+   "pending": 9898
+  },
+  "77": {
+   "pending": 9464
+  },
+  "78": {
+   "pending": 9844
+  },
+  "79": {
+   "pending": 10260
+  },
+  "80": {
+   "pending": 10062
+  },
+  "81": {
+   "pending": 13306
+  },
+  "82": {
+   "pending": 11505
+  },
+  "83": {
+   "pending": 10584
+  },
+  "84": {
+   "pending": 9703
+  },
+  "85": {
+   "pending": 10936
+  },
+  "86": {
+   "pending": 9953
+  },
+  "87": {
+   "pending": 10609
+  },
+  "88": {
+   "pending": 11462
+  },
+  "89": {
+   "pending": 12037
+  },
+  "90": {
+   "pending": 11179
+  },
+  "91": {
+   "pending": 11310
+  },
+  "92": {
+   "pending": 11249
+  },
+  "93": {
+   "pending": 11710
+  },
+  "94": {
+   "pending": 15714
+  },
+  "95": {
+   "pending": 12000
+  },
+  "96": {
+   "pending": 10751
+  },
+  "97": {
+   "pending": 10625
+  },
+  "98": {
+   "pending": 11026
+  },
+  "99": {
+   "pending": 10592
+  },
+  "100": {
+   "pending": 11547
+  },
+  "101": {
+   "pending": 12619
+  },
+  "102": {
+   "pending": 13464
+  },
+  "103": {
+   "pending": 9472
+  },
+  "104": {
+   "pending": 10373
+  },
+  "105": {
+   "pending": 10275
+  },
+  "106": {
+   "pending": 10927
+  },
+  "107": {
+   "pending": 10272
+  },
+  "108": {
+   "pending": 10225
+  },
+  "109": {
+   "pending": 12348
+  },
+  "110": {
+   "pending": 11981
+  },
+  "111": {
+   "pending": 8722
+  },
+  "1751": {
+   "pending": 12854
+  }
+ }
+}
