@@ -1,6 +1,6 @@
 """Prioritize repeat photometry of open fields, one source worker with shared TESS slots."""
 from repeats import check,lock,utc,P,json,time
-import shutil
+import shutil,sys
 def pending():
     seen=set()
     priority={'5083','11582694','1262522','1164866','11730539','1326579'}
@@ -21,6 +21,7 @@ def pending():
 if __name__=='__main__':
     guard=lock('source')
     for _,_,uid,s,m in sorted(pending()):
+        if sys.argv[1:] and uid not in sys.argv[1:]:continue
         if shutil.disk_usage('.').free<9_000_000_000:break
         try:check(m,s)
         except Exception as exc:

@@ -1,0 +1,46 @@
+{
+ "source": "ledger/37/1-3/13613859.json",
+ "event": 0,
+ "checks": {},
+ "uncorrected_absolute_mag": -17.555391794062217,
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210419882",
+    "dt": 0.2580745414379635,
+    "separation_deg": 104.57554835230864,
+    "error": "1.36",
+    "error_unit": "deg",
+    "t90": "37.3766"
+   },
+   {
+    "name": "bn210417957",
+    "dt": -1.6674047745618736,
+    "separation_deg": 48.82299228903995,
+    "error": "13.82",
+    "error_unit": "deg",
+    "t90": "0.832"
+   },
+   {
+    "name": "210419C",
+    "dt": 0.3534512223995989,
+    "separation_deg": 57.699583359907436,
+    "error": "2.1",
+    "error_unit": "arcmin",
+    "t90": "73.00"
+   },
+   {
+    "name": "210419A",
+    "dt": -0.3369191479723668,
+    "separation_deg": 80.83316544831789,
+    "error": "2.7",
+    "error_unit": "arcmin",
+    "t90": "64.43"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "assessment": "individual.html#37_1-3_13613859_0",
+ "state": "Rejected as stationary \u00b7 moving source, identity unresolved"
+}

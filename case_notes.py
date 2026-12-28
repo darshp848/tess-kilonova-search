@@ -17,9 +17,11 @@ def render(records):
     rows=[]
     for key,(note,row) in sorted(records.items()):
         links=[]
-        for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json'),('Compact fit','_compact.json')]:
+        for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json'),('Compact fit','_compact.json'),('Native photometry','_native.json')]:
             if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
         base,uid,j=key.rsplit('_',2)
+        if j=='0' and P(f'vet/{base}_{uid}_track.json').exists():
+            links.append(f'<a href="{base}_{uid}_track.csv">Motion track</a>')
         morph=base+'_'+('' if j=='0' else j+'_')+uid+'_morphology.json'
         if P('vet/'+morph).exists():links.append(f'<a href="{morph}">Pixel model</a>')
         cells=''.join('<td>'+html.escape(row[k] or '—') for k in ('btjd','offset_z','peer_abs_corr','dense'))

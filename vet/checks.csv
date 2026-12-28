@@ -114,9 +114,9 @@ sector,det,id,event,btjd,state,review,dense,Gaia,VSX,AGN,ASASSN,GraceDB,ZTF,SkyB
 36,1-1,2285160,0,2294.125,Provisional review · follow-up open,individual.html#36_1-1_2285160_0,no nearby pass,12,0,0,0,0,42,unavailable,0.37307,4,36_1-1_2285160_0.json
 36,1-1,2289971,0,2294.125,Provisional review · follow-up open,individual.html#36_1-1_2289971_0,no nearby pass,5,0,0,0,0,54,unavailable,0.6924,2,36_1-1_2289971_0.json
 36,1-2,1152205,0,2293.875,Provisional review · follow-up open,individual.html#36_1-2_1152205_0,no nearby pass,16,1,0,0,0,130,unavailable,0.90856,4,36_1-2_1152205_0.json
-36,1-2,11819264,0,2294.125,Provisional review · follow-up open,individual.html#36_1-2_11819264_0,no nearby pass,7,0,0,0,0,pending,inspect response,,4,36_1-2_11819264_0.json
-36,1-2,12103657,0,2293.875,Provisional review · follow-up open,individual.html#36_1-2_12103657_0,no nearby pass,8,0,0,0,0,pending,unavailable,,5,36_1-2_12103657_0.json
-36,1-2,2014965,0,2294.875,Provisional review · follow-up open,individual.html#36_1-2_2014965_0,no nearby pass,8,0,0,0,0,pending,unavailable,,5,36_1-2_2014965_0.json
+36,1-2,11819264,0,2294.125,Provisional review · follow-up open,individual.html#36_1-2_11819264_0,no nearby pass,7,0,0,0,0,42,inspect response,0.62606,4,36_1-2_11819264_0.json
+36,1-2,12103657,0,2293.875,Provisional review · follow-up open,individual.html#36_1-2_12103657_0,no nearby pass,8,0,0,0,0,50,unavailable,0.94098,5,36_1-2_12103657_0.json
+36,1-2,2014965,0,2294.875,Provisional review · follow-up open,individual.html#36_1-2_2014965_0,no nearby pass,8,0,0,0,0,31,unavailable,0.00887,5,36_1-2_2014965_0.json
 36,2-1,10018912,0,2293.875,Provisional review · follow-up open,individual.html#36_2-1_10018912_0,nearby pass,pending,pending,pending,pending,pending,pending,pending,,8,36_2-1_10018912_0.json
 36,2-1,10018995,0,2293.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,8,
 36,2-1,10100236,0,2294.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,7,
@@ -285,84 +285,84 @@ sector,det,id,event,btjd,state,review,dense,Gaia,VSX,AGN,ASASSN,GraceDB,ZTF,SkyB
 36,2-1,1329514,0,2294.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,5,
 36,2-1,1348384,0,2294.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,9,
 36,2-1,2240129,0,2294.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,8,
-36,2-2,10706429,0,2294.125,awaiting review,,pending,73,0,0,0,0,pending,unavailable,,6,36_2-2_10706429_0.json
-36,2-2,10801174,0,2294.125,awaiting review,,pending,75,1,0,0,0,pending,unavailable,,7,36_2-2_10801174_0.json
-36,2-2,10801511,0,2294.375,awaiting review,,pending,66,0,0,0,0,pending,unavailable,,7,36_2-2_10801511_0.json
-36,2-2,10801564,0,2294.375,awaiting review,,pending,59,0,0,0,0,pending,unavailable,,7,36_2-2_10801564_0.json
-36,2-2,10818074,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_10818074_0,nearby pass,66,0,0,0,0,pending,unavailable,,7,36_2-2_10818074_0.json
-36,2-2,10830043,0,2294.375,awaiting review,,pending,58,1,0,0,0,pending,unavailable,,7,36_2-2_10830043_0.json
-36,2-2,10830105,0,2295.125,awaiting review,,pending,63,0,0,0,0,pending,unavailable,,7,36_2-2_10830105_0.json
-36,2-2,10830228,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_10830228_0,no nearby pass,73,0,0,0,0,pending,unavailable,,7,36_2-2_10830228_0.json
-36,2-2,10830291,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_10830291_0,nearby pass,66,0,0,0,0,pending,unavailable,,5,36_2-2_10830291_0.json
-36,2-2,10830420,0,2294.125,awaiting review,,pending,55,0,0,0,0,pending,unavailable,,7,36_2-2_10830420_0.json
-36,2-2,10830708,0,2294.875,awaiting review,,pending,68,0,0,0,0,pending,unavailable,,7,36_2-2_10830708_0.json
-36,2-2,10830986,0,2294.375,awaiting review,,pending,66,1,0,0,0,pending,unavailable,,7,36_2-2_10830986_0.json
-36,2-2,10918593,0,2294.625,awaiting review,,pending,88,3,0,0,0,pending,unavailable,,6,36_2-2_10918593_0.json
-36,2-2,10918597,0,2294.125,awaiting review,,pending,62,0,0,0,0,pending,unavailable,,6,36_2-2_10918597_0.json
-36,2-2,10918633,0,2294.375,awaiting review,,pending,66,1,0,0,0,pending,unavailable,,7,36_2-2_10918633_0.json
-36,2-2,10918749,0,2294.125,awaiting review,,pending,79,0,0,0,0,pending,unavailable,,7,36_2-2_10918749_0.json
-36,2-2,10918876,0,2294.125,awaiting review,,pending,75,0,0,0,0,pending,unavailable,,7,36_2-2_10918876_0.json
-36,2-2,10919348,0,2294.875,awaiting review,,pending,69,0,0,0,0,pending,unavailable,,8,36_2-2_10919348_0.json
-36,2-2,10919431,0,2295.125,awaiting review,,pending,59,1,0,0,0,pending,unavailable,,7,36_2-2_10919431_0.json
-36,2-2,10924501,0,2294.375,awaiting review,,pending,50,1,0,0,0,pending,unavailable,,8,36_2-2_10924501_0.json
-36,2-2,10924502,0,2294.125,awaiting review,,pending,48,0,0,0,0,pending,unavailable,,8,36_2-2_10924502_0.json
-36,2-2,10925431,0,2294.375,awaiting review,,pending,57,1,0,0,0,pending,unavailable,,7,36_2-2_10925431_0.json
-36,2-2,10925881,0,2294.375,awaiting review,,pending,42,1,0,0,0,pending,unavailable,,8,36_2-2_10925881_0.json
-36,2-2,10945556,0,2294.375,awaiting review,,pending,59,0,0,0,0,pending,unavailable,,7,36_2-2_10945556_0.json
-36,2-2,10945793,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_10945793_0,nearby pass,44,0,0,0,0,pending,unavailable,,8,36_2-2_10945793_0.json
-36,2-2,10946837,0,2294.125,awaiting review,,pending,64,1,0,0,0,pending,unavailable,,8,36_2-2_10946837_0.json
-36,2-2,10952886,0,2294.125,awaiting review,,pending,32,0,0,0,0,pending,unavailable,,6,36_2-2_10952886_0.json
-36,2-2,10952992,0,2294.125,awaiting review,,pending,44,0,0,0,0,pending,unavailable,,6,36_2-2_10952992_0.json
-36,2-2,11039227,0,2294.125,awaiting review,,pending,46,1,0,0,0,pending,unavailable,,7,36_2-2_11039227_0.json
-36,2-2,11039230,0,2294.375,awaiting review,,pending,49,0,1,0,0,pending,unavailable,,8,36_2-2_11039230_0.json
-36,2-2,11039395,0,2294.125,awaiting review,,pending,38,0,0,0,0,pending,unavailable,,8,36_2-2_11039395_0.json
-36,2-2,11075828,0,2294.125,awaiting review,,pending,34,0,0,0,0,pending,unavailable,,8,36_2-2_11075828_0.json
-36,2-2,11076086,0,2294.375,awaiting review,,pending,50,0,0,0,0,pending,unavailable,,8,36_2-2_11076086_0.json
-36,2-2,11077320,0,2294.625,awaiting review,,pending,50,0,0,0,0,pending,unavailable,,6,36_2-2_11077320_0.json
-36,2-2,11139491,0,2294.125,awaiting review,,pending,63,1,0,0,0,pending,unavailable,,6,36_2-2_11139491_0.json
-36,2-2,11158600,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11158600_0,no nearby pass,38,1,0,0,0,pending,unavailable,,6,36_2-2_11158600_0.json
-36,2-2,11167778,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_11167778_0,no nearby pass,54,0,0,0,0,pending,unavailable,,5,36_2-2_11167778_0.json
-36,2-2,11184736,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11184736_0,no nearby pass,35,1,0,0,0,pending,unavailable,,7,36_2-2_11184736_0.json
-36,2-2,11185719,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11185719_0,nearby pass,34,0,0,0,0,pending,unavailable,,5,36_2-2_11185719_0.json
-36,2-2,11272625,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11272625_0,nearby pass,65,1,0,0,0,pending,unavailable,,6,36_2-2_11272625_0.json
-36,2-2,11310792,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11310792_0,no nearby pass,38,0,0,0,0,pending,unavailable,,7,36_2-2_11310792_0.json
-36,2-2,11389322,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11389322_0,nearby pass,63,0,0,0,0,pending,unavailable,,6,36_2-2_11389322_0.json
-36,2-2,11406171,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11406171_0,nearby pass,22,1,0,0,0,pending,unavailable,,7,36_2-2_11406171_0.json
-36,2-2,11437942,0,2282.375,Provisional review · follow-up open,individual.html#36_2-2_11437942_0,nearby pass,97,0,0,0,0,pending,unavailable,,8,36_2-2_11437942_0.json
-36,2-2,11438404,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11438404_0,no nearby pass,72,3,0,0,0,pending,unavailable,,7,36_2-2_11438404_0.json
-36,2-2,11438711,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11438711_0,no nearby pass,84,0,0,0,0,pending,unavailable,,8,36_2-2_11438711_0.json
-36,2-2,1151693,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1151693_0,nearby pass,56,1,0,0,0,pending,unavailable,,7,36_2-2_1151693_0.json
-36,2-2,1151820,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_1151820_0,no nearby pass,69,0,0,0,0,pending,unavailable,,8,36_2-2_1151820_0.json
-36,2-2,1151951,0,2294.875,Provisional review · follow-up open,individual.html#36_2-2_1151951_0,nearby pass,85,0,0,0,0,pending,unavailable,,7,36_2-2_1151951_0.json
-36,2-2,1152604,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1152604_0,nearby pass,50,0,0,0,0,pending,unavailable,,8,36_2-2_1152604_0.json
-36,2-2,1153036,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1153036_0,nearby pass,63,0,0,0,0,pending,unavailable,,5,36_2-2_1153036_0.json
-36,2-2,1154322,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1154322_0,no nearby pass,30,1,0,0,0,pending,unavailable,,7,36_2-2_1154322_0.json
-36,2-2,1154674,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1154674_0,no nearby pass,62,0,0,0,0,pending,unavailable,,5,36_2-2_1154674_0.json
-36,2-2,1155978,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1155978_0,nearby pass,72,0,0,0,0,pending,unavailable,,8,36_2-2_1155978_0.json
-36,2-2,1156353,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1156353_0,nearby pass,86,1,0,0,0,pending,unavailable,,8,36_2-2_1156353_0.json
-36,2-2,1156662,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1156662_0,no nearby pass,54,0,0,0,0,pending,unavailable,,5,36_2-2_1156662_0.json
-36,2-2,11578765,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_11578765_0,no nearby pass,74,1,0,0,0,pending,unavailable,,8,36_2-2_11578765_0.json
-36,2-2,11579989,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11579989_0,no nearby pass,72,1,1,0,0,pending,unavailable,,8,36_2-2_11579989_0.json
-36,2-2,1158473,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1158473_0,nearby pass,98,1,0,0,0,pending,unavailable,,9,36_2-2_1158473_0.json
-36,2-2,1159240,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1159240_0,nearby pass,48,0,0,0,0,pending,unavailable,,7,36_2-2_1159240_0.json
-36,2-2,1165160,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1165160_0,nearby pass,36,0,0,0,0,pending,unavailable,,7,36_2-2_1165160_0.json
-36,2-2,11653745,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11653745_0,no nearby pass,60,1,0,0,0,pending,unavailable,,8,36_2-2_11653745_0.json
-36,2-2,11653958,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11653958_0,no nearby pass,56,1,0,0,0,pending,unavailable,,8,36_2-2_11653958_0.json
-36,2-2,11667349,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11667349_0,nearby pass,57,1,0,0,0,pending,unavailable,,8,36_2-2_11667349_0.json
-36,2-2,11668096,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11668096_0,no nearby pass,46,0,0,0,0,pending,unavailable,,8,36_2-2_11668096_0.json
-36,2-2,1167603,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1167603_0,nearby pass,47,0,0,0,0,pending,unavailable,,7,36_2-2_1167603_0.json
-36,2-2,1169314,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1169314_0,nearby pass,49,1,0,0,0,pending,unavailable,,7,36_2-2_1169314_0.json
-36,2-2,1169917,0,2292.375,Provisional review · follow-up open,individual.html#36_2-2_1169917_0,nearby pass,61,0,0,0,0,pending,unavailable,,5,36_2-2_1169917_0.json
-36,2-2,1169926,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1169926_0,nearby pass,34,1,0,0,0,pending,unavailable,,7,36_2-2_1169926_0.json
-36,2-2,11699263,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11699263_0,no nearby pass,81,1,0,0,0,pending,unavailable,,7,36_2-2_11699263_0.json
-36,2-2,1169941,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1169941_0,nearby pass,50,0,0,0,0,pending,unavailable,,7,36_2-2_1169941_0.json
-36,2-2,1172030,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1172030_0,nearby pass,62,0,0,0,0,pending,unavailable,,7,36_2-2_1172030_0.json
-36,2-2,11812751,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11812751_0,nearby pass,50,0,0,0,0,pending,unavailable,,6,36_2-2_11812751_0.json
-36,2-2,1209923,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1209923_0,no nearby pass,37,0,0,0,0,pending,unavailable,,7,36_2-2_1209923_0.json
-36,2-2,1264898,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1264898_0,no nearby pass,36,0,0,0,0,pending,unavailable,,6,36_2-2_1264898_0.json
-36,2-2,1264910,0,2295.125,Provisional review · follow-up open,individual.html#36_2-2_1264910_0,nearby pass,68,0,0,0,0,pending,unavailable,,7,36_2-2_1264910_0.json
-36,2-2,1318119,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1318119_0,no nearby pass,113,0,0,0,0,pending,unavailable,,9,36_2-2_1318119_0.json
-36,2-2,1318197,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_1318197_0,nearby pass,29,2,0,0,0,pending,unavailable,,7,36_2-2_1318197_0.json
+36,2-2,10706429,0,2294.125,awaiting review,,pending,73,0,0,0,0,0,unavailable,,6,36_2-2_10706429_0.json
+36,2-2,10801174,0,2294.125,awaiting review,,pending,75,1,0,0,0,0,unavailable,,7,36_2-2_10801174_0.json
+36,2-2,10801511,0,2294.375,awaiting review,,pending,66,0,0,0,0,0,unavailable,,7,36_2-2_10801511_0.json
+36,2-2,10801564,0,2294.375,awaiting review,,pending,59,0,0,0,0,0,unavailable,,7,36_2-2_10801564_0.json
+36,2-2,10818074,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_10818074_0,nearby pass,66,0,0,0,0,0,unavailable,,7,36_2-2_10818074_0.json
+36,2-2,10830043,0,2294.375,awaiting review,,pending,58,1,0,0,0,0,unavailable,,7,36_2-2_10830043_0.json
+36,2-2,10830105,0,2295.125,awaiting review,,pending,63,0,0,0,0,0,unavailable,,7,36_2-2_10830105_0.json
+36,2-2,10830228,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_10830228_0,no nearby pass,73,0,0,0,0,0,unavailable,,7,36_2-2_10830228_0.json
+36,2-2,10830291,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_10830291_0,nearby pass,66,0,0,0,0,0,unavailable,,5,36_2-2_10830291_0.json
+36,2-2,10830420,0,2294.125,awaiting review,,pending,55,0,0,0,0,0,unavailable,,7,36_2-2_10830420_0.json
+36,2-2,10830708,0,2294.875,awaiting review,,pending,68,0,0,0,0,0,unavailable,,7,36_2-2_10830708_0.json
+36,2-2,10830986,0,2294.375,awaiting review,,pending,66,1,0,0,0,0,unavailable,,7,36_2-2_10830986_0.json
+36,2-2,10918593,0,2294.625,awaiting review,,pending,88,3,0,0,0,0,unavailable,,6,36_2-2_10918593_0.json
+36,2-2,10918597,0,2294.125,awaiting review,,pending,62,0,0,0,0,0,unavailable,,6,36_2-2_10918597_0.json
+36,2-2,10918633,0,2294.375,awaiting review,,pending,66,1,0,0,0,0,unavailable,,7,36_2-2_10918633_0.json
+36,2-2,10918749,0,2294.125,awaiting review,,pending,79,0,0,0,0,0,unavailable,,7,36_2-2_10918749_0.json
+36,2-2,10918876,0,2294.125,awaiting review,,pending,75,0,0,0,0,0,unavailable,,7,36_2-2_10918876_0.json
+36,2-2,10919348,0,2294.875,awaiting review,,pending,69,0,0,0,0,0,unavailable,,8,36_2-2_10919348_0.json
+36,2-2,10919431,0,2295.125,awaiting review,,pending,59,1,0,0,0,0,unavailable,,7,36_2-2_10919431_0.json
+36,2-2,10924501,0,2294.375,awaiting review,,pending,50,1,0,0,0,0,unavailable,,8,36_2-2_10924501_0.json
+36,2-2,10924502,0,2294.125,awaiting review,,pending,48,0,0,0,0,0,unavailable,,8,36_2-2_10924502_0.json
+36,2-2,10925431,0,2294.375,awaiting review,,pending,57,1,0,0,0,0,unavailable,,7,36_2-2_10925431_0.json
+36,2-2,10925881,0,2294.375,awaiting review,,pending,42,1,0,0,0,0,unavailable,,8,36_2-2_10925881_0.json
+36,2-2,10945556,0,2294.375,awaiting review,,pending,59,0,0,0,0,0,unavailable,,7,36_2-2_10945556_0.json
+36,2-2,10945793,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_10945793_0,nearby pass,44,0,0,0,0,0,unavailable,,8,36_2-2_10945793_0.json
+36,2-2,10946837,0,2294.125,awaiting review,,pending,64,1,0,0,0,0,unavailable,,8,36_2-2_10946837_0.json
+36,2-2,10952886,0,2294.125,awaiting review,,pending,32,0,0,0,0,0,unavailable,,6,36_2-2_10952886_0.json
+36,2-2,10952992,0,2294.125,awaiting review,,pending,44,0,0,0,0,0,unavailable,,6,36_2-2_10952992_0.json
+36,2-2,11039227,0,2294.125,awaiting review,,pending,46,1,0,0,0,0,unavailable,,7,36_2-2_11039227_0.json
+36,2-2,11039230,0,2294.375,awaiting review,,pending,49,0,1,0,0,0,unavailable,,8,36_2-2_11039230_0.json
+36,2-2,11039395,0,2294.125,awaiting review,,pending,38,0,0,0,0,0,unavailable,,8,36_2-2_11039395_0.json
+36,2-2,11075828,0,2294.125,awaiting review,,pending,34,0,0,0,0,0,unavailable,,8,36_2-2_11075828_0.json
+36,2-2,11076086,0,2294.375,awaiting review,,pending,50,0,0,0,0,0,unavailable,,8,36_2-2_11076086_0.json
+36,2-2,11077320,0,2294.625,awaiting review,,pending,50,0,0,0,0,0,unavailable,,6,36_2-2_11077320_0.json
+36,2-2,11139491,0,2294.125,awaiting review,,pending,63,1,0,0,0,0,unavailable,,6,36_2-2_11139491_0.json
+36,2-2,11158600,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11158600_0,no nearby pass,38,1,0,0,0,0,unavailable,,6,36_2-2_11158600_0.json
+36,2-2,11167778,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_11167778_0,no nearby pass,54,0,0,0,0,0,unavailable,,5,36_2-2_11167778_0.json
+36,2-2,11184736,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11184736_0,no nearby pass,35,1,0,0,0,0,unavailable,,7,36_2-2_11184736_0.json
+36,2-2,11185719,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11185719_0,nearby pass,34,0,0,0,0,0,unavailable,,5,36_2-2_11185719_0.json
+36,2-2,11272625,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11272625_0,nearby pass,65,1,0,0,0,0,unavailable,,6,36_2-2_11272625_0.json
+36,2-2,11310792,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11310792_0,no nearby pass,38,0,0,0,0,0,unavailable,,7,36_2-2_11310792_0.json
+36,2-2,11389322,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11389322_0,nearby pass,63,0,0,0,0,0,unavailable,,6,36_2-2_11389322_0.json
+36,2-2,11406171,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11406171_0,nearby pass,22,1,0,0,0,0,unavailable,,7,36_2-2_11406171_0.json
+36,2-2,11437942,0,2282.375,Provisional review · follow-up open,individual.html#36_2-2_11437942_0,nearby pass,97,0,0,0,0,0,unavailable,,8,36_2-2_11437942_0.json
+36,2-2,11438404,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11438404_0,no nearby pass,72,3,0,0,0,0,unavailable,,7,36_2-2_11438404_0.json
+36,2-2,11438711,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11438711_0,no nearby pass,84,0,0,0,0,0,unavailable,,8,36_2-2_11438711_0.json
+36,2-2,1151693,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1151693_0,nearby pass,56,1,0,0,0,0,unavailable,,7,36_2-2_1151693_0.json
+36,2-2,1151820,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_1151820_0,no nearby pass,69,0,0,0,0,0,unavailable,,8,36_2-2_1151820_0.json
+36,2-2,1151951,0,2294.875,Provisional review · follow-up open,individual.html#36_2-2_1151951_0,nearby pass,85,0,0,0,0,0,unavailable,,7,36_2-2_1151951_0.json
+36,2-2,1152604,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1152604_0,nearby pass,50,0,0,0,0,0,unavailable,,8,36_2-2_1152604_0.json
+36,2-2,1153036,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1153036_0,nearby pass,63,0,0,0,0,0,unavailable,,5,36_2-2_1153036_0.json
+36,2-2,1154322,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1154322_0,no nearby pass,30,1,0,0,0,0,unavailable,,7,36_2-2_1154322_0.json
+36,2-2,1154674,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1154674_0,no nearby pass,62,0,0,0,0,0,unavailable,,5,36_2-2_1154674_0.json
+36,2-2,1155978,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1155978_0,nearby pass,72,0,0,0,0,0,unavailable,,8,36_2-2_1155978_0.json
+36,2-2,1156353,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1156353_0,nearby pass,86,1,0,0,0,0,unavailable,,8,36_2-2_1156353_0.json
+36,2-2,1156662,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1156662_0,no nearby pass,54,0,0,0,0,0,unavailable,,5,36_2-2_1156662_0.json
+36,2-2,11578765,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_11578765_0,no nearby pass,74,1,0,0,0,0,unavailable,,8,36_2-2_11578765_0.json
+36,2-2,11579989,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11579989_0,no nearby pass,72,1,1,0,0,0,unavailable,,8,36_2-2_11579989_0.json
+36,2-2,1158473,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1158473_0,nearby pass,98,1,0,0,0,0,unavailable,,9,36_2-2_1158473_0.json
+36,2-2,1159240,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1159240_0,nearby pass,48,0,0,0,0,0,unavailable,,7,36_2-2_1159240_0.json
+36,2-2,1165160,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1165160_0,nearby pass,36,0,0,0,0,0,unavailable,,7,36_2-2_1165160_0.json
+36,2-2,11653745,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11653745_0,no nearby pass,60,1,0,0,0,0,unavailable,,8,36_2-2_11653745_0.json
+36,2-2,11653958,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11653958_0,no nearby pass,56,1,0,0,0,0,unavailable,,8,36_2-2_11653958_0.json
+36,2-2,11667349,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_11667349_0,nearby pass,57,1,0,0,0,0,unavailable,,8,36_2-2_11667349_0.json
+36,2-2,11668096,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11668096_0,no nearby pass,46,0,0,0,0,0,unavailable,,8,36_2-2_11668096_0.json
+36,2-2,1167603,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1167603_0,nearby pass,47,0,0,0,0,0,unavailable,,7,36_2-2_1167603_0.json
+36,2-2,1169314,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1169314_0,nearby pass,49,1,0,0,0,0,unavailable,,7,36_2-2_1169314_0.json
+36,2-2,1169917,0,2292.375,Provisional review · follow-up open,individual.html#36_2-2_1169917_0,nearby pass,61,0,0,0,0,0,unavailable,,5,36_2-2_1169917_0.json
+36,2-2,1169926,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1169926_0,nearby pass,34,1,0,0,0,0,unavailable,,7,36_2-2_1169926_0.json
+36,2-2,11699263,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_11699263_0,no nearby pass,81,1,0,0,0,0,unavailable,,7,36_2-2_11699263_0.json
+36,2-2,1169941,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1169941_0,nearby pass,50,0,0,0,0,0,unavailable,,7,36_2-2_1169941_0.json
+36,2-2,1172030,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1172030_0,nearby pass,62,0,0,0,0,0,unavailable,,7,36_2-2_1172030_0.json
+36,2-2,11812751,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_11812751_0,nearby pass,50,0,0,0,0,0,unavailable,,6,36_2-2_11812751_0.json
+36,2-2,1209923,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1209923_0,no nearby pass,37,0,0,0,0,0,unavailable,,7,36_2-2_1209923_0.json
+36,2-2,1264898,0,2294.125,Provisional review · follow-up open,individual.html#36_2-2_1264898_0,no nearby pass,36,0,0,0,0,0,unavailable,,6,36_2-2_1264898_0.json
+36,2-2,1264910,0,2295.125,Provisional review · follow-up open,individual.html#36_2-2_1264910_0,nearby pass,68,0,0,0,0,0,unavailable,,7,36_2-2_1264910_0.json
+36,2-2,1318119,0,2293.875,Provisional review · follow-up open,individual.html#36_2-2_1318119_0,no nearby pass,113,0,0,0,0,0,unavailable,,9,36_2-2_1318119_0.json
+36,2-2,1318197,0,2294.625,Provisional review · follow-up open,individual.html#36_2-2_1318197_0,nearby pass,29,2,0,0,0,0,unavailable,,7,36_2-2_1318197_0.json
 36,2-2,1321289,0,2294.875,Provisional review · follow-up open,individual.html#36_2-2_1321289_0,nearby pass,144,1,0,0,0,pending,unavailable,,8,36_2-2_1321289_0.json
 36,2-2,1321375,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1321375_0,no nearby pass,81,0,0,0,0,pending,unavailable,,8,36_2-2_1321375_0.json
 36,2-2,1321705,0,2294.375,Provisional review · follow-up open,individual.html#36_2-2_1321705_0,nearby pass,141,1,0,0,0,pending,unavailable,,8,36_2-2_1321705_0.json
@@ -780,126 +780,126 @@ sector,det,id,event,btjd,state,review,dense,Gaia,VSX,AGN,ASASSN,GraceDB,ZTF,SkyB
 36,4-4,7410750,0,2294.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,40,
 36,4-4,7461251,0,2293.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,23,
 36,4-4,7461512,0,2293.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,23,
-37,1-3,1151672,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1152208,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1152534,0,2308.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1152772,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1153044,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1154886,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1155558,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1155586,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1155770,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1156093,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1158229,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1160822,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1160984,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1161897,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1162063,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1162743,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1163490,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1163986,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1164131,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1164335,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1167708,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1169390,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1169396,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1169644,0,2321.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170111,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170137,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170169,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170176,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170203,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1170286,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1171589,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1174400,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1174404,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1174413,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1183435,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1193886,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1194421,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1194421,1,2322.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1195010,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1195060,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1195142,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1195199,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1196327,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1206580,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1206599,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1207903,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1261116,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1262300,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1262477,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1263148,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1263511,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1264987,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1264993,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1272112,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1278813,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1278857,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1287353,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1308176,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1317035,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1325498,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1325562,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1326581,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1330013,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1330155,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1330159,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1332679,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1334932,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1335203,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1335204,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13384365,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13457917,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13505943,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13506853,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13514215,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,1351640,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13567203,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13585638,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13587070,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13600277,0,2322.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13612758,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13613551,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13613859,0,2324.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13689837,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13702079,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13715345,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13716355,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13751946,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13797796,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13845127,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13884549,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13898366,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13920858,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13922551,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13932410,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13987668,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,13990339,0,2309.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14001495,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14026438,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14113436,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14114439,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14125315,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14139727,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14140339,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14213364,0,2322.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14213776,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14214359,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14230100,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14230328,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,14230334,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2015086,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2015265,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2417830,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2420482,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2428152,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2429558,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2433088,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2433556,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2434850,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2446198,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
-37,1-3,2454685,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,,
+37,1-3,1151672,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1152208,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1152534,0,2308.875,Provisional review · follow-up open,individual.html#37_1-3_1152534_0,no nearby pass,pending,pending,pending,pending,pending,pending,pending,,2,37_1-3_1152534_0.json
+37,1-3,1152772,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1153044,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1154886,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1155558,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1155586,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1155770,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1156093,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1158229,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1160822,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1160984,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1161897,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1162063,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1162743,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1163490,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1163986,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1164131,0,2321.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1164335,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1167708,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1169390,0,2320.625,Provisional review · follow-up open,individual.html#37_1-3_1169390_0,no nearby pass,pending,pending,pending,pending,pending,pending,pending,,3,37_1-3_1169390_0.json
+37,1-3,1169396,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1169644,0,2321.875,Provisional review · follow-up open,individual.html#37_1-3_1169644_0,nearby pass,pending,pending,pending,pending,pending,pending,pending,,2,37_1-3_1169644_0.json
+37,1-3,1170111,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1170137,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1170169,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1170176,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1170203,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1170286,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1171589,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1174400,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1174404,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1174413,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1183435,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1193886,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1194421,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1194421,1,2322.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1195010,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1195060,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1195142,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1195199,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1196327,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1206580,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1206599,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1207903,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1261116,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1262300,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1262477,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1263148,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1263511,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1264987,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1264993,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1272112,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1278813,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1278857,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1287353,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1308176,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1317035,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1325498,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1325562,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1326581,0,2321.125,Provisional review · follow-up open,individual.html#37_1-3_1326581_0,nearby pass,pending,pending,pending,pending,pending,pending,pending,,1,37_1-3_1326581_0.json
+37,1-3,1330013,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1330155,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1330159,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1332679,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,1334932,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1335203,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,1335204,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13384365,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13457917,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13505943,0,2321.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13506853,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13514215,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,1351640,0,2320.625,Provisional review · follow-up open,individual.html#37_1-3_1351640_0,nearby pass,pending,pending,pending,pending,pending,pending,pending,,2,37_1-3_1351640_0.json
+37,1-3,13567203,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13585638,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,13587070,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13600277,0,2322.375,Provisional review · follow-up open,individual.html#37_1-3_13600277_0,no nearby pass,pending,pending,pending,pending,pending,pending,pending,,3,37_1-3_13600277_0.json
+37,1-3,13612758,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13613551,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,13613859,0,2324.125,"Rejected as stationary · moving source, identity unresolved",individual.html#37_1-3_13613859_0,no nearby pass,pending,pending,pending,pending,pending,pending,pending,,3,37_1-3_13613859_0.json
+37,1-3,13689837,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13702079,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13715345,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,13716355,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13751946,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13797796,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13845127,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13884549,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,13898366,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,13920858,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13922551,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13932410,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,13987668,0,2321.125,Provisional review · follow-up open,individual.html#37_1-3_13987668_0,nearby pass,pending,pending,pending,pending,pending,pending,pending,,1,37_1-3_13987668_0.json
+37,1-3,13990339,0,2309.125,"Rejected as stationary · moving source, identity unresolved",individual.html#37_1-3_13990339_0,no nearby pass,pending,pending,pending,pending,pending,pending,pending,,3,37_1-3_13990339_0.json
+37,1-3,14001495,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,14026438,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14113436,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,14114439,0,2320.875,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14125315,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14139727,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14140339,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14213364,0,2322.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,14213776,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14214359,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,14230100,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,14230328,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,14230334,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,2015086,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,2015265,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,2417830,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,2420482,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,2428152,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,2429558,0,2320.625,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,2433088,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,2433556,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,1,
+37,1-3,2434850,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,2,
+37,1-3,2446198,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
+37,1-3,2454685,0,2320.375,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
 37,2-3,1150890,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,4,
 37,2-3,1150894,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,5,
 37,2-3,1150908,0,2320.125,pending,,pending,pending,pending,pending,pending,pending,pending,pending,,3,
