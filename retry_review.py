@@ -1,5 +1,5 @@
 from review import *
-import traceback
+import traceback,shutil
 from dossier import render
 groups=[{'Gaia','VSX','ASASSN','AGN','GraceDB'},{'SkyBoT'},{'ZTF'}]
 required=set.union(*groups)
@@ -32,7 +32,13 @@ if __name__=='__main__':
             for p in queue:
                 if group=={'ZTF'}:last_ztf[p]=time.monotonic()
                 try:
-                    if group is None:dense_check(p)
+                    if group is None:
+                        # Preserve working space for detector staging and lossless cache conversion.
+                        # Outstanding cutouts remain in the next pass even when catalog checks succeed.
+                        if shutil.disk_usage('.').free<9_000_000_000:
+                            print(utc(),'deferring full cadence for disk reserve',p,flush=True)
+                            break
+                        dense_check(p)
                     else:catalog_check(p,group)
                 except Exception:traceback.print_exc()
         if any(unresolved(p) for p in pending):time.sleep(300)
