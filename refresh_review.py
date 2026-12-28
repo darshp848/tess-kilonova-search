@@ -6,12 +6,14 @@ from shared_events import refresh as shared
 from control_times import report
 from repeat_summary import refresh as repeats
 from triage_index import render
+from peak_coincidence import refresh as coincidences
 from archive import lock
 def update():
     guard=lock('review-index')
     receipts=list(P('ledger').glob('*/*/done.json'))
     total=sum(json.loads(p.read_text())['positive'] for p in receipts)
     refresh()
+    coincidences()
     shared()
     report()
     repeats()

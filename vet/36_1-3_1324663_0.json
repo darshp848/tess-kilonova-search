@@ -1,0 +1,50 @@
+{
+ "source": "ledger/36/1-3/1324663.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=184.119000+-11.527970&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "a253ea5710e181fa37c5b1771f0efe5fb3841c18518cd31fd1a2c74c440602ea",
+   "count": 3,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "40.051\t3577438931270435712\t184.11145794035\t-11.53628648929\t20.669956\tNOT_AVAILABLE\t   0.2382\t    0.109\t   -2.353",
+    "26.098\t3577438961335000576\t184.11956315366\t-11.52074165085\t20.020428\tNOT_AVAILABLE\t   0.5408\t    4.508\t  -10.494",
+    "71.973\t3577439133133698432\t184.11534372724\t-11.50830110987\t18.082726\tNOT_AVAILABLE\t   0.7699\t  -22.181\t    3.289"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=184.119000+-11.527970&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "16674e1eb2916be5092041f875271a66eb283e83ea7a60f68a3d9e3ce229d9d0",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=184.119000+-11.527970&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "d8b4d4979bfa18873d0f4f65c0042f6c5768d64ded65e1b24e3d6c43f1ad1f7a",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=184.119000+-11.527970&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "9bdfec9bdbdac988152877e93658305d4e83a389afc5dbbd0eeeec6fd2d3ce29",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -13.173750350996972
+}
