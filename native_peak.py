@@ -27,6 +27,6 @@ def trace(key):
         out[name]=dict(late=base,scatter=scale,relative=(v[idx]-base).tolist(),peak=float(np.max(v[near])-base),half_count=int((half&near).sum()),n=int(near.sum()),quartiles=[float(np.median(v[(dt>=i)&(dt<i+.25)])-base) if ((dt>=i)&(dt<i+.25)).any() else None for i in np.arange(-.875,.876,.25)])
     atomic('vet/'+key+'_native.json',json.dumps(out))
     z=out['local']
-    print(key,round(z['scatter'],2),round(z['peak'],2),z['half_count'],z['n'],np.round(z['quartiles'],1))
+    print(key,round(z['scatter'],2),round(z['peak'],2),z['half_count'],z['n'],np.round(np.asarray(z['quartiles'],dtype=float),1))
 if __name__=='__main__':
     for k in sys.argv[1:]:trace(k)

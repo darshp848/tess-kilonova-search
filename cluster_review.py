@@ -15,6 +15,12 @@ def compare(root):
     for uid,f in files.items():
         b=np.array(f['apertures'])[:,13]
         peers[uid]=dict(zip(f['bins'],(b-np.median(b))/max(.01,mad(b))))
+    # Align peer bins once. Exclude each host before taking the median.
+    columns={v:i for i,v in enumerate(sorted(set().union(*peers.values())))}
+    matrix=np.full((len(peers),len(columns)),np.nan)
+    row={key:i for i,key in enumerate(peers)}
+    for key,vals in peers.items():
+        for v,value in vals.items():matrix[row[key],columns[v]]=abs(value)
     out=[]
     for uid,f in sorted(files.items()):
         b=np.array(f['apertures'])
@@ -32,11 +38,12 @@ def compare(root):
                 valid=local&np.isfinite(y)
                 if valid.sum()<6 or not np.std(a[valid]) or not np.std(y[valid]):return None
                 return round(float(np.corrcoef(a[valid],y[valid])[0,1]),3)
-            ref=np.array([[p.get(v,np.nan) for v in t] for key,p in peers.items() if key!=uid])
+            ref=matrix[:,[columns[v] for v in t]]
+            ref=np.delete(ref,row[uid],axis=0)
             rel=None
             if len(ref)>=5:
                 # Median absolute excursion detects common disturbances of either polarity.
-                rel=corr(abs(x),np.nanmedian(abs(ref),axis=0))
+                rel=corr(abs(x),np.nanmedian(ref,axis=0))
             ev=f['evidence'][j]
             before,rise,fall,late=ev['stamps']
             diff=np.mean([a for a in (rise,fall) if a is not None],axis=0)-before
