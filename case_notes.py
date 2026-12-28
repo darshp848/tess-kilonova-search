@@ -20,6 +20,10 @@ def render(records):
         for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json'),('Compact fit','_compact.json'),('Native photometry','_native.json')]:
             if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
         base,uid,j=key.rsplit('_',2)
+        for label,suffix in [('Corner replay','_corners.json'),('Variable star','_vsx_light.csv'),('Periodic light','_oscillations.json'),('Stellar fit','_stellar.json')]:
+            file=base+'_'+uid+suffix
+            if P('vet/'+file).exists():links.append(f'<a href="{file}">{label}</a>')
+        if P('vet/'+key+'_profile_fixed.csv').exists():links.append(f'<a href="{key}_profile_fixed.csv">Fixed light</a>')
         if key=="36_4-1_8901961_0":links.append('<a href="8901961.html">Outburst comparison</a>')
         if key=="37_1-2_1153264_0":links.append('<a href="1153264.html">Dwarf nova localization</a>')
         if key.startswith("37_4-3_7150195_"):links.append('<a href="7150195.html">Map comparison</a>')
