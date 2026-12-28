@@ -1,7 +1,41 @@
 {
  "source": "ledger/36/2-4/2268931.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=159.588000+-25.689970&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "ed1ea7e63db67c527c941a33d957b9c6203594da17bd1bb8e2b97ce80c9c1886",
+   "count": 5,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "58.542\t5470016609555266944\t159.59511895733\t-25.70491302276\t16.849370\tNOT_AVAILABLE\t   0.3592\t   -4.624\t    5.251",
+    "47.722\t5470016609555268224\t159.58531940800\t-25.70300412314\t20.121992\tNOT_AVAILABLE\t   0.0737\t   -1.627\t   -0.741",
+    "74.040\t5470016613851590784\t159.58669410545\t-25.71050310507\t16.846869\tNOT_AVAILABLE\t   0.3462\t   -1.788\t    2.198",
+    "25.223\t5470016643915013632\t159.59563687652\t-25.69128421190\t21.279148\tNOT_AVAILABLE\t         \t         \t",
+    "61.740\t5470016648210347392\t159.60087804567\t-25.70259767256\t20.490562\tNOT_AVAILABLE\t  -0.0884\t   -0.275\t   -4.811"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=159.588000+-25.689970&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=159.588000+-25.689970&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=159.588000+-25.689970&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  }
+ },
  "uncorrected_absolute_mag": -15.032677958587032,
  "temporal": {
   "grb": [],
