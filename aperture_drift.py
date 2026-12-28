@@ -16,7 +16,7 @@ def run():
         else:
             p=P(f'cache/{s}_{m["ra"]}_{m["dec"]}_11.zip')
             src=P(f'vet/recurrence/1351595_{s}.json')
-            if not p.exists() or not src.exists():continue
+            if not p.exists() or not src.exists():raise FileNotFoundError(f'Restore the verified sector {s} 11 by 11 cutout from its recurrence URL before rerunning')
             d=json.loads(src.read_text())
             digest=sha(p.read_bytes())
             assert digest==d['sha']
