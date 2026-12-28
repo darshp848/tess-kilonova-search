@@ -9,6 +9,20 @@
   "VSX": {
    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=73.215179+-73.693466&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
    "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=73.215179+-73.693466&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=73.215179+-73.693466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=73.215179+-73.693466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=73.215179+-73.693466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=73.215179+-73.693466&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1303657148+..+1303873148",
+   "sha": "41a0ff5f31fcee3785f220d951f375a13cc98efa98ec5268c89701ab278ec940",
+   "count": 0,
+   "ids": []
   }
  },
  "state": "awaiting review",
