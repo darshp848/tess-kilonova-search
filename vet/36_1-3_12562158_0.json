@@ -48,6 +48,10 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459294.875&-ra=185.172519&-dec=-13.188043&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "76b3250f4812941892f66e4e1cbdeacba99569cc0ba18c21ec2f763b8360af0b",
    "preview": "# Flag: 1\n# Ticket: 188582122762804210\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1258 | Sicilia | 12 20 41.8607 | -13 15 29.273 | MB>Outer | 15.7 | 0.007 | 252.406\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+185.172519+-13.188043+0.016667&TIME=59284.375+59309.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+185.172519+-13.188043+0.016667&TIME=59284.375+59309.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "state": "awaiting review",

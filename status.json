@@ -1,5 +1,5 @@
 {
-  "phase": "Staging sector 38 detector 2-2",
+  "phase": "Detector acquisition deferred",
   "fields_processed": 58592,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-28T13:18:48+00:00",
+  "next": "Retry after backoff while processing other detectors",
+  "utc": "2026-12-28T13:20:15+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -44,7 +44,7 @@
     "38_2-2": 134,
     "38_2-1": 0
   },
-  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/130/4-1/tess2021130065904-s0038-4-1-0209-s_ffic.fits\n\n",
+  "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/130/2-2/tess2021130125904-s0038-2-2-0209-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
   "review": "Individual review in progress. See vet/checks.csv for pending checks.",
   "provisional_1_4": {
@@ -106,9 +106,9 @@
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
       "sector": 38,
-      "det": "4-1",
-      "utc": "2026-12-28T13:05:00+00:00",
-      "eligible_again_utc": "2026-12-28T13:35:00+00:00"
+      "det": "2-2",
+      "utc": "2026-12-28T13:20:10+00:00",
+      "eligible_again_utc": "2026-12-28T13:50:10+00:00"
     },
     "previous_verified_push": "fd7375ac93a3140b1162db873798397cc8bc1f8c",
     "last_logged_frame": {
@@ -118,14 +118,15 @@
       "sample_index": 130
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T13:18:43+00:00",
-      "pending": 0,
+      "utc": "2026-12-28T13:20:10+00:00",
+      "pending": 1,
       "overdue": false,
-      "error": null,
-      "failures": 0,
-      "activity": "Staging sector 38 detector 2-2",
+      "error": "CalledProcessError",
+      "failures": 3,
+      "activity": "Detector acquisition deferred",
       "mode": "preparing"
-    }
+    },
+    "next_git_retry_utc": "2026-12-28T13:21:14+00:00"
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }

@@ -57,6 +57,10 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459293.875&-ra=177.964952&-dec=-12.035407&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "31d00f3e68209bb940c0012cc388f2aa088a52568ed8519de9dad10c55b6a267",
    "preview": "# Flag: 1\n# Ticket: 188582121000399210\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 426796 | 2013 TK133 | 11 51 51.9015 | -12 00 51.553 | MB>Outer | 19.9 | 0.104 | 76.051 \n 399344 | 2000 SV19 | 11 52 12.8315 | -12 03 39.729 | MB>Middle | 21.2 | 0.081 | 324.998\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+177.964952+-12.035407+0.016667&TIME=59283.375+59308.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+177.964952+-12.035407+0.016667&TIME=59283.375+59308.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "state": "awaiting review",

@@ -19,6 +19,8 @@ def update():
     repeats()
     from repeat_context import refresh as repeat_context
     repeat_context()
+    from repeat_visits import update as repeat_visits
+    repeat_visits()
     render()
     a=list(csv.DictReader(open('vet/shared_events.csv')))
     groups=len(set((r['series_sha256'],r['btjd'],r['dx'],r['dy'],*r['event'].split('_')[:2]) for r in a))

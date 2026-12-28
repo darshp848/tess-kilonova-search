@@ -3,9 +3,9 @@
 <style>
 body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;margin:4vw auto;padding:0 20px}h1,h2{line-height:1.13;letter-spacing:-.03em}h2{margin-top:1.65em}header{border-top:5px solid #087971;padding-top:1rem}small,a{color:#00635f}strong{font-variant-numeric:tabular-nums}pre{white-space:pre-wrap;overflow-wrap:anywhere}progress{width:100%;accent-color:#087971}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;background:white}td,th{text-align:right;padding:.45em;border-bottom:1px solid #d7dfe4}th:first-child,td:first-child{text-align:left}section{overflow:auto}nav a{display:inline-block;margin-right:1em}code{overflow-wrap:anywhere}summary{cursor:pointer}
 </style>
-<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-28T13:18:48+00:00</small>
+<header><small>PRIVATE SURVEY · IN PROGRESS · 2026-12-28T13:20:15+00:00</small>
 <h1>Fast transients near TESS galaxies</h1>
-<p><strong>Staging sector 38 detector 2-2</strong></p></header>
+<p><strong>Detector acquisition deferred</strong></p></header>
 <p><strong>58,592</strong> processed detector visits · <strong>81 of 1,792</strong> detector batches complete · <strong>3,474</strong> bulk triggers before review</p>
 <progress value="81" max="1792"></progress>
 <p>The frozen footprint includes 1,281,792 galaxy-sector pairs. Repeated visits and detector overlaps are counted separately. Counts exclude partial scans. No rate constraint has been established.</p>
@@ -21,11 +21,11 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
 <h2>Operations</h2>
 <p>Last analysis at 2026-12-28T13:11:40+00:00 · Sector 37 detector 3-3 · 612 searched.</p>
-<p>Most recent deferral · Sector 38 detector 4-1 at 2026-12-28T13:05:00+00:00. Eligible to retry from 2026-12-28T13:35:00+00:00. Earlier retries may already have completed.</p><p>Continue frame checks then analyze</p>
+<p>Most recent deferral · Sector 38 detector 2-2 at 2026-12-28T13:20:10+00:00. Eligible to retry from 2026-12-28T13:50:10+00:00. Earlier retries may already have completed.</p><p>Retry after backoff while processing other detectors</p>
 <p><code>ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1</code></p>
 <p>Recurring HTTP 503 affects multiple archives and direct Git. Outages and retries in failures.txt · TNS 403 · CDS 404, Harvard mirror used</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{
-  &quot;phase&quot;: &quot;Staging sector 38 detector 2-2&quot;,
+  &quot;phase&quot;: &quot;Detector acquisition deferred&quot;,
   &quot;fields_processed&quot;: 58592,
   &quot;checks&quot;: [
     &quot;GLADE+ and S36 preflight passed&quot;,
@@ -37,8 +37,8 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;CDS 404, Harvard mirror used&quot;
   ],
   &quot;invocation&quot;: &quot;ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py &gt;&gt;scratch/run.log 2&gt;&amp;1&quot;,
-  &quot;next&quot;: &quot;Continue frame checks then analyze&quot;,
-  &quot;utc&quot;: &quot;2026-12-28T13:18:48+00:00&quot;,
+  &quot;next&quot;: &quot;Retry after backoff while processing other detectors&quot;,
+  &quot;utc&quot;: &quot;2026-12-28T13:20:15+00:00&quot;,
   &quot;initial_tiles&quot;: 4,
   &quot;sectors_indexed&quot;: 112,
   &quot;sectors_projected&quot;: 112,
@@ -70,7 +70,7 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;38_2-2&quot;: 134,
     &quot;38_2-1&quot;: 0
   },
-  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/acquisition/transfer.py\&quot;, line 106, in fetch\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/130/4-1/tess2021130065904-s0038-4-1-0209-s_ffic.fits\n\n&quot;,
+  &quot;error_log&quot;: &quot;^^^^^^^^^^^^^^^^^\n  File \&quot;/workspace/tess-kilonova-search/acquisition/transfer.py\&quot;, line 106, in fetch\n    r.raise_for_status()\n  File \&quot;/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\&quot;, line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/130/2-2/tess2021130125904-s0038-2-2-0209-s_ffic.fits\n\n&quot;,
   &quot;provisional&quot;: &quot;Superseded by complete ranges for detector 33 4-3&quot;,
   &quot;review&quot;: &quot;Individual review in progress. See vet/checks.csv for pending checks.&quot;,
   &quot;provisional_1_4&quot;: {
@@ -132,9 +132,9 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
     &quot;retry_policy&quot;: &quot;Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.&quot;,
     &quot;last_deferral&quot;: {
       &quot;sector&quot;: 38,
-      &quot;det&quot;: &quot;4-1&quot;,
-      &quot;utc&quot;: &quot;2026-12-28T13:05:00+00:00&quot;,
-      &quot;eligible_again_utc&quot;: &quot;2026-12-28T13:35:00+00:00&quot;
+      &quot;det&quot;: &quot;2-2&quot;,
+      &quot;utc&quot;: &quot;2026-12-28T13:20:10+00:00&quot;,
+      &quot;eligible_again_utc&quot;: &quot;2026-12-28T13:50:10+00:00&quot;
     },
     &quot;previous_verified_push&quot;: &quot;fd7375ac93a3140b1162db873798397cc8bc1f8c&quot;,
     &quot;last_logged_frame&quot;: {
@@ -144,14 +144,15 @@ body{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;m
       &quot;sample_index&quot;: 130
     },
     &quot;delivery_at_prepare&quot;: {
-      &quot;utc&quot;: &quot;2026-12-28T13:18:43+00:00&quot;,
-      &quot;pending&quot;: 0,
+      &quot;utc&quot;: &quot;2026-12-28T13:20:10+00:00&quot;,
+      &quot;pending&quot;: 1,
       &quot;overdue&quot;: false,
-      &quot;error&quot;: null,
-      &quot;failures&quot;: 0,
-      &quot;activity&quot;: &quot;Staging sector 38 detector 2-2&quot;,
+      &quot;error&quot;: &quot;CalledProcessError&quot;,
+      &quot;failures&quot;: 3,
+      &quot;activity&quot;: &quot;Detector acquisition deferred&quot;,
       &quot;mode&quot;: &quot;preparing&quot;
-    }
+    },
+    &quot;next_git_retry_utc&quot;: &quot;2026-12-28T13:21:14+00:00&quot;
   },
   &quot;resumed_utc&quot;: &quot;2026-12-28T01:44:23+00:00&quot;
 }
