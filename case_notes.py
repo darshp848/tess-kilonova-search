@@ -19,6 +19,7 @@ def render(records):
         links=[]
         for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json'),('Compact fit','_compact.json'),('Native photometry','_native.json')]:
             if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
+        if key in ('38_2-4_1152199_0','38_2-4_14053526_0'):links.append('<a href="pre_gap38.html">Image shape</a>')
         base,uid,j=key.rsplit('_',2)
         for label,suffix in [('Corner replay','_corners.json'),('Variable star','_vsx_light.csv'),('Periodic light','_oscillations.json'),('Stellar fit','_stellar.json')]:
             file=base+'_'+uid+suffix
