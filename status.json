@@ -1,6 +1,6 @@
 {
-  "phase": "Detector queue active",
-  "fields_processed": 32355,
+  "phase": "Sector 35 detector 1-4 analyzed",
+  "fields_processed": 33287,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue detector queue",
-  "utc": "2026-12-28T01:44:25+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-28T01:44:51+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,25 +22,24 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 32351,
-    "edge": 474,
+    "searched": 33283,
+    "edge": 488,
     "coverage": 0,
     "development": 0,
-    "positive": 151,
-    "reverse": 400,
+    "positive": 152,
+    "reverse": 401,
     "negative": 104,
     "displaced": 169,
-    "trials": 25289298,
-    "reverse_trials": 25289298
+    "trials": 25876458,
+    "reverse_trials": 25876458
   },
-  "detectors_complete": 46,
+  "detectors_complete": 47,
   "staged_frames": {
     "35_1-2": 41,
     "35_4-2": 0,
     "36_3-3": 0,
     "36_4-3": 0,
     "35_3-1": 0,
-    "35_1-4": 279,
     "36_4-4": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0035/2021/043/1-2/tess2021043205908-s0035-1-2-0205-s_ffic.fits\n\n",
@@ -74,10 +73,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 151,
+    "bulk_events": 152,
     "with_assessment": 30,
     "ztf_responses": 68,
-    "ztf_unresolved": 83
+    "ztf_unresolved": 84
   },
   "completed_sectors": [
     33,
@@ -85,22 +84,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 561,
-      "edge": 11,
+      "searched": 932,
+      "edge": 14,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 0,
+      "positive": 1,
       "negative": 0,
-      "reverse": 0,
-      "displaced": 1,
-      "trials": 363528,
-      "reverse_trials": 363528,
+      "reverse": 1,
+      "displaced": 0,
+      "trials": 587160,
+      "reverse_trials": 587160,
       "frames": 283,
-      "good_frames": 238,
+      "good_frames": 235,
       "sector": 35,
-      "det": "4-1",
-      "utc": "2026-12-26T21:22:27+00:00"
+      "det": "1-4",
+      "utc": "2026-12-28T01:44:51+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -109,20 +108,20 @@
       "utc": "2026-12-26T21:26:13+00:00",
       "eligible_again_utc": "2026-12-26T21:56:13+00:00"
     },
-    "previous_verified_push": "2dcd4dc7c4e6024c9a7be269d1e96cef4ab70d21",
+    "previous_verified_push": "adecb7d07bb18ebbf668f4d8ca0d0db25e7d01f7",
     "last_logged_frame": {
-      "utc": "2026-12-26T21:23:02+00:00",
+      "utc": "2026-12-28T01:44:28+00:00",
       "sector": 35,
-      "det": "1-2",
-      "sample_index": 40
+      "det": "1-4",
+      "sample_index": 280
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T01:44:24+00:00",
+      "utc": "2026-12-28T01:44:51+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Detector queue active",
+      "activity": "Sector 35 detector 1-4 analyzed",
       "mode": "preparing"
     }
   },
