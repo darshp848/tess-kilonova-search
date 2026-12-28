@@ -1,5 +1,5 @@
 {
-  "phase": "Sector 38 detector 2-1 analyzed",
+  "phase": "Staging sector 38 detector 2-3",
   "fields_processed": 61350,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-28T15:02:44+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-28T15:09:50+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -35,7 +35,7 @@
   },
   "detectors_complete": 86,
   "staged_frames": {
-    "38_2-3": 0,
+    "38_2-3": 215,
     "38_3-3": 0,
     "38_1-1": 1,
     "38_1-4": 0,
@@ -78,7 +78,7 @@
   },
   "followup": {
     "bulk_events": 3743,
-    "with_assessment": 1633,
+    "with_assessment": 1665,
     "ztf_responses": 819,
     "ztf_unresolved": 2924
   },
@@ -112,20 +112,20 @@
       "utc": "2026-12-28T14:53:24+00:00",
       "eligible_again_utc": "2026-12-28T15:23:24+00:00"
     },
-    "previous_verified_push": "ef424fabd2727286cb23ab7e2f628cad90b2dc35",
+    "previous_verified_push": "24ad5d59acc18e89f1124ea6ebeed8f093ed762a",
     "last_logged_frame": {
-      "utc": "2026-12-28T15:02:10+00:00",
+      "utc": "2026-12-28T15:09:34+00:00",
       "sector": 38,
-      "det": "2-1",
-      "sample_index": 300
+      "det": "2-3",
+      "sample_index": 210
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T15:02:38+00:00",
+      "utc": "2026-12-28T15:09:41+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 38 detector 2-1 analyzed",
+      "activity": "Staging sector 38 detector 2-3",
       "mode": "preparing"
     }
   },
