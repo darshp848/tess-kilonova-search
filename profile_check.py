@@ -14,7 +14,7 @@ def profile(key):
         s,d,k,j=key.split('_')
         m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
         e=m['events'][int(j)]
-        t,a,xy,h=read(m['ra'],m['dec'],int(s))
+        t,a,xy,h=read(m['ra'],m['dec'],int(s),d)
         old=json.loads(P(f'vet/{key}_compact.json').read_text())
         assert h['sha256']==old['dense_sha']
         pre=(t-e['t']>=-3)&(t-e['t']<=-.75)

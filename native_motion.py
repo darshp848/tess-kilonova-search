@@ -18,7 +18,7 @@ def screen(p,alternate=False):
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
     from pixel_cache import location
     if not location(m["ra"],m["dec"],int(s)).exists() and not P(f"cache/{s}_{m['ra']}_{m['dec']}_21.zip").is_file():return
-    t,a,xy,meta=read(m['ra'],m['dec'],int(s))
+    t,a,xy,meta=read(m['ra'],m['dec'],int(s),d)
     assert meta['sha256']==json.loads(p.read_text())['sha256']
     diff=correct(a)
     y,x=np.mgrid[-8:9,-8:9]

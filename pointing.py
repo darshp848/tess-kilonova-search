@@ -6,7 +6,7 @@ def assess(p):
     sector=int(p.parent.parent.name)
     key=f'{sector}_{p.parent.name}_{p.stem}'
     if not P('vet/'+key+'_dense.json').exists():return
-    t,a,xy,meta=read(m['ra'],m['dec'],sector)
+    t,a,xy,meta=read(m['ra'],m['dec'],sector,p.parent.name)
     y,x=np.mgrid[-8:9,-8:9]
     mask=(np.maximum(abs(y),abs(x))>=4)&(np.maximum(abs(y),abs(x))<=7)
     ref=np.median(a,axis=0)

@@ -8,7 +8,7 @@ import sys
 def check(key):
     s,d,k=key.split('_')
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
-    t,a,xy,h=read(m['ra'],m['dec'],int(s))
+    t,a,xy,h=read(m['ra'],m['dec'],int(s),d)
     assert h['sha256']==json.loads(P(f'vet/{key}_dense.json').read_text())['sha256']
     cat=json.loads(P(f'vet/{key}_0.json').read_text())['checks']['Gaia']
     data=P('cache/vet-'+sha(cat['url'].encode())).read_bytes()

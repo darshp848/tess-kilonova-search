@@ -23,6 +23,7 @@ def prepare(key,tree,old,since,write=False):
     if not all(same(f'vet/{key}_{name}.json',tree) for name in ['geometry','motion']):return 0
     m=json.loads(path.read_text())
     meta=json.loads(file.read_text())
+    if "member" in meta:return 0
     r,dec=m['ra'],m['dec']
     src=P(f'cache/{s}_{r}_{dec}_21.zip')
     if src.is_symlink() or not src.is_file() or src.stat().st_mtime<=since:return 0

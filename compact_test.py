@@ -7,7 +7,7 @@ def compact(p):
     stem=f'{s}_{p.parent.name}_{p.stem}'
     if not P(f'vet/{stem}_dense.json').exists():return
     if all(P(f'vet/{stem}_{j}_compact.json').exists() for j in range(len(m['events']))):return
-    t,a,xy,meta=read(m['ra'],m['dec'],s)
+    t,a,xy,meta=read(m['ra'],m['dec'],s,p.parent.name)
     ref=np.median(a,axis=0)
     diff=correct(a)
     y,x=np.mgrid[-8:9,-8:9]

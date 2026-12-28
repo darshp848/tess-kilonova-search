@@ -3,7 +3,7 @@ from calibration import *
 from astropy.coordinates import SkyCoord
 def track(p,start,end):
     f=json.loads(p.read_text());s=int(p.parent.parent.name)
-    t,a,xy,m=read(f['ra'],f['dec'],s)
+    t,a,xy,m=read(f['ra'],f['dec'],s,p.parent.name)
     d=correct(a)
     select=(t>=start)&(t<=end)
     ref=np.median(d[(t>start-.35)&(t<start-.1)],axis=0)
@@ -16,7 +16,7 @@ def track(p,start,end):
         cx,cy=[(q*w).sum()/w.sum() for q in (x,y)]
         rows.append([u,cx,cy,z.max(),z[8:11,8:11].sum()])
     data=pd.DataFrame(rows,columns=['btjd','x','y','peak','aperture'])
-    with fits.open(cut(f['ra'],f['dec'],s,21)[0]) as h:
+    with open_detector(cut(f['ra'],f['dec'],s,21)[0],p.parent.name) as h:
         w=WCS(h[2].header)
         origin=np.rint(w.all_world2pix([[f['ra'],f['dec']]],0)[0])
         loc=w.all_pix2world(data[['x','y']].values+origin,0)

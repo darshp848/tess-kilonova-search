@@ -2,7 +2,7 @@ from calibration import *
 from scipy.stats import spearmanr
 def test(p,j=0):
     m=json.loads(p.read_text())
-    t,a,xy,meta=read(m['ra'],m['dec'],int(p.parent.parent.name))
+    t,a,xy,meta=read(m['ra'],m['dec'],int(p.parent.parent.name),p.parent.name)
     diff=correct(a)
     ref=np.median(a,axis=0)
     peak=m['events'][j]['t']

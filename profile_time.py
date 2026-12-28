@@ -7,7 +7,7 @@ def check(key,fixed=False):
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
     fit=json.loads(P('vet/'+key+'_profiles.json').read_text())
     e=m['events'][int(j)]
-    t,a,xy,h=read(m['ra'],m['dec'],int(s))
+    t,a,xy,h=read(m['ra'],m['dec'],int(s),d)
     assert h['sha256']==fit['sha']
     pre=(t-e['t']>=-3)&(t-e['t']<=-.75)
     diff=correct(a)

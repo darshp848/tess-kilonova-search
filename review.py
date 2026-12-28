@@ -25,7 +25,7 @@ def dense_check(p):
     f=json.loads(p.read_text())
     file=P('vet')/(p.parent.parent.name+'_'+p.parent.name+'_'+p.stem+'_dense.json')
     if not file.exists():
-        t,a,xy,m=read(f['ra'],f['dec'],int(p.parent.parent.name))
+        t,a,xy,m=read(f['ra'],f['dec'],int(p.parent.parent.name),p.parent.name)
         r,d,u,b=score(t,a)
         m.update(results=r,bins=u.tolist(),apertures=b.tolist())
         atomic(file,json.dumps(m))

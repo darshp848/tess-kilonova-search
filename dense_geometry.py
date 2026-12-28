@@ -1,3 +1,4 @@
+from cutout_reader import open_detector
 """Retain astrometry and exact per-cadence timing and quality for staged TESSCut reviews."""
 from archive import P,sha,json,atomic,lock
 from astropy.io import fits
@@ -21,7 +22,7 @@ def geometry(key):
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
     path=P(f"cache/{s}_{m['ra']}_{m['dec']}_21.zip")
     if path.exists():
-        with fits.open(path) as h:return WCS(h[2].header)
+        with open_detector(path,d) as h:return WCS(h[2].header)
 
 def retain(p):
     key=p.stem.removesuffix('_dense')
@@ -33,7 +34,7 @@ def retain(p):
     if not path.exists():return False
     r=json.loads(p.read_text())
     assert sha(path.read_bytes())==r['sha256']
-    with fits.open(path) as h:
+    with open_detector(path,d) as h:
         w=WCS(h[2].header)
         header=h[2].header.tostring(sep='\n',padding=False)
         trial=WCS(fits.Header.fromstring(header,sep='\n'))
