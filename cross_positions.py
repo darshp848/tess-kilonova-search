@@ -36,4 +36,6 @@ def refresh():
                 info=[x[1],y[1],x[0].ra.deg,x[0].dec.deg,y[0].ra.deg,y[0].dec.deg,round(x[0].separation(y[0]).arcsec,3)]
             w.writerow([host,a['event'],b['event'],all(r['persists_after_omission']=='True' for r in [a,b]),*info])
     atomic('vet/cross_positions.csv',out.getvalue())
+    from cross_context import refresh as contextualize
+    contextualize()
 if __name__=='__main__':refresh()
