@@ -1,0 +1,58 @@
+{
+ "source": "ledger/38/4-1/6766579.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=71.332393+-72.909864&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=71.332393+-72.909864&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200"
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=71.332393+-72.909864&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=71.332393+-72.909864&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=71.332393+-72.909864&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=71.332393+-72.909864&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200"
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210515623",
+    "dt": -0.25144253060716437,
+    "separation_deg": 140.7767227959613,
+    "error": "1.57",
+    "error_unit": "deg",
+    "t90": "16.384"
+   },
+   {
+    "name": "bn210515546",
+    "dt": -0.327836951611971,
+    "separation_deg": 152.57279508920232,
+    "error": "14.57",
+    "error_unit": "deg",
+    "t90": "1.6"
+   },
+   {
+    "name": "210515C",
+    "dt": -0.039465448309783824,
+    "separation_deg": 69.9412368475209,
+    "error": "2.0",
+    "error_unit": "arcmin",
+    "t90": "55.7"
+   },
+   {
+    "name": "210514A",
+    "dt": -1.1076830409074319,
+    "separation_deg": 62.81087657627944,
+    "error": "1.0",
+    "error_unit": "arcmin",
+    "t90": "70.21"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.660872419361162
+}
