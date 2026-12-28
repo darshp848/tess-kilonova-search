@@ -6,6 +6,7 @@ def report():
     for f in sorted(P('vet').glob('36_*_profile_time.csv')):
         key=f.name.split('_profile')[0]
         host=key.split('_')[2]
+        if host not in {"1277466","2249661","7132798","1150863","1158852","11174680","1169248","6695409","6977107"}:continue
         info=json.loads(P('vet/'+key+'_compact.json').read_text())
         if max((g['fraction'] for g in info['fits'] if g['flux']>0),default=0)<.15:continue
         grid=json.loads(P('vet/'+key+'_profiles.json').read_text())['fits'][1]['shifted']
