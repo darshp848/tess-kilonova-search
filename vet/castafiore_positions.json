@@ -1,0 +1,68 @@
+{
+ "nominal_btjd": 2295.875,
+ "nominal_coord": [
+  185.52404632551753,
+  -15.987574388055862
+ ],
+ "nominal_separation_arcsec": 1.903061218673579,
+ "nominal_query": {
+  "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459295.875&-ra=185.527937&-dec=-15.98406&-rs=360&-mime=text&-observer=%40tess&-output=object",
+  "sha": "4d9a77e339b7858fe315fbb932f78eebe9c9e9cffa63e186a9c5058b1052d045",
+  "preview": "# Flag: 1\n# Ticket: 188582123192027210\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1683 | Castafiore | 12 22 5.6443 | -15 59 14.741 | MB>Middle | 16.0 | 0.018 | 19.517\n"
+ },
+ "comparison": [
+  {
+   "index": 0,
+   "btjd": 2295.7384518852377,
+   "utc_jd": 2459295.731999642,
+   "ra": 185.5534958285858,
+   "dec": -15.991923636865806,
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459295.7319996&-ra=185.553496&-dec=-15.991924&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "# Flag: -1\n# Ticket: 188583755314906802\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459295.7319996 not spanned by SkyBoT database\n"
+  },
+  {
+   "index": 5,
+   "btjd": 2295.7731744169378,
+   "utc_jd": 2459295.766721849,
+   "ra": 185.5450927039579,
+   "dec": -15.990436814168627,
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459295.7667218&-ra=185.545093&-dec=-15.990437&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "bcedad6c16559021e354c5964b772a1e978b574a51885f852b9f14984a5ac78d",
+   "preview": "# Flag: 1\n# Ticket: 188583758779706910\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1683 | Castafiore | 12 22 11.1500 | -15 59 25.815 | MB>Middle | 16.0 | 0.018 | 4.732\n",
+   "separation_arcsec": 4.732259103047173
+  },
+  {
+   "index": 10,
+   "btjd": 2295.807896948638,
+   "utc_jd": 2459295.8014440555,
+   "ra": 185.53861207611925,
+   "dec": -15.989162636389423,
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459295.8014441&-ra=185.538612&-dec=-15.989163&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "aa9e821c5ac1fd6949836515e1dfb6aee437bcb11a1163d58ef60ad6a0702d07",
+   "preview": "# Flag: 1\n# Ticket: 188583759148547710\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1683 | Castafiore | 12 22 9.3869 | -15 59 22.261 | MB>Middle | 16.0 | 0.018 | 2.149\n",
+   "separation_arcsec": 2.1496899478750775
+  },
+  {
+   "index": 20,
+   "btjd": 2295.877342009711,
+   "utc_jd": 2459295.8708884693,
+   "ra": 185.52326387371934,
+   "dec": -15.987400141706132,
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459295.8708885&-ra=185.523264&-dec=-15.987400&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "6d8858ec89582bd1e4863b52e386a7f3dc508ce2aeb3a0c032d0df831d645f76",
+   "preview": "# Flag: 1\n# Ticket: 188583755441718808\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1683 | Castafiore | 12 22 5.8538 | -15 59 15.161 | MB>Middle | 16.0 | 0.018 | 3.934\n",
+   "separation_arcsec": 3.934713136731416
+  },
+  {
+   "index": 39,
+   "btjd": 2296.0092876188114,
+   "utc_jd": 2459296.0028328546,
+   "ra": 185.4960514228958,
+   "dec": -15.983554490038067,
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459296.0028329&-ra=185.496051&-dec=-15.983554&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "bf4cb6a52864bffdf62ca606825c28b9f295aa27167e99dea94c957b0010dad3",
+   "preview": "# Flag: 1\n# Ticket: 188583755823239110\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 1683 | Castafiore | 12 21 59.1155 | -15 59 1.696 | MB>Middle | 16.0 | 0.018 | 1.283\n",
+   "separation_arcsec": 1.2803023100684205
+  }
+ ]
+}

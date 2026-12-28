@@ -20,3 +20,8 @@
 12127479	The residual peaks in a corner and turns negative after modeling. Little support for a local source remains after dense failure.
 12168730	The displaced aperture dims eight sigma and regression removes most of the local rise. Dense selection fails.
 12242150	A large modeled excess remains at the edge. Displaced dimming exceeds 95 sigma and less than 1% of power is compact. Contamination is favored.
+12508725	Negative local contrast and a strong displaced rise weaken the off-center residual. No native pass and minimal compact power favor background contamination.
+12562158	The high regression residual occurs with a corner maximum on the brightest star. Local contrast is negative and full cadence yields no pass. Stellar contamination is plausible.
+12610406	Reject as stationary. In 40 native frames the peak travels 201 arcseconds with 0.095 pixel fit scatter. Its interpolated position is 1.9 arcseconds from the nominal SkyBoT position of (1683) Castafiore. This is the probable moving object.
+1269006	The native pass disappears and displaced light drops sharply. The edge maximum lacks positive compact support. A gradient is likely.
+1315666	Displaced light dims by over 360 robust standard deviations. Strips predict 72% of central power and regression reverses the signal. A background artifact is likely despite native recovery.
