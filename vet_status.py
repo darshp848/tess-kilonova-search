@@ -2,6 +2,9 @@
 from checkpoint import *
 import csv,io
 def collect():
+    from case_notes import notes,render
+    individual=notes()
+    if individual:render(individual)
     records=[]
     for d in sorted(P('ledger').glob('*/*/done.json')):
         for p in sorted(d.parent.glob('[0-9]*.json')):
@@ -17,6 +20,8 @@ def collect():
                 dense=read(key+'_dense')
                 cat=v.get('checks',{})
                 row=dict(sector=p.parent.parent.name,det=p.parent.name,id=p.stem,event=j,btjd=e['t'],state=v.get('state','pending'),review=v.get('assessment',''),dense='pending')
+                if event in individual and not row['review']:
+                    row.update(review='individual.html#'+event,state='Provisional review · follow-up open')
                 if dense:
                     ok=any(r['reason']=='pass' and abs(r['t']-e['t'])<=.75 for r in dense['results']['positive']['events'])
                     row['dense']='nearby pass' if ok else 'no nearby pass'

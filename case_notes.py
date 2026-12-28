@@ -1,0 +1,34 @@
+"""Keep individual review notes independent of concurrent archive updates."""
+from checkpoint import P,atomic,html
+import csv
+def notes():
+    result={}
+    for path in P("vet").glob("*_notes.tsv"):
+        base=path.stem.removesuffix('_notes')
+        table=P('vet')/(base+'_cluster.csv')
+        if not table.exists():continue
+        cases={r['event']:r for r in csv.DictReader(table.open())}
+        for uid,note in csv.reader(path.open(),delimiter='\t'):
+            key=base+'_'+uid+('_0' if '_' not in uid else '')
+            assert key in cases and key not in result
+            result[key]=(note,cases[key])
+    return result
+def render(records):
+    rows=[]
+    for key,(note,row) in sorted(records.items()):
+        links=[]
+        for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json')]:
+            if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
+        base,uid,j=key.rsplit('_',2)
+        morph=base+'_'+('' if j=='0' else j+'_')+uid+'_morphology.json'
+        if P('vet/'+morph).exists():links.append(f'<a href="{morph}">Pixel model</a>')
+        cells=''.join('<td>'+html.escape(row[k] or '—') for k in ('btjd','offset_z','peer_abs_corr','dense'))
+        rows.append(f'<tr id="{key}"><td>{key}<br>{" · ".join(links)}{cells}<td>{html.escape(note)}')
+    atomic('vet/individual.html',"""<!doctype html><meta charset=utf-8><title>Individual trigger review</title>
+<style>body{font:16px/1.5 system-ui;color:#193549;margin:4%}p{max-width:82ch}table{border-collapse:collapse}td,th{text-align:left;padding:.6em;border-bottom:1px solid #ccd}tr:target{background:#fff3cf}td:last-child{width:42%}a{color:#00625d}</style>
+<h1>Individual trigger review</h1>
+<p>These are provisional interpretations. Follow the image and query links to inspect each case. See <a href="checks.csv">outstanding checks</a>. Missing records and zero catalog returns cannot establish a physical absence.</p>
+<p>Offset gives the signed peak contrast in the corresponding aperture five pixels to the right, divided by its scaled median absolute deviation. Peer correlation compares absolute deviations of the trigger aperture with the median absolute standardized excursions of other triggered fields’ displaced central apertures from three days before to four days after peak. The trigger host is excluded. Shared pixels and selection effects limit independence.</p>
+<p>Dense matches require a passing full-cadence event within 0.75 day and 1.5 pixels. Offset indicates temporal agreement alone. Local contrast subtracts the surrounding median in a 7×7 patch. The pixel regression uses neighboring pixels trained beyond four days from the peak. Both diagnostics can suppress real signals. None changes the frozen selection.</p>
+<table><tr><th>Event<th>BTJD<th>Offset<th>Peer correlation<th>Dense<th>Assessment"""+''.join(rows)+'</table>')
+if __name__=='__main__':render(notes())

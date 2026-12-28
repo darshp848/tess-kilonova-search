@@ -1,0 +1,21 @@
+from case_notes import notes,render
+from checkpoint import P,json,atomic
+def apply():
+    records=notes()
+    render(records)
+    for event,(note,row) in records.items():
+        path=P('vet')/(event+'.json')
+        sector,det,uid,j=event.split('_')
+        if path.exists():
+            m=json.loads(path.read_text())
+            if m.get('assessment') and not m['assessment'].startswith('individual.html#'):continue
+        else:m=dict(source=f'ledger/{sector}/{det}/{uid}.json',event=int(j),checks={})
+        if 'uncorrected_absolute_mag' not in m:
+            import math
+            field=json.loads(P(m['source']).read_text())
+            m['uncorrected_absolute_mag']=20.44-2.5*math.log10(field['events'][int(j)]['flux'])-5*math.log10(field['distance'])-25
+            m['temporal']=json.loads(P(f'vet/{event}_diagnostics.json').read_text())['temporal']
+        m.update(assessment='individual.html#'+event,state='Provisional review · follow-up open')
+        atomic(path,json.dumps(m,indent=1))
+    print(len(records))
+if __name__=='__main__':apply()
