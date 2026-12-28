@@ -1,0 +1,87 @@
+{
+ "source": "ledger/38/3-1/1313024.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=187.485840+-80.676102&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "d7ab035ee8c516be79891d4d2b46f16c10a642ed3248353c124cddc2a5bba3c1",
+   "count": 26,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "53.062\t5784245247383948160\t187.47687261409\t-80.69076965546\t18.537622\tNOT_AVAILABLE\t   0.4354\t   -4.075\t    2.418",
+    "46.816\t5784245247383949056\t187.46758371461\t-80.68876610942\t20.269777\tNOT_AVAILABLE\t  -0.2315\t    5.141\t    7.583",
+    "54.956\t5784245251680357760\t187.44571704632\t-80.68991661050\t16.695345\tNOT_AVAILABLE\t   0.9214\t   -6.046\t   -2.382",
+    "63.882\t5784245281743687168\t187.39614587112\t-80.68629685684\t19.763786\tNOT_AVAILABLE\t   0.1605\t   -6.594\t    0.329",
+    "22.420\t5784245316103430016\t187.45488769918\t-80.67979622710\t18.372720\tNOT_AVAILABLE\t   0.4658\t  -13.123\t    2.769",
+    " 0.213\t5784245316103432832\t187.48570814097\t-80.67615724109\t18.128614\tNOT_AVAILABLE\t   1.0597\t  -14.671\t   -6.618",
+    " 2.113\t5784245320397500800\t187.48267396114\t-80.67638732637\t20.455372\tNOT_AVAILABLE\t  -0.7545\t   -6.204\t   -0.212",
+    " 3.282\t5784245320398301440\t187.48900988019\t-80.67534890719\t20.580986\tNOT_AVAILABLE\t  -0.5594\t   -7.307\t   -0.357",
+    "49.515\t5784245320398716416\t187.43559274391\t-80.68719161541\t20.039108\tNOT_AVAILABLE\t   0.1591\t  -16.828\t   -2.324",
+    "17.081\t5784245320398879360\t187.48616841607\t-80.68084646330\t20.835657\tNOT_AVAILABLE\t         \t         \t"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=187.485840+-80.676102&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "d3cef320a96e3e2ff53e502d661da0e8dcc6c42ac73c3780b28da298859d5116",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=187.485840+-80.676102&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "7edc77eea58d34ad74192f3ee99133806d898ae76dfcc8afdaaf726a5d7646ab",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=187.485840+-80.676102&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "d27b90829d4c6bb0837f782d80b6914540ea357dbdf3e99dc9519c0c5ab87134",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304758748+..+1304974748",
+   "sha": "657e0a66f3ff0d0078a362cef7199d3675198a705f36371939bef859f2566d72",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459347.875&-ra=187.48584&-dec=-80.676102&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210512789",
+    "dt": -0.5852719540926046,
+    "separation_deg": 98.01841528641292,
+    "error": "14.51",
+    "error_unit": "deg",
+    "t90": "0.832"
+   },
+   {
+    "name": "bn210511477",
+    "dt": -1.8973559530932107,
+    "separation_deg": 156.46224427327306,
+    "error": "1",
+    "error_unit": "deg",
+    "t90": "5.8881"
+   },
+   {
+    "name": "bn210511458",
+    "dt": -1.91659102209087,
+    "separation_deg": 153.34312412724466,
+    "error": "10.52",
+    "error_unit": "deg",
+    "t90": "17.9203"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.829978650903243,
+ "assessment": "individual.html#38_3-1_1313024_0"
+}

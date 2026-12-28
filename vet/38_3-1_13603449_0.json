@@ -1,0 +1,87 @@
+{
+ "source": "ledger/38/3-1/13603449.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=203.854041+-78.933251&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "99f72dba19b0021268ced077b546a854486ba39a12d5f0de49efc76836d0c7e8",
+   "count": 64,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "69.425\t5784781259302685824\t203.81725474375\t-78.95119875303\t20.152397\tNOT_AVAILABLE\t   0.0465\t   -8.500\t   -2.021",
+    "56.729\t5784781259302687744\t203.84270807271\t-78.94885850197\t18.284570\tNOT_AVAILABLE\t  -0.0337\t   -9.211\t   -0.611",
+    "74.242\t5784781263600414848\t203.81805604817\t-78.95268480407\t20.564203\tNOT_AVAILABLE\t  -0.4182\t   -2.319\t   -2.170",
+    "71.320\t5784781263600763264\t203.82516385595\t-78.95227214875\t20.910870\tNOT_AVAILABLE\t   1.7254\t  -25.580\t   -8.774",
+    "70.164\t5784781263602768768\t203.80406476176\t-78.95022079363\t17.364296\tNOT_AVAILABLE\t   0.1245\t   -7.248\t   -4.165",
+    "56.437\t5784781263602769152\t203.80325987487\t-78.94553343152\t17.176025\tNOT_AVAILABLE\t   0.2514\t  -10.359\t  -11.765",
+    "64.691\t5784781328022169728\t203.76393631527\t-78.93813953201\t18.788153\tNOT_AVAILABLE\t   0.4046\t   -3.132\t    0.757",
+    "49.788\t5784781328022174720\t203.78201329682\t-78.93291751293\t19.110561\tNOT_AVAILABLE\t   0.2498\t   -8.632\t   -1.769",
+    "48.038\t5784781328026511360\t203.78530953454\t-78.93125827679\t19.939180\tNOT_AVAILABLE\t   0.1330\t   -7.354\t    0.442",
+    "52.487\t5784781332318333056\t203.77971110000\t-78.93625984472\t20.085873\tNOT_AVAILABLE\t   0.4163\t   -5.962\t   -1.902"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=203.854041+-78.933251&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "f6aac66a0e5a3234eb1923871f727889e0cea086704fa8521da9d14a305515f8",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=203.854041+-78.933251&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "afd9b72475be33c562346849245eabd82bc867854025f14a62d71fde007cf001",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=203.854041+-78.933251&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "5af9db7eac9306edd8c48d697b12d097b7dc38010016b673d033b0544733b5c3",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304758748+..+1304974748",
+   "sha": "657e0a66f3ff0d0078a362cef7199d3675198a705f36371939bef859f2566d72",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459347.875&-ra=203.854041&-dec=-78.933251&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210512789",
+    "dt": -0.5852719540926046,
+    "separation_deg": 99.44810163741359,
+    "error": "14.51",
+    "error_unit": "deg",
+    "t90": "0.832"
+   },
+   {
+    "name": "bn210511477",
+    "dt": -1.8973559530932107,
+    "separation_deg": 153.97513838648447,
+    "error": "1",
+    "error_unit": "deg",
+    "t90": "5.8881"
+   },
+   {
+    "name": "bn210511458",
+    "dt": -1.91659102209087,
+    "separation_deg": 150.2069587371126,
+    "error": "10.52",
+    "error_unit": "deg",
+    "t90": "17.9203"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.512370068279623,
+ "assessment": "individual.html#38_3-1_13603449_0"
+}
