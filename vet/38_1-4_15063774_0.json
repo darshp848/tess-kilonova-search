@@ -50,6 +50,10 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459348.875&-ra=224.885492&-dec=-24.428514&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "770d2035169746da15338f2a0d8cb0b2e3fed298344cf6ed32c90b2f238cbf6b",
    "preview": "# Flag: 1\n# Ticket: 188584091537987908\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n - | 2014 YH67 | 14 59 40.8673 | -24 25 3.125 | MB>Outer | 22.6 | 0.000 | 120.687\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+224.885492+-24.428514+0.016667&TIME=59338.375+59363.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+224.885492+-24.428514+0.016667&TIME=59338.375+59363.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "uncorrected_absolute_mag": -17.034412219477012,
