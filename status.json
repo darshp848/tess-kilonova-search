@@ -1,6 +1,6 @@
 {
-  "phase": "Staging sector 38 detector 3-4",
-  "fields_processed": 67455,
+  "phase": "Sector 38 detector 3-4 analyzed",
+  "fields_processed": 67865,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-28T17:13:41+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-28T17:15:15+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,23 +22,22 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 67451,
-    "edge": 967,
+    "searched": 67861,
+    "edge": 969,
     "coverage": 0,
     "development": 155,
-    "positive": 4397,
-    "reverse": 2638,
-    "negative": 3496,
-    "displaced": 4174,
-    "trials": 54655380,
-    "reverse_trials": 54655380
+    "positive": 4440,
+    "reverse": 2651,
+    "negative": 3534,
+    "displaced": 4239,
+    "trials": 55024380,
+    "reverse_trials": 55024380
   },
-  "detectors_complete": 92,
+  "detectors_complete": 93,
   "staged_frames": {
     "39_4-1": 0,
     "39_2-3": 0,
     "38_4-2": 0,
-    "38_3-4": 246,
     "38_1-3": 0,
     "39_4-4": 0,
     "39_2-4": 0,
@@ -75,10 +74,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 4397,
+    "bulk_events": 4440,
     "with_assessment": 2168,
     "ztf_responses": 870,
-    "ztf_unresolved": 3527
+    "ztf_unresolved": 3570
   },
   "completed_sectors": [
     33,
@@ -86,22 +85,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 868,
-      "edge": 11,
+      "searched": 410,
+      "edge": 2,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 12,
-      "negative": 2,
+      "positive": 43,
+      "negative": 38,
       "reverse": 13,
-      "displaced": 23,
-      "trials": 726516,
-      "reverse_trials": 726516,
+      "displaced": 65,
+      "trials": 369000,
+      "reverse_trials": 369000,
       "frames": 310,
-      "good_frames": 289,
+      "good_frames": 309,
       "sector": 38,
-      "det": "1-4",
-      "utc": "2026-12-28T17:06:31+00:00"
+      "det": "3-4",
+      "utc": "2026-12-28T17:15:07+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -110,20 +109,20 @@
       "utc": "2026-12-28T16:53:36+00:00",
       "eligible_again_utc": "2026-12-28T17:23:36+00:00"
     },
-    "previous_verified_push": "f908c599dfaa5e12b2cdf3462a57456c2fc4c5cc",
+    "previous_verified_push": "f5ea93627bd7808e6f298f27f4c98f23c51dcee9",
     "last_logged_frame": {
-      "utc": "2026-12-28T17:13:23+00:00",
+      "utc": "2026-12-28T17:14:38+00:00",
       "sector": 38,
       "det": "3-4",
-      "sample_index": 240
+      "sample_index": 300
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T17:13:32+00:00",
+      "utc": "2026-12-28T17:15:07+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Staging sector 38 detector 3-4",
+      "activity": "Sector 38 detector 3-4 analyzed",
       "mode": "preparing"
     }
   },

@@ -38,4 +38,28 @@ def report():
             counts['shift']+=int(v!=u)
     print(counts)
     atomic('vet/native_support.csv',buf.getvalue())
-if __name__=='__main__':report()
+
+def page():
+    rows=list(csv.DictReader(open('vet/native_support.csv')))
+    audit=json.loads(P('vet/review_audit.json').read_text())
+    groups={'All':rows}
+    for r in rows:groups.setdefault(r['event'].split('_')[0],[]).append(r)
+    lines=[]
+    for name,values in groups.items():
+        m=[x for x in values if x['match_btjd']]
+        def short(x,key):return int(x[key])<float(x['median_occupied'])/2
+        values=[len(values),sum(short(x,'accepted') for x in values),len(m),sum(short(x,'match_accepted') for x in m),sum(x['match_btjd']!=x['sampled_btjd'] for x in m),sum(x['first_after_longest_gap']=='True' for x in m)]
+        lines.append(f'<tr><th>{name}</th>'+''.join(f'<td>{v}</td>' for v in values)+'</tr>')
+    assert len(rows)<=audit['reviewed']
+    atomic('vet/native_support.html',f"""<!doctype html><meta charset="utf-8"><title>Native coverage at detected peaks</title>
+<style>body{{font:17px/1.5 system-ui;color:#18384a;max-width:850px;margin:4vh auto}}td,th{{padding:.55em;border-bottom:1px solid #ccd;text-align:right}}</style>
+<h1>How much of each peak was observed?</h1>
+<p>At audit {audit['commit'][:8]}, exact timing masks cover {len(rows)} of {audit['reviewed']} assessed peaks. Counts refer to peaks. Two peaks in one field can share exposures.</p>
+<p>A sparse bin has fewer than half as many usable native exposures as the median occupied six-hour bin in that field. This descriptive check leaves the selection unchanged. A native match lies within 0.75 days and 1.5 pixels of the sampled detection. When several qualify, the table uses the nearest in time.</p>
+<table><tr><th>Sector</th><th>Peaks</th><th>Sparse sampled epoch</th><th>Native matches</th><th>Sparse match epoch</th><th>Match in another bin</th><th>Matches with sampled peak just after longest native gap</th></tr>
+{''.join(lines)}</table>
+<p>At <a href="37_1-2_1157311_0_native.json">1157311</a> only three accepted frames fell in the selected bin. The aperture passed, yet subtracting the local ring yielded a median about 140 flux units below the later baseline. The nearby field <a href="37_1-2_1154090_0_native.json">1154090</a> rose by about 21 units in three frames at the same epoch. The missing preceding bins limit both rise measurements.</p>
+<p><a href="native_support.csv">Counts, spans and geometry files</a> · <a href="review_audit.csv">Assessment audit</a> · <a href="gap_review.html">Sampled gap test</a></p>""")
+if __name__=="__main__":
+    report()
+    page()
