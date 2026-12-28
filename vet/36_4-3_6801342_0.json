@@ -1,0 +1,46 @@
+{
+ "source": "ledger/36/4-3/6801342.json",
+ "event": 0,
+ "checks": {},
+ "uncorrected_absolute_mag": -21.19599586124802,
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210308838",
+    "dt": -0.03669758890464436,
+    "separation_deg": 46.425716271664726,
+    "error": "9.2",
+    "error_unit": "deg",
+    "t90": "0.384"
+   },
+   {
+    "name": "bn210308276",
+    "dt": -0.5978460999031086,
+    "separation_deg": 91.28327081368982,
+    "error": "0.001",
+    "error_unit": "deg",
+    "t90": "5.43718"
+   },
+   {
+    "name": "210308A",
+    "dt": -0.5978566493067774,
+    "separation_deg": 91.27662544358815,
+    "error": "1.0",
+    "error_unit": "arcmin",
+    "t90": "5.3"
+   },
+   {
+    "name": "210307A",
+    "dt": -1.5112594270904083,
+    "separation_deg": 25.333635919983394,
+    "error": "2.1",
+    "error_unit": "arcmin",
+    "t90": "262"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "assessment": "individual.html#36_4-3_6801342_0",
+ "state": "Provisional review \u00b7 follow-up open"
+}
