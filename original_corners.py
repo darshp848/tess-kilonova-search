@@ -53,7 +53,7 @@ def report(counts,missing,meta):
 <table><tr><th>Original scan<th>0<th>1<th>2<th>3<th>4<th>Total{body}</table>
 <p>A match requires a passing peak within 0.75 day and 1.5 pixels of the sampled event. Offset means a time match alone. None means no pass within the time window. Each replay first reproduces the saved full-cadence results and aperture series. Then one outer 5 by 5 corner at a time is replaced by its median image plus a sky estimate from the outer strips. Central pixels are unchanged.</p>
 <p>Changes can arise through background subtraction, noise estimates or selection of a different peak. Even a persistent match may reflect scattered light or a variable star. These are correlated tests on a selected sample. They do not change survey decisions or measure detection efficiency.</p>
-<p><a href="corner_outcomes.csv">Event outcomes</a> · <a href="corner_survey.csv">Aperture contrasts</a> · <a href="original121.html">Original cohort</a></p>
+<p><a href="reversals.html">Nine reversals in the first 1,778</a> · <a href="corner_outcomes.csv">Event outcomes</a> · <a href="corner_survey.csv">Aperture contrasts</a> · <a href="original121.html">Original cohort</a></p>
 <p>Reviews awaiting a replay ({len(missing)})<br>{extra}</p>""")
 if __name__=='__main__':
     import sys

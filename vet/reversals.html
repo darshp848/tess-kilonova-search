@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>When all four corner tests restore a pass</title>
+<style>body{margin:3rem auto;max-width:48rem;font:17px/1.6 system-ui;color:#19303e}td{padding:.55rem;border-bottom:1px solid #ddd}a{color:#085774}</style>
+<h1>When all four corner tests restore a pass</h1>
+<p>In the first 1,778 assessments, nine sampled peaks had no full-cadence pass within 0.75 day but matched in all four <a href="corner_outcomes.html">corner tests</a>. These changes reveal sensitivity to how the background is estimated. The original results remain in the ledger.</p>
+<h2>8222314 shows a fading excess after the gap</h2>
+<p>At <a href="34_3-2_8222314_0.html">BTJD 2242.625</a> all four <a href="34_3-2_8222314_corners.json">replays</a> find a peak at 6.89 to 9.12σ, with a one-pixel variation in position. A <a href="34_3-2_8222314_0_profiles.json">compact fit</a> explains about 19% of the residual power at the sampled aperture. The local light is already declining before the nominal peak. Motion of the image across detector pixels could explain much of that decline.</p>
+<p>To test this, we withheld three days on either side of the peak and fit the local light using 2,771 other exposures. Each model uses measurements from one other field. Image gradients alone predict a change of 6.48 e⁻/s from field 8200785 and 6.03 from field 8278550. Adding sky and a measure of image width gives 8.29 and 6.63 respectively, compared with 10.42 observed. Each change compares medians in the peak quarter-day and the interval from three to 0.75 days earlier.</p>
+<p>The second field requires extrapolation on 16 of 36 peak exposures. The first model with sky and width leaves a median change of 2.05 e⁻/s. That difference could include astrophysical emission or unmodeled systematics. The data favor instrumental contamination and leave a blended transient unresolved. No independent detection is established.</p>
+<p><a href="focus34.csv">Matched frames</a> · <a href="motion34.json">Predictions and residuals</a> · <a href="34_3-2_8222314_0_native.json">Native light</a> · <a href="34_3-2.html">Original review</a></p>
+<h2>Eight other reversals</h2>
+<table>
+<tr><td><a href="individual.html#36_2-3_1174234_0">1174234</a><td>The displaced aperture is quiet, but the fixed compact model explains less than 0.4% of residual power. The brightest change is three pixels away. A blend remains possible.
+<tr><td><a href="individual.html#36_3-3_1329362_0">1329362</a><td>Local subtraction makes the signal negative. An off-center residual has little support as a compact source.
+<tr><td><a href="individual.html#36_4-3_1153148_0">1153148</a><td>The displaced excursion exceeds 180 robust standard deviations and absolute peer correlation reaches 0.945. Common illumination dominates.
+<tr><td><a href="individual.html#36_4-3_6569416_0">6569416</a><td>The fitted compact contribution is weak and little remains after accounting for neighboring pixels. Contamination is likely.
+<tr><td><a href="individual.html#36_4-3_6861527_1">6861527, second peak</a><td>The strongest change moves to the opposite edge. Regression reverses the sign, suggesting a background effect.
+<tr><td><a href="individual.html#37_2-3_12823848_0">12823848</a><td>The displaced signal is weak. The change beside a peripheral star lacks a positive compact fit at the target. Stellar leakage is plausible.
+<tr><td><a href="individual.html#37_2-3_13338118_0">13338118</a><td>Displaced light rises by 42 robust standard deviations. The absolute peer correlation of 0.95 and weak local contrast favor illumination.
+<tr><td><a href="individual.html#37_4-2_1187626_0">1187626</a><td>Local aperture light is higher in two earlier bins. A peripheral star and weak fixed amplitude argue against an isolated peak.
+</table><p>These interpretations are provisional. None rules out a superposed faint source.</p>
