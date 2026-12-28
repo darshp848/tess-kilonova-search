@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Staging sector 36 detector 2-1",
   "fields_processed": 36860,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T03:45:00+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-28T03:52:01+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -40,7 +40,7 @@
     "36_1-3": 0,
     "36_3-3": 0,
     "36_4-1": 0,
-    "36_2-1": 0,
+    "36_2-1": 162,
     "36_3-4": 0,
     "36_4-4": 31,
     "36_3-1": 27,
@@ -79,7 +79,7 @@
   },
   "followup": {
     "bulk_events": 432,
-    "with_assessment": 163,
+    "with_assessment": 181,
     "ztf_responses": 152,
     "ztf_unresolved": 280
   },
@@ -113,23 +113,22 @@
       "utc": "2026-12-28T03:44:59+00:00",
       "eligible_again_utc": "2026-12-28T04:14:59+00:00"
     },
-    "previous_verified_push": "000368fc9b6205f9ca52c647fcd2039fdb246c05",
+    "previous_verified_push": "a1e31f377b8e07a0ad36bae965dde27a89c02912",
     "last_logged_frame": {
-      "utc": "2026-12-28T03:05:54+00:00",
+      "utc": "2026-12-28T03:51:58+00:00",
       "sector": 36,
-      "det": "3-1",
-      "sample_index": 20
+      "det": "2-1",
+      "sample_index": 160
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T03:44:59+00:00",
-      "pending": 12,
-      "overdue": true,
-      "error": "CalledProcessError",
-      "failures": 15,
-      "activity": "Detector acquisition deferred",
+      "utc": "2026-12-28T03:52:00+00:00",
+      "pending": 0,
+      "overdue": false,
+      "error": null,
+      "failures": 0,
+      "activity": "Staging sector 36 detector 2-1",
       "mode": "preparing"
-    },
-    "next_git_retry_utc": "2026-12-28T03:46:54+00:00"
+    }
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }
