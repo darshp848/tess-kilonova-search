@@ -1,0 +1,62 @@
+{
+ "source": "ledger/36/1-1/2256382.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=156.156000+-21.493460&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "3b5f2fc3f0f334fa238ff7d1cfbafe7bf4c8478c5d615f804217b92cc93abc04",
+   "count": 9,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "37.936\t5475704005248583680\t156.16206241727\t-21.50236095740\t16.849308\tNOT_AVAILABLE\t   0.3570\t   -1.355\t   -3.377",
+    "52.573\t5475704005248585600\t156.17087930776\t-21.49810705675\t18.020462\tNOT_AVAILABLE\t   0.2540\t   -4.395\t   -1.263",
+    "37.294\t5475704009543897728\t156.16501039592\t-21.49954565671\t20.983315\tNOT_AVAILABLE\t         \t         \t",
+    "22.788\t5475704039608108416\t156.14949196267\t-21.49530441533\t19.695150\tNOT_AVAILABLE\t   2.7345\t   -7.949\t  -36.904",
+    "38.716\t5475704043903839616\t156.15724741344\t-21.50415160162\t14.754605\tNOT_AVAILABLE\t   1.4129\t  -16.947\t    1.030",
+    "57.723\t5475704108327802624\t156.17321188923\t-21.49424804537\t19.948479\tNOT_AVAILABLE\t  -0.5987\t   -1.381\t   -3.599",
+    "67.382\t5475704181342702336\t156.17503959030\t-21.48741989799\t18.663132\tNOT_AVAILABLE\t   0.3845\t   -4.314\t   -2.059",
+    "48.374\t5475706994545609856\t156.14266722623\t-21.48829739368\t19.829561\tNOT_AVAILABLE\t   1.7638\t   -7.044\t    3.977",
+    "71.751\t5475706998841394304\t156.13532649108\t-21.49867873993\t21.467413\tNOT_AVAILABLE\t         \t         \t"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=156.156000+-21.493460&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "64fa705e45fae225387297a088c10d762cbbd2d65280e59337278912437934c5",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=156.156000+-21.493460&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "5bf0463a63de0761d85c45e4d97cdee5d53703fb09e1e8470e40f2672fa200a7",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=156.156000+-21.493460&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "d588cca7b60e6a6af2df6450ecf465f4d2508e70359ea740742feb3ac32ab0ab",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459293.875&-ra=156.156&-dec=-21.49346&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "b7a664a605588b5e02ec99ea87e7b0bd80740db9e7e13bd9e84dc468b4bce67f",
+   "preview": "# Flag: -1\n# Ticket: 188578341297351102\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459293.875 not spanned by SkyBoT database\n"
+  }
+ },
+ "uncorrected_absolute_mag": -17.76025015019945,
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "assessment": "individual.html#36_1-1_2256382_0",
+ "state": "Provisional review \u00b7 follow-up open"
+}

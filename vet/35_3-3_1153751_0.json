@@ -1,0 +1,128 @@
+{
+ "source": "ledger/35/3-3/1153751.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=107.717934+-51.806816&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "49872a6d72c01323a1b52e7f1e998939d9ca388d1f36f77ff279afa2583035e1",
+   "count": 35,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "44.093\t5504248499634818176\t107.71667676501\t-51.81903939139\t17.965390\tNOT_AVAILABLE\t   0.5943\t   -0.307\t    0.185",
+    "57.209\t5504248529696129664\t107.73192719318\t-51.82014640620\t18.285477\tNOT_AVAILABLE\t   2.0254\t  -11.320\t    6.723",
+    "66.738\t5504248564055869952\t107.74466623869\t-51.81521321659\t18.313646\tNOT_AVAILABLE\t   0.2100\t    3.340\t   -0.290",
+    "74.309\t5504248564055870464\t107.74920037997\t-51.81405329400\t18.472036\tNOT_AVAILABLE\t   0.7438\t   -2.631\t    6.926",
+    "65.003\t5504248568352793984\t107.74522488762\t-51.81324473873\t20.486185\tNOT_AVAILABLE\t   1.1297\t    3.076\t    3.274",
+    "11.481\t5504248602714032384\t107.72106081712\t-51.80935240444\t16.562843\tNOT_AVAILABLE\t   0.2512\t   -0.479\t    1.636",
+    "49.439\t5504248602714614528\t107.73885611002\t-51.81142721083\t16.624422\tNOT_AVAILABLE\t   1.9769\t   -3.489\t   17.609",
+    "59.757\t5504248637072729856\t107.74404005481\t-51.80294938087\t20.997390\tNOT_AVAILABLE\t         \t         \t",
+    "64.309\t5504248637073105408\t107.74592853887\t-51.80240468735\t21.191223\tNOT_AVAILABLE\t         \t         \t",
+    "60.507\t5504248637073768960\t107.74365306910\t-51.80137772783\t16.589450\tNOT_AVAILABLE\t   0.8625\t   -2.438\t    6.219"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=107.717934+-51.806816&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "e3d7b61a9f509eddd7aee41190338f71ee1c0afa5dad7ad6da1e896fff0e5e99",
+   "count": 1,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "60.98\tASASSN-V J071046.09-514844.5  \tEW                            \t     0.278459000000\t107.69205\t-51.81236"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=107.717934+-51.806816&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "870a2f8e56fc23cbd18202c037174c361364c3730af6cde86c70b83a80e98d0b",
+   "count": 1,
+   "preview": [
+    "_r\tASASSN-V\tRAJ2000\tDEJ2000\tVmag\tAmp\tPer\tType\tProb\tHJD\tPlx\te_Plx\tpmRA\te_pmRA\tpmDE\te_pmDE\tVt\tDist\tWISEA\tJ-K\tW1-W2\tAPASS\tB-V\tE(B-V)\tRef\tGaiaDR3\tGALEX\tTIC\tpm\tURL\t2M",
+    "arcsec\t \tdeg\tdeg\tmag\tmag\td\t \t \td\tmas\tmas\tmas/yr\tmas/yr\tmas/yr\tmas/yr\tkm/s\tpc\t \tmag\tmag\t \tmag\tmag\t \t \t \t \tmas/yr\t \t",
+    "-----\t-------------------\t---------\t---------\t-----\t-----\t-----------\t--------\t------\t-------------\t--------\t-------\t---------\t------\t---------\t------\t------------\t-----------\t-------------------\t------\t------\t--------\t------\t-------\t---\t-------------------\t----------------\t-----------\t--------\t---\t--",
+    "61.73\tJ071046.09-514844.5\t107.69169\t-51.81236\t15.39\t 0.44\t 2.7846e-01\tEW      \t 1.000\t2457384.83512\t  0.8993\t 0.0256\t   -0.444\t 0.032\t    0.483\t 0.030\t     2.92266\t 1064.01904\tJ071046.09-514844.6\t 0.641\t-0.083\t43099526\t 0.881\t  0.136\tI  \t5504249255549063552\t                \t  344026077\t   0.656\tURL\t2M"
+   ]
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=107.717934+-51.806816&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "f775890d62943952cee1d1b9b270bfd16e0b6e5d30d63ddc1326fe03e7932ab8",
+   "count": 1,
+   "preview": [
+    "_r\tRAJ2000\tDEJ2000\tName\tType\tRmag\tBmag\tComment\tR\tB\tz\tQpct\tXName\tRName",
+    "arcsec\tdeg\tdeg\t \t \tmag\tmag\t \t \t \t \tpct\t \t",
+    "------\t-----------\t-----------\t-------------------------\t----\t-----\t-----\t---\t-\t-\t------\t---\t----------------------\t----------------------",
+    "24.988\t107.7172223\t-51.7998889\tJ071052.13-514759.6      \tR   \t17.55\t17.80\tj  \t-\t-\t      \t 79\t                      \tSUMSS J071052.3-514758"
+   ]
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1296853148+..+1297069148",
+   "sha": "0e387cecd098c1c7e1336d8fc53222e92290c0c685421f6cf79e3243f389bc24",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459256.375&-ra=107.717934&-dec=-51.806816&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+107.717934+-51.806816+0.016667&TIME=59245.875+59270.875&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
+  }
+ },
+ "state": "Rejected on full-cadence fade test, nearby AGN candidate and blend unresolved",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210211363",
+    "dt": 0.4892111526278313,
+    "separation_deg": 80.67671637770138,
+    "error": "0.001",
+    "error_unit": "deg",
+    "t90": "28.6726"
+   },
+   {
+    "name": "bn210210713",
+    "dt": -0.1609161753731314,
+    "separation_deg": 108.10379425281502,
+    "error": "5.02",
+    "error_unit": "deg",
+    "t90": "64.5133"
+   },
+   {
+    "name": "210211A",
+    "dt": 0.4892035304073943,
+    "separation_deg": 80.6688512190243,
+    "error": "1.4",
+    "error_unit": "arcmin",
+    "t90": "6.1"
+   },
+   {
+    "name": "210210A",
+    "dt": -0.7905534140372765,
+    "separation_deg": 137.83511721097437,
+    "error": "1.0",
+    "error_unit": "arcmin",
+    "t90": "6.60"
+   },
+   {
+    "name": "210209A",
+    "dt": -0.9716066547771334,
+    "separation_deg": 151.9887290229982,
+    "error": "1.6",
+    "error_unit": "arcmin",
+    "t90": "139.4"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -17.558944187511383,
+ "assessment": "35_3-3.html"
+}

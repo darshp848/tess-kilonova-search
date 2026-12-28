@@ -21,6 +21,9 @@ def page(s,body):
         return list(csv.DictReader(P(path).read_text().splitlines())) if P(path).exists() else []
     m=s.get('manifest',{})
     b=s.get('bulk',{})
+    h=s.get('health',{})
+    la=h.get('last_analysis') or {}
+    ld=h.get('last_deferral') or {}
     n=s.get('detectors_complete',0)
     total=m.get('detectors',1792)
     batch=sorted(read('batches.csv'),key=lambda x:x['utc'],reverse=True)
@@ -53,7 +56,9 @@ body{{font:16px/1.55 system-ui;background:#f6f8f9;color:#16334a;max-width:900px;
 <h2>Pixel injection tests</h2>
 <section>{table(['Sampling','Shape','Recovered','Wilson 95%'],controls)}</section>
 <p>Matched slow and flare injections indicate false alarms. Backgrounds repeat within groups. See <a href="validation.csv">all strata</a> and <a href="sn.json">SN 2018fhw calibration</a>.</p>
-<h2>Operations</h2><p>{esc(s['next'])}</p>
+<h2>Operations</h2>
+<p>Last analysis at {esc(la.get('utc','pending'))} · Sector {la.get('sector','—')} detector {la.get('det','—')} · {la.get('searched',0)} searched.</p>
+<p>Most recent deferral · Sector {ld.get('sector','—')} detector {ld.get('det','—')} at {esc(ld.get('utc','—'))}. Eligible to retry from {esc(ld.get('eligible_again_utc','—'))}. Earlier retries may already have completed.</p><p>{esc(s['next'])}</p>
 <p><code>{esc(s['invocation'])}</code></p>
 <p>{esc(' · '.join(s.get('errors',[])))}</p>
 <details><summary>Full checkpoint and staged frame counts</summary><pre>{esc(body)}</pre></details></html>"""

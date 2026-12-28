@@ -1,6 +1,8 @@
 from checkpoint import *
 import numpy as np
 def stamp(a):
+    if a is None:return "<p>Image unavailable</p>"
+    a=np.asarray(a)
     c=max(.01,float(np.percentile(abs(a),97)))
     def rgb(x):
         u=min(1,abs(float(x))/c)**.6
@@ -12,7 +14,7 @@ def render(p):
     for j,e in enumerate(f['events']):
         key=f'{p.parent.parent.name}_{p.parent.name}_{p.stem}_{j}'
         m=json.loads(P(f'vet/{key}_diagnostics.json').read_text())
-        stamps=np.array(f['evidence'][j]['stamps'])
+        stamps=f['evidence'][j]['stamps']
         u=np.array(f['bins'])
         b=np.array(f['apertures'])
         z=b[:,4+e['dx']+3*e['dy']]

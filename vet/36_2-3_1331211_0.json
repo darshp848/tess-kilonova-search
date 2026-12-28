@@ -1,0 +1,78 @@
+{
+ "source": "ledger/36/2-3/1331211.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=174.745000+-38.011530&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "497ff6328491b6a051ed5ea0c71414498401d67ad3acdce6614e578067b070bc",
+   "count": 25,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "66.917\t5385784501220981632\t174.72656429440\t-38.02313006313\t20.540512\tNOT_AVAILABLE\t  -0.1059\t   -5.550\t   -0.216",
+    "73.522\t5385784501220982400\t174.72282697473\t-38.02211036662\t20.810442\tNOT_AVAILABLE\t   0.0504\t    0.517\t    2.169",
+    "69.857\t5385784642957590144\t174.76172697501\t-38.02577395904\t19.731180\tNOT_AVAILABLE\t   1.3261\t   -1.494\t   -0.322",
+    "74.950\t5385784642957590400\t174.76456795413\t-38.02552300570\t17.255236\tNOT_AVAILABLE\t   0.4206\t  -11.296\t   -0.036",
+    "49.622\t5385784810458625280\t174.75074610748\t-38.02454936727\t19.851496\tNOT_AVAILABLE\t   0.7689\t  -14.218\t   -6.872",
+    "48.514\t5385784810458626176\t174.75326936502\t-38.02332677873\t19.467045\tNOT_AVAILABLE\t   0.7809\t   -6.311\t    1.628",
+    "43.344\t5385784810458626304\t174.74715441321\t-38.02344966508\t18.664377\tNOT_AVAILABLE\t   2.6011\t   -0.069\t   10.644",
+    "68.380\t5385784814756280192\t174.74773433959\t-38.03040186726\t17.386261\tNOT_AVAILABLE\t   1.3978\t  -21.502\t   15.006",
+    "65.515\t5385784814756385024\t174.75548149666\t-38.02774735840\t15.611064\tVARIABLE     \t   4.0433\t    1.280\t   -6.802",
+    "73.723\t5385784814757313408\t174.75741244967\t-38.02952314908\t19.402103\tNOT_AVAILABLE\t   0.7404\t  -18.138\t   -3.832"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=174.745000+-38.011530&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "7061e9fd24cca0c12ca5224966582368a3432bd65e727cd038424b55621374e6",
+   "count": 2,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "38.05\tGaia DR3 5385784883475758336  \tRS                            \t                   \t174.73277\t-38.01588",
+    "65.41\tGaia DR3 5385784814756385024  \tROT                           \t     0.529790000000\t174.75546\t-38.02772"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=174.745000+-38.011530&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "b24ea47f9cbb3d3b1504e175307a399de9fa5c8b8114731ed7442e6f289da48c",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=174.745000+-38.011530&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "4edc3cbec65bea1382e1cc029da48ac4085ec16f1e1d33c8b6820c55f5cbb841",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459293.875&-ra=174.745&-dec=-38.01153&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+174.745+-38.01153+0.016667&TIME=59283.375+59308.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -16.02986423207379,
+ "assessment": "individual.html#36_2-3_1331211_0"
+}

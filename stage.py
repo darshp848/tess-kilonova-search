@@ -36,29 +36,55 @@ def stage(s,k):
     names=samples(s,k)
     assert len(names)>0
     print(utc(),s,k,len(m),len(names),flush=True)
-    from concurrent.futures import ThreadPoolExecutor
-    from collections import deque
+    from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+    from contextlib import closing
+    from acquisition.transfer import Transfers
     schedule=pd.read_csv("ranges.csv")
     row=schedule[(schedule.sector==s)&(schedule.det==k)].iloc[0]
     assert row.samples==len(names) and sha(("\n".join(names)+"\n").encode())==row.names_sha256
+
     def need(n):
-        p=root/(n+".npy")
-        rec=root/(n+".json")
-        return not (p.exists() and rec.exists() and sha(p.read_bytes())==json.loads(rec.read_text())["pixels"])
-    queue=iter([(j,n) for j,n in enumerate(names) if need(n)])
-    parallel=2 if P("manifest.csv").exists() else 1
-    with ThreadPoolExecutor(max_workers=parallel) as pool:
-        pending=deque()
-        def submit():
-            try:j,n=next(queue)
-            except StopIteration:return
-            pending.append((j,n,pool.submit(get,url(n),span=17800000)))
-        for _ in range(parallel):submit()
-        while pending:
-            j,n,task=pending.popleft()
-            extract(n,m,root,task.result())
-            if j%10==0:print(utc(),s,k,j,n,flush=True)
-            submit()
+        p = root / (n + ".npy")
+        rec = root / (n + ".json")
+        try:
+            r = json.loads(rec.read_text())
+            return not (isinstance(r, dict) and r.get("name") == n and
+                        {"t", "q", "sha", "sky"} <= r.keys() and
+                        sha(p.read_bytes()) == r.get("pixels"))
+        except (FileNotFoundError, ValueError):
+            return True
+
+    queue = iter([(j, n) for j, n in enumerate(names) if need(n)])
+    parallel = 2 if P("manifest.csv").exists() else 1
+    with closing(Transfers()) as transfers, ThreadPoolExecutor(max_workers=parallel) as pool:
+        pending = {}
+        failure = None
+        while True:
+            while failure is None and len(pending) < parallel:
+                try:
+                    j, n = next(queue)
+                except StopIteration:
+                    break
+                pending[pool.submit(transfers.fetch, url(n))] = (j, n)
+            if not pending:
+                break
+            completed, _ = wait(pending, return_when=FIRST_COMPLETED)
+            for task in completed:
+                j, n = pending.pop(task)
+                try:
+                    extract(n, m, root, task.result())
+                except Exception as error:
+                    # Drain already issued siblings, but do not extend a failing batch.
+                    if failure is None:
+                        failure = error
+                    print(utc(), n, repr(error), flush=True)
+                else:
+                    if j % 10 == 0:
+                        print(utc(), s, k, j, n, flush=True)
+            completed.clear()
+            del task
+        if failure is not None:
+            raise failure
     atomic(root/'ready',json.dumps(names))
 if __name__=='__main__':
     guard=lock('stage')
