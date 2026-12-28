@@ -67,7 +67,8 @@ if __name__=='__main__':
     tree,old=blobs(tip),blobs(before)
     verified={}
     if '--rotate' in sys.argv:
-        for line in P('scratch/verify-pixels.log').read_text().splitlines():
+        log=P('scratch/verify-pixels-next.log' if '--next' in sys.argv else 'scratch/verify-pixels.log')
+        for line in log.read_text().splitlines():
             date,n,file,digest=line.split()
             verified[P(file)]=digest
         assert verified
