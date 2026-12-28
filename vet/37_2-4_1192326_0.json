@@ -1,0 +1,76 @@
+{
+ "source": "ledger/37/2-4/1192326.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=176.944473+-33.326572&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "9bc9cc447c02541dbb56a16b09e42905923fa3e6fb97e976504c7c8faededed0",
+   "count": 18,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "56.130\t3465478956454031744\t176.94784225355\t-33.34190756331\t18.820599\tNOT_AVAILABLE\t   0.1052\t   -5.087\t   -2.563",
+    "46.150\t3465478956454033024\t176.94713927422\t-33.33919627007\t19.387900\tNOT_AVAILABLE\t   0.3629\t   -8.888\t   -0.110",
+    "37.678\t3465478956454034176\t176.95019133565\t-33.33588401323\t18.029566\tNOT_AVAILABLE\t   0.3733\t   -7.543\t    2.634",
+    "65.001\t3465478990813771264\t176.95965310802\t-33.33942344927\t20.650373\tNOT_AVAILABLE\t   1.1341\t   -5.446\t    7.813",
+    "41.042\t3465478990813772800\t176.95383400247\t-33.33486670809\t19.293709\tNOT_AVAILABLE\t   0.7178\t   -7.000\t    1.165",
+    "30.469\t3465478990813773696\t176.95190280520\t-33.33232508558\t19.022915\tNOT_AVAILABLE\t  -0.2378\t   -7.673\t    3.314",
+    "51.433\t3465478990814124928\t176.96023227309\t-33.33211630215\t20.538948\tNOT_AVAILABLE\t   0.5061\t  -20.571\t   -6.140",
+    "30.035\t3465478990818299264\t176.95351518471\t-33.32303342883\t20.037159\tNOT_AVAILABLE\t  -0.0061\t  -12.069\t   -5.938",
+    "40.225\t3465478995109910144\t176.95754054647\t-33.32419904693\t11.518384\tNOT_AVAILABLE\t   3.6497\t  -73.913\t  -18.358",
+    "45.781\t3465479025173510400\t176.93772262733\t-33.33796992745\t18.014418\tNOT_AVAILABLE\t   0.1323\t   -9.010\t   -0.640"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=176.944473+-33.326572&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=176.944473+-33.326572&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=176.944473+-33.326572&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": "x=200\t  Full request URL\n#INFO\tcontact=cds-question@unistra.fr\t  Email or URL to contact publisher\n#INFO\tserver_software=VizieR/7.6.1\t  Software version\n#INFO\tpublisher=CDS\t  Data centre that produced the VOTable\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1302361148+..+1302577148",
+   "sha": "3923b3ffd7dc7718ab1ab5f83cefba5c40c73a60f49128385d85fade88dd16b0",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210415284",
+    "dt": -0.3406333242674009,
+    "separation_deg": 37.781037562241636,
+    "error": "11.52",
+    "error_unit": "deg",
+    "t90": "16.896"
+   },
+   {
+    "name": "bn210413991",
+    "dt": -1.6333143932642997,
+    "separation_deg": 83.32212953195268,
+    "error": "18.41",
+    "error_unit": "deg",
+    "t90": "2.048"
+   },
+   {
+    "name": "210413B",
+    "dt": -1.6333196106352261,
+    "separation_deg": 89.42007925500512,
+    "error": "3",
+    "error_unit": "arcmin",
+    "t90": "1.088"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -19.592009030884462
+}
