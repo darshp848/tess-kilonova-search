@@ -54,6 +54,10 @@
   "SkyBoT": {
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459320.125&-ra=196.315466&-dec=-47.902556&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "unavailable": "empty response"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+196.315466+-47.902556+0.016667&TIME=59309.625+59334.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+196.315466+-47.902556+0.016667&TIME=59309.625+59334.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "uncorrected_absolute_mag": -17.978165321473643,

@@ -22,7 +22,7 @@ def refresh():
 <h1>Do the peaks repeat at the same position?</h1>
 <p>Of {len(rows)} event pairs in different sectors of the same catalog host, {close} are within 21 arcseconds and both survive omission of the first bin after the longest gap. In {high} of those pairs the sky at each peak was at least twice the detector reference. Check <a href="8901961.html">8901961 and ASASSN-14jd</a> for an example of recurrent stellar light.</p>
 <p>The one-pixel scale and sky comparison are descriptive review aids. They do not change the selection. Centroids use positive residuals and detector reference coordinates. Blends, image motion and extended residuals can shift them. Pairs sharing an event or the same image samples are dependent. Negative local light means the surrounding pixels are brighter per pixel than the aperture. Offset z measures the signed signal at the displaced aperture.</p>
-<p><a href="cross_positions.csv">Coordinates</a> · <a href="cross_sector.csv">Peak and gap times</a> · <a href="shared_events.csv">Identical samples</a> · <a href="repeat_visits.html">Other visits</a></p>
+<p><a href="cross_positions.csv">Coordinates</a> · <a href="split_centroids.csv">Separate half-day centroids in arcseconds</a> · <a href="cross_sector.csv">Peak and gap times</a> · <a href="shared_events.csv">Identical samples</a> · <a href="repeat_visits.html">Other visits</a></p>
 <table><tr><th>Arcsec<th>Both persist{cols}{cols}{''.join(rows)}</table>""")
     print(len(rows),close,high)
 if __name__=='__main__':refresh()

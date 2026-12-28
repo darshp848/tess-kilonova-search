@@ -28,6 +28,10 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459320.125&-ra=203.666992&-dec=-23.789024&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "4adeeb47ad3f456b59c24dd7aea6f80e6e1c4b930092bd0d9b97791fb6a4c98b",
    "preview": "# Flag: 1\n# Ticket: 188582213782346310\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 87901 | 2000 SN306 | 13 35 2.1171 | -23 45 25.160 | MB>Middle | 18.3 | 0.083 | 323.771\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+203.666992+-23.789024+0.016667&TIME=59309.625+59334.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+203.666992+-23.789024+0.016667&TIME=59309.625+59334.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "uncorrected_absolute_mag": -20.493899146581025,

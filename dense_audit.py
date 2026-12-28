@@ -14,6 +14,9 @@ def inspect(root,known):
         follow(p)
         compact(p)
     compare(root)
+    list_cached(base,known)
+
+def list_cached(base,known):
     file=P('vet/'+base+'_cluster.csv')
     if not file.exists():return
     for row in csv.DictReader(file.open()):

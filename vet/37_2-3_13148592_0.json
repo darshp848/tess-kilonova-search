@@ -48,6 +48,10 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459323.625&-ra=193.069341&-dec=-46.893962&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "d284ea76e984ce538413b0ed32f28f789228a0c4f2e80cb5baa2dafdec55af0b",
    "preview": "# Flag: -1\n# Ticket: 188582456887694202\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459323.625 not spanned by SkyBoT database\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+193.069341+-46.893962+0.016667&TIME=59313.125+59338.125&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "unavailable": "503 Server Error: Service Unavailable for url: https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+193.069341+-46.893962+0.016667&TIME=59313.125+59338.125&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768"
   }
  },
  "uncorrected_absolute_mag": -19.035695521099868,

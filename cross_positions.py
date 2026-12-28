@@ -38,4 +38,6 @@ def refresh():
     atomic('vet/cross_positions.csv',out.getvalue())
     from cross_context import refresh as contextualize
     contextualize()
+    from split_centroids import report
+    report()
 if __name__=='__main__':refresh()
