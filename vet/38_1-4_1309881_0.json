@@ -1,0 +1,87 @@
+{
+ "source": "ledger/38/1-4/1309881.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=225.908920+-25.463507&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "dfe4bfe1db494073122bd6152419fc34297cecaee9ddecfcd8f59a43f87927fc",
+   "count": 24,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "70.370\t6225927108440218496\t225.90561649030\t-25.48282535200\t18.891386\tNOT_AVAILABLE\t   0.8375\t   -7.491\t  -10.971",
+    "61.469\t6225927108440221440\t225.89731381478\t-25.47698854377\t19.694618\tNOT_AVAILABLE\t   0.8940\t   -2.824\t   -9.354",
+    "55.589\t6225927112736898688\t225.90508433467\t-25.47855518353\t20.777245\tNOT_AVAILABLE\t         \t         \t",
+    "69.855\t6225927112736899584\t225.90486673292\t-25.48256308127\t19.607800\tNOT_AVAILABLE\t   0.0059\t   -4.713\t   -8.985",
+    "44.891\t6225927112737106048\t225.89929683583\t-25.47245185778\t20.728785\tNOT_AVAILABLE\t   0.6675\t   -3.159\t   -3.273",
+    "66.024\t6225927112737106432\t225.89617304475\t-25.47778699029\t20.851442\tNOT_AVAILABLE\t         \t         \t",
+    "70.053\t6225927112738155904\t225.90702860328\t-25.48289112779\t20.244410\tNOT_AVAILABLE\t   1.2784\t  -16.195\t   -8.670",
+    "70.544\t6225927318895329664\t225.88947473757\t-25.47221253705\t20.601906\tNOT_AVAILABLE\t   2.5263\t  -18.067\t   -7.648",
+    "58.389\t6227428251050158080\t225.91701779795\t-25.47798514463\t17.839386\tNOT_AVAILABLE\t   0.6025\t   -7.153\t   -2.156",
+    "56.132\t6227428255348076672\t225.92254674347\t-25.47308623863\t20.572279\tNOT_AVAILABLE\t   0.7591\t    5.937\t   -4.992"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=225.908920+-25.463507&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "c0d869b96f7648378e594724669f1e7cfd694f013ba980c6e9781981896e1d45",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=225.908920+-25.463507&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "2cf0cd92d23871f107da514963a41f26c737320e3c6fa40ed8fa1a94a8a71c66",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=225.908920+-25.463507&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "25608cc4c0b0aebbdb195810db3b82fa67ef3434c33ce04f14d6bcc32c983a8f",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304067548+..+1304283548",
+   "sha": "b22ec2ac85b7bb66b97440959fd50c898e0be8eb6f9219510db25ac9729d807e",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459339.875&-ra=225.90892&-dec=-25.463507&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  }
+ },
+ "uncorrected_absolute_mag": -19.845540487983257,
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210504959",
+    "dt": -0.4153199486245285,
+    "separation_deg": 152.0852781967716,
+    "error": "3.91",
+    "error_unit": "deg",
+    "t90": "13.568"
+   },
+   {
+    "name": "bn210503815",
+    "dt": -1.558811958624574,
+    "separation_deg": 118.39190353413827,
+    "error": "5.1",
+    "error_unit": "deg",
+    "t90": "32.768"
+   },
+   {
+    "name": "210504A",
+    "dt": -0.7944191500282614,
+    "separation_deg": 5.970204890884157,
+    "error": "2.1",
+    "error_unit": "arcmin",
+    "t90": "135.06"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "assessment": "individual.html#38_1-4_1309881_0",
+ "state": "Provisional review \u00b7 follow-up open"
+}
