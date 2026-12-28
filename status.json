@@ -1,6 +1,6 @@
 {
-  "phase": "Staging sector 36 detector 4-2",
-  "fields_processed": 45194,
+  "phase": "Sector 36 detector 4-2 analyzed",
+  "fields_processed": 45803,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Continue frame checks then analyze",
-  "utc": "2026-12-28T07:04:03+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-28T07:06:45+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 45190,
-    "edge": 682,
+    "searched": 45799,
+    "edge": 691,
     "coverage": 0,
     "development": 155,
-    "positive": 1296,
-    "reverse": 1120,
-    "negative": 1075,
-    "displaced": 1132,
-    "trials": 35568288,
-    "reverse_trials": 35568288
+    "positive": 1420,
+    "reverse": 1161,
+    "negative": 1145,
+    "displaced": 1230,
+    "trials": 36078021,
+    "reverse_trials": 36078021
   },
-  "detectors_complete": 63,
+  "detectors_complete": 64,
   "staged_frames": {
     "37_1-2": 0,
     "37_2-2": 0,
@@ -42,8 +42,7 @@
     "36_4-1": 24,
     "37_3-1": 0,
     "37_2-1": 0,
-    "37_4-4": 0,
-    "36_4-2": 222
+    "37_4-4": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0036/2021/068/4-1/tess2021068105907-s0036-4-1-0207-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
@@ -76,10 +75,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 1296,
-    "with_assessment": 516,
+    "bulk_events": 1420,
+    "with_assessment": 532,
     "ztf_responses": 432,
-    "ztf_unresolved": 864
+    "ztf_unresolved": 988
   },
   "completed_sectors": [
     33,
@@ -87,22 +86,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 765,
-      "edge": 7,
+      "searched": 609,
+      "edge": 9,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 100,
-      "negative": 80,
-      "reverse": 50,
-      "displaced": 46,
-      "trials": 640305,
-      "reverse_trials": 640305,
+      "positive": 124,
+      "negative": 70,
+      "reverse": 41,
+      "displaced": 98,
+      "trials": 509733,
+      "reverse_trials": 509733,
       "frames": 292,
       "good_frames": 292,
       "sector": 36,
-      "det": "3-4",
-      "utc": "2026-12-28T06:56:55+00:00"
+      "det": "4-2",
+      "utc": "2026-12-28T07:06:43+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -111,20 +110,20 @@
       "utc": "2026-12-28T06:48:04+00:00",
       "eligible_again_utc": "2026-12-28T07:18:04+00:00"
     },
-    "previous_verified_push": "bee9edc7dfc04b9f4545d652cdae8c6f5e0547cc",
+    "previous_verified_push": "ff6bdb49698bc115011d6c9902651b1d868c4372",
     "last_logged_frame": {
-      "utc": "2026-12-28T07:03:56+00:00",
+      "utc": "2026-12-28T07:06:14+00:00",
       "sector": 36,
       "det": "4-2",
-      "sample_index": 220
+      "sample_index": 290
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T07:04:00+00:00",
+      "utc": "2026-12-28T07:06:43+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Staging sector 36 detector 4-2",
+      "activity": "Sector 36 detector 4-2 analyzed",
       "mode": "preparing"
     }
   },

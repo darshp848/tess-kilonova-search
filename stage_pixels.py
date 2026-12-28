@@ -50,6 +50,7 @@ def prepare(key,tree,old,since,write=False):
     assert stored==h and all(v.dtype==w.dtype and v.tobytes()==w.tobytes() for v,w in ((t,u),(a,b),(xy,off)))
     delta=src.stat().st_size-dst.stat().st_size
     if write and delta>0:
+        assert file in verified and verified[file]==h['sha256']
         assert sha(src.read_bytes())==stored['sha256']
         print(utc(),tip,key,src,stored['sha256'],dst,sha(dst.read_bytes()),delta,flush=True)
         src.unlink()
@@ -64,5 +65,11 @@ if __name__=='__main__':
     git('merge-base','--is-ancestor',tip,'HEAD')
     since=datetime.fromisoformat(json.loads(git('show',before+':status.json'))['pause_utc']).timestamp()
     tree,old=blobs(tip),blobs(before)
+    verified={}
+    if '--rotate' in sys.argv:
+        for line in P('scratch/verify-pixels.log').read_text().splitlines():
+            date,n,file,digest=line.split()
+            verified[P(file)]=digest
+        assert verified
     keys=[arg for arg in sys.argv[1:] if not arg.startswith('--')]
     print(utc(),tip,sum(prepare(key,tree,old,since,'--rotate' in sys.argv) for key in keys),flush=True)
