@@ -1,7 +1,45 @@
 {
  "source": "ledger/36/1-1/1264904.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=164.794144+-18.271658&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "6fdd279ef5ac8e7254014b5f0b155432cd34d770cfb06ff292689d6fdab7c7ca",
+   "count": 3,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "27.219\t3553148790972488576\t164.80080661241\t-18.27579801765\t20.689928\tNOT_AVAILABLE\t         \t         \t",
+    "53.619\t3553148825332234880\t164.80934591787\t-18.26799064273\t19.985197\tNOT_AVAILABLE\t  -0.6406\t  -11.257\t   -7.842",
+    "71.542\t3553149065850410240\t164.77577621543\t-18.26213471633\t18.789406\tNOT_AVAILABLE\t   1.2145\t   -9.870\t    7.446"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=164.794144+-18.271658&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "49ec90bc6a3173f07fd81e322d625240000f70fa99e593692635469250b6c5f3",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=164.794144+-18.271658&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "8dfa402d9a7123559db8b9aabdf6a4ae20e2a5fba92211a1111a14fa6419ae04",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=164.794144+-18.271658&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "30ca1b6b8e9fa4e0b4915e78d9683950e56762eba9080b7542b3478c29911141",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300179548+..+1300395548",
+   "sha": "468f797ce1d155b551619a4b7c424f598af1953b4b966305d00a0bf079482efa",
+   "count": 0,
+   "ids": []
+  }
+ },
  "uncorrected_absolute_mag": -18.567896741249864,
  "temporal": {
   "grb": [

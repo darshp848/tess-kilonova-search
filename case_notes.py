@@ -17,7 +17,7 @@ def render(records):
     rows=[]
     for key,(note,row) in sorted(records.items()):
         links=[]
-        for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json')]:
+        for label,suffix in [('Images','.html'),('Checks','.json'),('Timing','_diagnostics.json'),('Pointing','_pointing.json'),('Compact fit','_compact.json')]:
             if P('vet/'+key+suffix).exists():links.append(f'<a href="{key}{suffix}">{label}</a>')
         base,uid,j=key.rsplit('_',2)
         morph=base+'_'+('' if j=='0' else j+'_')+uid+'_morphology.json'
@@ -29,6 +29,7 @@ def render(records):
 <h1>Individual trigger review</h1>
 <p>These are provisional interpretations. Follow the image and query links to inspect each case. See <a href="checks.csv">outstanding checks</a>. Missing records and zero catalog returns cannot establish a physical absence.</p>
 <p>Offset gives the signed peak contrast in the corresponding aperture five pixels to the right, divided by its scaled median absolute deviation. Peer correlation compares absolute deviations of the trigger aperture with the median absolute standardized excursions of other triggered fields’ displaced central apertures from three days before to four days after peak. The trigger host is excluded. Shared pixels and selection effects limit independence.</p>
+<p>The compact fit compares a 9×9 full-cadence peak difference against a plane, reference image and its gradients, then adds a Gaussian at the selected aperture with three trial widths. Fraction is the proportional reduction in squared residuals. This is descriptive only. Crowding, source offset and fitting away source light can all weaken this measure.</p>
 <p>Dense matches require a passing full-cadence event within 0.75 day and 1.5 pixels. Offset indicates temporal agreement alone. Local contrast subtracts the surrounding median in a 7×7 patch. The pixel regression uses neighboring pixels trained beyond four days from the peak. Both diagnostics can suppress real signals. None changes the frozen selection.</p>
 <table><tr><th>Event<th>BTJD<th>Offset<th>Peer correlation<th>Dense<th>Assessment"""+''.join(rows)+'</table>')
 if __name__=='__main__':render(notes())
