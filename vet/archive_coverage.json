@@ -1,0 +1,65 @@
+{
+ "utc": "2026-12-28T16:24:14+00:00",
+ "rows": 4377,
+ "counts": {
+  "Gaia": {
+   "records": 1030,
+   "pending": 3027,
+   "empty": 17,
+   "unavailable": 303
+  },
+  "VSX": {
+   "empty": 766,
+   "records": 220,
+   "pending": 3027,
+   "unavailable": 364
+  },
+  "AGN": {
+   "empty": 958,
+   "records": 31,
+   "pending": 3027,
+   "unavailable": 361
+  },
+  "ASASSN": {
+   "empty": 967,
+   "records": 14,
+   "pending": 3027,
+   "unavailable": 369
+  },
+  "GraceDB": {
+   "empty": 1344,
+   "pending": 3027,
+   "unavailable": 6
+  },
+  "ZTF": {
+   "records": 125,
+   "empty": 736,
+   "unavailable": 370,
+   "pending": 3146
+  }
+ },
+ "skybot": {
+  "unavailable": 1166,
+  "inspect response": 66,
+  "pending": 3145
+ },
+ "temporal": {
+  "temporal": 4377,
+  "gw_checked": 4377,
+  "gw_match": 0,
+  "burst": 3653,
+  "unknown_pos": 0,
+  "time_pairs": 6720,
+  "no_ratio": 1,
+  "within": 2
+ },
+ "swift_missing_times": [
+  8
+ ],
+ "gwosc_versions": 772,
+ "source_sha256": {
+  "gbm.gz": "74462eef2fbd3f71f54e6dd92b6731f85981b54aab3e5ea565cd1e3f7e0812e3",
+  "swift-bat": "fc922d45457eccbd4a6a9ed7f47c3cbbd8a8a3246559e631e966a322b447384e",
+  "gwtc.json": "de83c62655d706bfdf05acb9f5860ee904fb2332359ab8d21efda2b8085018e3"
+ }
+}
