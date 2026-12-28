@@ -30,3 +30,23 @@ print('deferred commits',sum(map(len,groups.values())))
 for file,key in [('batches.csv','frames'),('ranges.csv','samples')]:
     rows=list(csv.DictReader(git('show',base+':'+file).splitlines()))
     print(file,len(rows),sum(int(row[key]) for row in rows))
+
+# Compare immutable objects even if the remote survey advances.
+adoption = '6000c6927d34a123039395ac7dd628ec17662943'
+audit = 'f98f79319b1486c6fbd3aef5906c60c90184771f'
+for path in ('archive.py', 'stage.py', 'run.py', 'acquisition/transfer.py',
+             'acquisition/outbox.py', 'acquisition/test_transfer.py',
+             'acquisition/test_outbox.py', 'acquisition/bench.py',
+             'acquisition/interruption.py', 'test_detect.py'):
+    assert git('rev-parse', audit+':'+path) == git('rev-parse','HEAD:'+path), path
+print('matching acquisition sources and tests at', audit)
+print(git('diff','HEAD',audit,'--','publish.py'))
+before = git('show', adoption+':failures.txt')
+after = git('show', audit+':failures.txt')
+assert after.startswith(before)
+added = after[len(before):]
+print('new 503s and transfer traces', added.count('HTTPError: 503'), added.count('acquisition/transfer.py'))
+for rev in (adoption, audit):
+    batches = list(csv.DictReader(git('show',rev+':batches.csv').splitlines()))
+    print(rev, len(batches), sum(int(row['frames']) for row in batches))
+    print('latest', sorted((row['utc'],row['sector'],row['det']) for row in batches)[-4:])
