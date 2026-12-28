@@ -50,6 +50,16 @@
    "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459320.125&-ra=197.006757&-dec=-47.384862&-rs=360&-mime=text&-observer=%40tess&-output=object",
    "sha": "8de5c8498b228fcae4fb43ae24733eda839a328edd60c870befb8b6efa2b6b19",
    "preview": "# Flag: -1\n# Ticket: 188582466373250002\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459320.125 not spanned by SkyBoT database\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+197.006757+-47.384862+0.016667&TIME=59309.625+59334.625&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
   }
  },
  "uncorrected_absolute_mag": -20.568817960720125,
