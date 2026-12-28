@@ -17,8 +17,13 @@ def check(m,s):
         else:
             a=a[finite]
             a-=np.median(a,axis=0)
+            # Independent diagnostic with the same time reference and a uniform sky.
+            uniform=a[:,3:6,3:6].sum((1,2))-9*np.median(a,axis=(1,2))
+            alt_t,alt_flux=bins(t[finite],uniform)
             a-=np.median(a[:,[0,1,7,8],:],axis=1)[:,None,:]
             u,b=bins(t[finite],a)
+            assert np.array_equal(alt_t,u)
+            result.update(uniform_sky_flux=alt_flux.tolist())
             f=b[:,3:6,3:6].sum((1,2))
             smooth=np.array([np.median(f[abs(u-x)<=.25]) for x in u])
             i=np.argmax(smooth)
