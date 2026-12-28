@@ -1,3 +1,4 @@
+from dense_geometry import geometry
 """Inspect known variable locations and bright neighbors on native pixels."""
 from calibration import *
 def neighbors(p):
@@ -7,10 +8,10 @@ def neighbors(p):
     if not P(f"vet/{key}_0.json").exists():return
     cat=json.loads(P(f'vet/{key}_0.json').read_text())['checks']
     path=P(f"cache/{s}_{f['ra']}_{f['dec']}_21.zip")
-    if not path.exists() or any(key not in cat or 'sha' not in cat[key] for key in ('VSX','Gaia')):return
+    if any(key not in cat or 'sha' not in cat[key] for key in ('VSX','Gaia')):return
     out=[]
-    with fits.open(path) as h:
-        w=WCS(h[2].header)
+    w=geometry(key)
+    if w is not None:
         origin=np.rint(w.all_world2pix([[f['ra'],f['dec']]],0)[0])
         for name in ('VSX','Gaia'):
             if not cat.get(name,{}).get('sha'):continue
@@ -21,6 +22,7 @@ def neighbors(p):
                 coord=list(map(float,row[2:4] if name=='Gaia' else row[-2:]))
                 dx,dy=w.all_world2pix([coord],0)[0]-origin
                 out.append(dict(catalog=name,source=row[1].strip(),dx=round(dx,3),dy=round(dy,3),info=row[4].strip() if name=='Gaia' else row[2].strip()))
+    else:return
     atomic(f'vet/{key}_neighbors.json',json.dumps(out,indent=1))
     print(key,out)
 if __name__=='__main__':

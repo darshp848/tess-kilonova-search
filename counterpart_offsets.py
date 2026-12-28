@@ -1,3 +1,4 @@
+from dense_geometry import geometry
 """Compare archived catalog coordinates to the measured excess, no network requests."""
 from checkpoint import P,atomic,json
 from astropy.io import fits
@@ -13,14 +14,14 @@ def rows(key):
     s=key.split('_')[0]
     path=P(f"cache/{s}_{f['ra']}_{f['dec']}_21.zip")
     dense=P('vet/'+key.rsplit('_',1)[0]+'_dense.json')
-    if not path.exists() or not dense.exists():return
-    assert hashlib.sha256(path.read_bytes()).hexdigest()==json.loads(dense.read_text())['sha256']
+    if not dense.exists():return
+    if path.exists():assert hashlib.sha256(path.read_bytes()).hexdigest()==json.loads(dense.read_text())['sha256']
     pts=[p for p in f['evidence'][v['event']]['centroids'] if p is not None]
     if not pts:return
-    with fits.open(path) as h:
-        w=WCS(h[2].header)
-        origin=np.rint(w.all_world2pix([[f['ra'],f['dec']]],0)[0])
-        ra,dec=w.all_pix2world([origin+np.mean(pts,axis=0)],0)[0]
+    w=geometry(key.rsplit("_",1)[0])
+    if w is None:return
+    origin=np.rint(w.all_world2pix([[f['ra'],f['dec']]],0)[0])
+    ra,dec=w.all_pix2world([origin+np.mean(pts,axis=0)],0)[0]
     center=SkyCoord(ra,dec,unit='deg')
     host=SkyCoord(f['ra'],f['dec'],unit='deg')
     def entry(a,name,kind,c):
@@ -47,9 +48,12 @@ def rows(key):
                     yield entry(a,r.get('Name',''),r.get('Type',''),SkyCoord(float(r['RAJ2000']),float(r['DEJ2000']),unit='deg'))
 if __name__=='__main__':
     keys=[r['event'] for r in csv.DictReader(open('vet/original121.csv'))]+['35_1-4_5083_0']
+    import sys
+    full=sys.argv[1:]==['--all']
+    if full:keys=sorted(p.stem for p in P('vet').glob('*_[0-9].json'))
     records=[r for key in keys for r in rows(key)]
     buf=io.StringIO()
     w=csv.DictWriter(buf,fieldnames=records[0],lineterminator='\n')
     w.writeheader()
     w.writerows(records)
-    atomic('vet/original_offsets.csv',buf.getvalue())
+    atomic('vet/catalog_offsets.csv' if full else 'vet/original_offsets.csv',buf.getvalue())

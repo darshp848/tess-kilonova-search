@@ -2,3 +2,7 @@
 1300146	No dense recovery. Centroid shifts 0.72 pixel and the maximum is near a bright source. Modeled residual weak.
 7009658	Stationary centroid but corner residual and no dense pass. Neighbor model removes most of the excess.
 7009867	Open blend. Large local excess survives dense sampling but the brightest residual lies on a bright neighboring star. Anticorrelated pixels and no positive compact fit suggest motion or leakage.
+1300645	Strong positive local contrast at 13.7 times median sky. Neither full cadence nor removing the first post-gap bin recovers a pass. The strongest residual is three pixels right and three below the selected aperture center. A background fluctuation is plausible.
+6678974	The gap test and dense scan retain a peak a quarter day later. Displaced contrast reaches 5.9 scatter units and the strongest residual sits on the brightest nearby pixel away from the center. The compact model explains only 1.1%. Check stellar leakage.
+7182388	Despite almost stationary centroids, local subtraction reduces the contrast from 23 to 5. Dense and gap tests both lose the pass. The compact component is negligible. A shared background change is plausible with an unresolved residual.
+7182458	Dense timing and aperture agree and neighboring-pixel regression leaves a strong 9.2 scatter-unit excursion. Its maximum sits on the brightest nearby pixel. No trial width gives positive compact flux and deleting the post-gap bin loses the pass. Keep open for a stellar variability check.

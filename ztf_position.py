@@ -1,3 +1,4 @@
+from dense_geometry import geometry
 from ztf import *
 from calibration import WCS,fits,cut
 def position(p):
@@ -6,10 +7,9 @@ def position(p):
     sector=int(p.name.split('_')[0])
     d=m['evidence'][v['event']]
     loc=np.mean([x for x in d['centroids'] if x is not None],axis=0)
-    f,_=cut(m['ra'],m['dec'],sector,21)
-    with fits.open(f) as h:
-        w=WCS(h[2].header)
-        star=w.all_pix2world([np.rint(w.all_world2pix([[m['ra'],m['dec']]],0)[0])+loc],0)[0]
+    w=geometry(p.stem.rsplit("_",1)[0])
+    if w is None:raise FileNotFoundError(p.stem)
+    star=w.all_pix2world([np.rint(w.all_world2pix([[m['ra'],m['dec']]],0)[0])+loc],0)[0]
     z=v['checks']['ZTF']
     path=P('cache/vet-'+sha(z['url'].encode()))
     assert sha(path.read_bytes())==z['sha']

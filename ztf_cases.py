@@ -8,7 +8,7 @@ def refresh():
         d=json.loads(p.read_text())
         if not d.get('checks',{}).get('ZTF',{}).get('count'):continue
         m=json.loads(P(d['source']).read_text())
-        if not P(f"cache/{key.split('_')[0]}_{m['ra']}_{m['dec']}_21.zip").exists():continue
+        if not P("vet/"+key.rsplit("_",1)[0]+"_geometry.json").exists() and not P(f"cache/{key.split('_')[0]}_{m['ra']}_{m['dec']}_21.zip").exists():continue
         if not any(m['evidence'][d['event']]['centroids']):continue
         table=p.with_suffix('.position.csv')
         z=p.with_suffix('.ztf.json')
