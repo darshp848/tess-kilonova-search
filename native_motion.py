@@ -8,7 +8,10 @@ def screen(p,alternate=False):
     suffix='_gaptrack.json' if alternate else '_motion.json'
     out=P('vet/'+key+suffix)
     if alternate:
-        first=json.loads(P('vet/'+key+'_motion.json').read_text())
+        primary=P('vet/'+key+'_motion.json')
+        if not primary.exists():screen(p)
+        if not primary.exists():return
+        first=json.loads(primary.read_text())
         if all(r['state']=='measured' for r in first['events']):return
     if out.exists():return
     s,d,k=key.split('_')
@@ -66,3 +69,4 @@ if __name__=='__main__':
         screen(p,alternate)
         if i%30==0:table(alternate)
     table(alternate)
+    if alternate:table(False)
