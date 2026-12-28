@@ -1,0 +1,85 @@
+{
+ "source": "ledger/37/2-4/1351595.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=178.052000+-32.841280&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=178.052000+-32.841280&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=178.052000+-32.841280&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=178.052000+-32.841280&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "unavailable": " Status: STDB_ERR\n#Couldn't connect with server\n#\n# -- no connection\n# Report from: stdb_conn_dbms,     Status: STDB_ERR\n#No server is available for connection\n#Can't connect to ReferenceDirectory 'metaviz@CFA'\n#\n\n#RESOURCE=\n#Name:\n#Title:\n"
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1302944348+..+1303160348",
+   "sha": "1d6d6d335921350e762cd72b77c8829e269af81e0c796a4ed65b62b6d8cd757e",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210422573",
+    "dt": 0.19848790517426096,
+    "separation_deg": 82.04466520609503,
+    "error": "2.11",
+    "error_unit": "deg",
+    "t90": "11.0082"
+   },
+   {
+    "name": "bn210421455",
+    "dt": -0.9195139148214366,
+    "separation_deg": 118.43163580308801,
+    "error": "0.083",
+    "error_unit": "deg",
+    "t90": "11.008"
+   },
+   {
+    "name": "210422A",
+    "dt": 0.3668887221356272,
+    "separation_deg": 159.6044479872847,
+    "error": "2.1",
+    "error_unit": "arcmin",
+    "t90": "39.00"
+   },
+   {
+    "name": "210421B",
+    "dt": -0.9195233149002888,
+    "separation_deg": 118.43163580308801,
+    "error": "5",
+    "error_unit": "arcmin",
+    "t90": "n/a"
+   },
+   {
+    "name": "210421A",
+    "dt": -1.355102018605976,
+    "separation_deg": 78.71013527238951,
+    "error": "1.2",
+    "error_unit": "arcmin",
+    "t90": "79.52"
+   },
+   {
+    "name": "210420B",
+    "dt": -1.6001598889706656,
+    "separation_deg": 102.6976161136731,
+    "error": "2.1",
+    "error_unit": "arcmin",
+    "t90": "158.8"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.742799242466006,
+ "assessment": "individual.html#37_2-4_1351595_0"
+}

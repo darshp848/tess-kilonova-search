@@ -1,6 +1,6 @@
 {
-  "phase": "Sector 37 detector 2-4 analyzed",
-  "fields_processed": 54332,
+  "phase": "Sector 37 detector 3-4 analyzed",
+  "fields_processed": 55006,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -12,7 +12,7 @@
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
   "next": "Review triggers and advance detector queue",
-  "utc": "2026-12-28T11:04:33+00:00",
+  "utc": "2026-12-28T11:11:46+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 54328,
-    "edge": 807,
+    "searched": 55002,
+    "edge": 814,
     "coverage": 0,
     "development": 155,
-    "positive": 2896,
-    "reverse": 2100,
-    "negative": 2221,
-    "displaced": 2152,
-    "trials": 43242732,
-    "reverse_trials": 43242732
+    "positive": 3028,
+    "reverse": 2165,
+    "negative": 2342,
+    "displaced": 2219,
+    "trials": 43812936,
+    "reverse_trials": 43812936
   },
-  "detectors_complete": 75,
+  "detectors_complete": 76,
   "staged_frames": {
     "38_4-1": 0,
     "37_3-3": 0,
@@ -42,8 +42,7 @@
     "37_4-1": 0,
     "38_4-4": 0,
     "38_2-2": 0,
-    "37_1-1": 0,
-    "37_3-4": 0
+    "37_1-1": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/119/4-4/tess2021119105905-s0038-4-4-0209-s_ffic.fits\n\n",
   "provisional": "Superseded by complete ranges for detector 33 4-3",
@@ -76,10 +75,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 2896,
-    "with_assessment": 1254,
+    "bulk_events": 3028,
+    "with_assessment": 1272,
     "ztf_responses": 435,
-    "ztf_unresolved": 2461
+    "ztf_unresolved": 2593
   },
   "completed_sectors": [
     33,
@@ -87,22 +86,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 607,
-      "edge": 4,
+      "searched": 674,
+      "edge": 7,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 55,
-      "negative": 31,
-      "reverse": 12,
-      "displaced": 75,
-      "trials": 513522,
-      "reverse_trials": 513522,
+      "positive": 132,
+      "negative": 121,
+      "reverse": 65,
+      "displaced": 67,
+      "trials": 570204,
+      "reverse_trials": 570204,
       "frames": 292,
       "good_frames": 290,
       "sector": 37,
-      "det": "2-4",
-      "utc": "2026-12-28T11:04:28+00:00"
+      "det": "3-4",
+      "utc": "2026-12-28T11:11:40+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -111,20 +110,20 @@
       "utc": "2026-12-28T10:49:39+00:00",
       "eligible_again_utc": "2026-12-28T11:19:39+00:00"
     },
-    "previous_verified_push": "dd9f4570fb2434a42d888fb52a7106ebded31b16",
+    "previous_verified_push": "00c1e16397d613fb3275c16d41d53379f7bb8246",
     "last_logged_frame": {
-      "utc": "2026-12-28T11:04:01+00:00",
+      "utc": "2026-12-28T11:11:17+00:00",
       "sector": 37,
-      "det": "2-4",
+      "det": "3-4",
       "sample_index": 290
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T11:04:28+00:00",
+      "utc": "2026-12-28T11:11:41+00:00",
       "pending": 0,
       "overdue": false,
       "error": null,
       "failures": 0,
-      "activity": "Sector 37 detector 2-4 analyzed",
+      "activity": "Sector 37 detector 3-4 analyzed",
       "mode": "preparing"
     }
   },
