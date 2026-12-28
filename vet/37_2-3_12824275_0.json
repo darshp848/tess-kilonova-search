@@ -1,0 +1,87 @@
+{
+ "source": "ledger/37/2-3/12824275.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=189.158512+-47.963108&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "bcb5948541728601eeeb6b55c912545ea9619437186e443e59dad8db93aec7ea",
+   "count": 75,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "71.545\t6128475266869937152\t189.15702663017\t-47.98295677639\t19.765894\tNOT_AVAILABLE\t  -1.0729\t   -8.091\t   -0.732",
+    "59.569\t6128475331287189632\t189.15460983970\t-47.97944727948\t21.432250\tNOT_AVAILABLE\t         \t         \t",
+    "44.211\t6128475335584467840\t189.15591662297\t-47.97526520236\t20.454939\tNOT_AVAILABLE\t  -0.9504\t  -23.910\t    5.998",
+    "42.198\t6128475335591369344\t189.15049453551\t-47.97352841066\t20.808190\tNOT_AVAILABLE\t         \t         \t",
+    "63.964\t6128475365646926976\t189.16891458894\t-47.97945404138\t19.949028\tNOT_AVAILABLE\t   0.8759\t   -6.563\t    4.175",
+    "67.569\t6128475365648474752\t189.17284059845\t-47.97924047311\t19.461212\tNOT_AVAILABLE\t   0.2967\t   -6.182\t   -0.457",
+    "61.636\t6128475365648478592\t189.17348734416\t-47.97698641169\t19.779220\tNOT_AVAILABLE\t   0.4660\t   -7.758\t   -3.626",
+    "66.513\t6128475365648478976\t189.17736959029\t-47.97659677239\t18.905682\tNOT_AVAILABLE\t   0.7117\t   -2.301\t   -2.914",
+    "73.379\t6128475369941968256\t189.18016177783\t-47.97743856128\t20.004992\tNOT_AVAILABLE\t  -0.3988\t   -2.032\t    2.006",
+    "56.410\t6128475369941979776\t189.17725389201\t-47.97249207894\t19.550144\tNOT_AVAILABLE\t   1.3028\t   -8.400\t   -6.944"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=189.158512+-47.963108&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "49b22797e99b12038aa915420e1194b681af1fc430003aa3170281b35d80f978",
+   "count": 1,
+   "preview": [
+    "_r\tName\tType\tPeriod\tRAJ2000\tDEJ2000",
+    "arcsec\t \t \td\tdeg\tdeg",
+    "-----\t------------------------------\t------------------------------\t-------------------\t---------\t---------",
+    "61.19\tGaia DR3 6128522374072150016  \tS                             \t                   \t189.17151\t-47.94851"
+   ]
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=189.158512+-47.963108&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "9aeda1edbf01d78806d76efd47c4c0e5ec4c71b27cac9357b8fce65e5326cfe0",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=189.158512+-47.963108&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "dbd7c10c2aca54a2d6ac68038428434c0f74008cfdfe8a27c3b4fd80c79fb83f",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1302361148+..+1302577148",
+   "sha": "3923b3ffd7dc7718ab1ab5f83cefba5c40c73a60f49128385d85fade88dd16b0",
+   "count": 0,
+   "ids": []
+  }
+ },
+ "state": "awaiting review",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210415284",
+    "dt": -0.3406333242674009,
+    "separation_deg": 43.121267516976644,
+    "error": "11.52",
+    "error_unit": "deg",
+    "t90": "16.896"
+   },
+   {
+    "name": "bn210413991",
+    "dt": -1.6333143932642997,
+    "separation_deg": 97.59954398002647,
+    "error": "18.41",
+    "error_unit": "deg",
+    "t90": "2.048"
+   },
+   {
+    "name": "210413B",
+    "dt": -1.6333196106352261,
+    "separation_deg": 104.07479680960394,
+    "error": "3",
+    "error_unit": "arcmin",
+    "t90": "1.088"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -14.36888146297252
+}
