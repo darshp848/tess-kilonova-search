@@ -43,6 +43,11 @@
   "GraceDB": {
    "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1302663548+..+1302879548",
    "unavailable": "503 Server Error: Service Unavailable for url: https://gracedb.ligo.org/api/v2/superevents/?query=1302663548+..+1302879548"
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459323.625&-ra=193.069341&-dec=-46.893962&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "d284ea76e984ce538413b0ed32f28f789228a0c4f2e80cb5baa2dafdec55af0b",
+   "preview": "# Flag: -1\n# Ticket: 188582456887694202\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459323.625 not spanned by SkyBoT database\n"
   }
  },
  "uncorrected_absolute_mag": -19.035695521099868,
