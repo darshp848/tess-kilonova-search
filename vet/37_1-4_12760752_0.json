@@ -1,0 +1,19 @@
+{
+ "source": "ledger/37/1-4/12760752.json",
+ "event": 0,
+ "checks": {
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459321.875&-ra=188.233192&-dec=-15.234288&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "d223de1524e39ce0d6881c57659a78c6b2575d51b6e583b864f617d8838a1df2",
+   "preview": "# Flag: -1\n# Ticket: 188581022122297502\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459321.875 not spanned by SkyBoT database\n"
+  }
+ },
+ "state": "Rejected as stationary \u00b7 moving source, identity unresolved",
+ "temporal": {
+  "grb": [],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.1049579261741,
+ "assessment": "individual.html#37_1-4_12760752_0"
+}
