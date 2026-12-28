@@ -1,6 +1,6 @@
 {
-  "phase": "Detector acquisition deferred",
-  "fields_processed": 55006,
+  "phase": "Sector 37 detector 1-1 analyzed",
+  "fields_processed": 55639,
   "checks": [
     "GLADE+ and S36 preflight passed",
     "SN 2018fhw S1 26.88 sigma, 0.184 pixel offset, no fast trigger"
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T11:50:47+00:00",
+  "next": "Review triggers and advance detector queue",
+  "utc": "2026-12-28T11:56:19+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -22,18 +22,18 @@
   "initial_fast_injected": 96,
   "initial_triggers": 0,
   "bulk": {
-    "searched": 55002,
-    "edge": 814,
+    "searched": 55635,
+    "edge": 824,
     "coverage": 0,
     "development": 155,
-    "positive": 3028,
-    "reverse": 2165,
-    "negative": 2342,
-    "displaced": 2219,
-    "trials": 43812936,
-    "reverse_trials": 43812936
+    "positive": 3142,
+    "reverse": 2244,
+    "negative": 2422,
+    "displaced": 2361,
+    "trials": 44348454,
+    "reverse_trials": 44348454
   },
-  "detectors_complete": 76,
+  "detectors_complete": 77,
   "staged_frames": {
     "38_4-1": 0,
     "38_1-2": 0,
@@ -44,7 +44,6 @@
     "37_4-1": 0,
     "38_4-4": 0,
     "38_2-2": 0,
-    "37_1-1": 125,
     "38_2-1": 0
   },
   "error_log": "^^^^^^^^^^^^^^^^^\n  File \"/workspace/tess-kilonova-search/acquisition/transfer.py\", line 106, in fetch\n    r.raise_for_status()\n  File \"/workspace/tess-kilonova-search/.venv/lib/python3.12/site-packages/requests/models.py\", line 1167, in raise_for_status\n    raise HTTPError(http_error_msg, response=self)\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://stpubdata.s3.amazonaws.com/tess/public/ffi/s0038/2021/119/2-1/tess2021119105905-s0038-2-1-0209-s_ffic.fits\n\n",
@@ -78,10 +77,10 @@
     "catalog_checksum": "0d7a33e26f450d374c2a9dc70a20a4fb2bc777e3bded175a724ff9e13bdfb4cb"
   },
   "followup": {
-    "bulk_events": 3028,
-    "with_assessment": 1274,
+    "bulk_events": 3142,
+    "with_assessment": 1282,
     "ztf_responses": 435,
-    "ztf_unresolved": 2593
+    "ztf_unresolved": 2707
   },
   "completed_sectors": [
     33,
@@ -89,22 +88,22 @@
   ],
   "health": {
     "last_analysis": {
-      "searched": 674,
-      "edge": 7,
+      "searched": 633,
+      "edge": 10,
       "coverage": 0,
       "development": 0,
       "initial": 0,
-      "positive": 132,
-      "negative": 121,
-      "reverse": 65,
-      "displaced": 67,
-      "trials": 570204,
-      "reverse_trials": 570204,
+      "positive": 114,
+      "negative": 80,
+      "reverse": 79,
+      "displaced": 142,
+      "trials": 535518,
+      "reverse_trials": 535518,
       "frames": 292,
       "good_frames": 290,
       "sector": 37,
-      "det": "3-4",
-      "utc": "2026-12-28T11:11:40+00:00"
+      "det": "1-1",
+      "utc": "2026-12-28T11:56:13+00:00"
     },
     "retry_policy": "Incomplete detector ranges resume from checked frames. Continue other detectors during backoff.",
     "last_deferral": {
@@ -113,23 +112,22 @@
       "utc": "2026-12-28T11:50:42+00:00",
       "eligible_again_utc": "2026-12-28T12:20:42+00:00"
     },
-    "previous_verified_push": "48b3e1667906afbad32a91ceedd5b497e28b0c06",
+    "previous_verified_push": "46c684cd6db1a6fad2da3aa3e48cb3124d4d18b7",
     "last_logged_frame": {
-      "utc": "2026-12-28T11:19:19+00:00",
+      "utc": "2026-12-28T11:55:51+00:00",
       "sector": 37,
-      "det": "3-3",
-      "sample_index": 0
+      "det": "1-1",
+      "sample_index": 290
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T11:50:42+00:00",
-      "pending": 9,
-      "overdue": true,
-      "error": "CalledProcessError",
-      "failures": 12,
-      "activity": "Detector acquisition deferred",
+      "utc": "2026-12-28T11:56:13+00:00",
+      "pending": 0,
+      "overdue": false,
+      "error": null,
+      "failures": 0,
+      "activity": "Sector 37 detector 1-1 analyzed",
       "mode": "preparing"
-    },
-    "next_git_retry_utc": "2026-12-28T11:52:47+00:00"
+    }
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }
