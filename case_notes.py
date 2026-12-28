@@ -26,7 +26,7 @@ def render(records):
         rows.append(f'<tr id="{key}"><td>{key}<br>{" · ".join(links)}{cells}<td>{html.escape(note)}')
     atomic('vet/individual.html',"""<!doctype html><meta charset=utf-8><title>Individual trigger review</title>
 <style>body{font:16px/1.5 system-ui;color:#193549;margin:4%}p{max-width:82ch}table{border-collapse:collapse}td,th{text-align:left;padding:.6em;border-bottom:1px solid #ccd}tr:target{background:#fff3cf}td:last-child{width:42%}a{color:#00625d}</style>
-<h1>Individual trigger review</h1>
+<h1>Individual trigger review</h1><p><a href="original121.html">Review of the original 121 open triggers</a></p>
 <p>These are provisional interpretations. Follow the image and query links to inspect each case. See <a href="checks.csv">outstanding checks</a>. Missing records and zero catalog returns cannot establish a physical absence.</p>
 <p>Offset gives the signed peak contrast in the corresponding aperture five pixels to the right, divided by its scaled median absolute deviation. Peer correlation compares absolute deviations of the trigger aperture with the median absolute standardized excursions of other triggered fields’ displaced central apertures from three days before to four days after peak. The trigger host is excluded. Shared pixels and selection effects limit independence.</p>
 <p>The compact fit compares a 9×9 full-cadence peak difference against a plane, reference image and its gradients, then adds a Gaussian at the selected aperture with three trial widths. Fraction is the proportional reduction in squared residuals. This is descriptive only. Crowding, source offset and fitting away source light can all weaken this measure.</p>

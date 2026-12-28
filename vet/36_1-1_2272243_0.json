@@ -1,7 +1,49 @@
 {
  "source": "ledger/36/1-1/2272243.json",
  "event": 0,
- "checks": {},
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=161.259000+-12.051310&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "4c471da69231f73197b2616b3f8145dd9378b20cebb91790b701c9b2ee9b8114",
+   "count": 3,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "46.462\t3757464920729033984\t161.26795494101\t-12.04182989361\t18.714184\tNOT_AVAILABLE\t   0.3753\t   -0.957\t   -4.387",
+    "46.027\t3757465573564053504\t161.24615384936\t-12.04893742358\t17.814693\tNOT_AVAILABLE\t   0.4243\t   -5.437\t   -5.277",
+    "39.980\t3757465577859331584\t161.24837711388\t-12.04738515208\t19.408884\tNOT_AVAILABLE\t   0.5783\t   -2.420\t  -27.588"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=161.259000+-12.051310&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "c2338e448e9df56b60f20b8a0863011849e999222535b16aae3b84c404cab0d4",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=161.259000+-12.051310&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "9b416287b62ac40e2fc9a871c5a80ecd96229f2734b738e6908eef1e12a0f803",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=161.259000+-12.051310&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "d14dccebe73247d9d078d0e308cc43b1714df382314aaa9b6b0f2fbb691797f9",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1300093148+..+1300309148",
+   "sha": "db2d17bf283117595ad18ce35bd5da2afdea5b9b1f8545dc5e04315b0d7ef1ff",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459293.875&-ra=161.259&-dec=-12.05131&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "unavailable": "empty response"
+  }
+ },
  "uncorrected_absolute_mag": -16.34408399423632,
  "temporal": {
   "grb": [],
