@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Staging sector 36 detector 4-3",
   "fields_processed": 34654,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T02:43:34+00:00",
+  "next": "Continue frame checks then analyze",
+  "utc": "2026-12-28T02:50:35+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -41,7 +41,7 @@
     "36_1-3": 0,
     "36_3-3": 0,
     "36_4-1": 0,
-    "36_4-3": 0,
+    "36_4-3": 284,
     "36_2-1": 0,
     "36_3-4": 0,
     "36_4-4": 31,
@@ -80,8 +80,8 @@
   "followup": {
     "bulk_events": 152,
     "with_assessment": 152,
-    "ztf_responses": 107,
-    "ztf_unresolved": 45
+    "ztf_responses": 121,
+    "ztf_unresolved": 31
   },
   "completed_sectors": [
     33,
@@ -113,23 +113,22 @@
       "utc": "2026-12-28T02:43:34+00:00",
       "eligible_again_utc": "2026-12-28T03:13:34+00:00"
     },
-    "previous_verified_push": "f98f79319b1486c6fbd3aef5906c60c90184771f",
+    "previous_verified_push": "6ee5bff1713324e8508b44e513dfaec5ea6eebd0",
     "last_logged_frame": {
-      "utc": "2026-12-28T02:02:03+00:00",
+      "utc": "2026-12-28T02:50:30+00:00",
       "sector": 36,
-      "det": "4-4",
-      "sample_index": 30
+      "det": "4-3",
+      "sample_index": 280
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T02:43:34+00:00",
-      "pending": 12,
-      "overdue": true,
-      "error": "CalledProcessError",
-      "failures": 15,
-      "activity": "Detector acquisition deferred",
+      "utc": "2026-12-28T02:50:34+00:00",
+      "pending": 0,
+      "overdue": false,
+      "error": null,
+      "failures": 0,
+      "activity": "Staging sector 36 detector 4-3",
       "mode": "preparing"
-    },
-    "next_git_retry_utc": "2026-12-28T02:45:24+00:00"
+    }
   },
   "resumed_utc": "2026-12-28T01:44:23+00:00"
 }
