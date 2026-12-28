@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-28T02:01:50.279030+00:00",
+  "base": "effc30c7b7174c2440b7bdc7e65d49673acba518",
+  "id": 11174680,
+  "ra": 161.981832,
+  "dec": -17.215711,
+  "event": {
+    "t": 2293.875,
+    "dx": -1,
+    "dy": -1,
+    "sn": 9.132716379529567,
+    "flux": 14.187983512878418,
+    "error": 1.5535337924957275,
+    "reason": "pass"
+  },
+  "dense_recorded_sha": "f55e38e37093accbcbb3950946204cbe7cd8c16782575b9a38e617bd6aa16946",
+  "phase": "Read pinned event, detector and vetting records. Raw cutout comparison pending.",
+  "next": "Replay, individual frames, localization, matched controls and injection transfer",
+  "inputs": {
+    "ledger/36/1-1/11174680.json": "a1204671d6e1f73f13d3e48a34e3d622f9b4721d2c87ddc60e232c6ddb339241",
+    "ledger/36/1-1/frames.csv": "9caec7f83a087e6234e54cabac23dce01329b4487154cea42a1c9cbbb222340f",
+    "vet/individual.html": "ddc0ef96161dd7b02ab117cb014bc6c89a49f5b334c1b4b8c1941b0845efa9b2",
+    "vet/36_1-1_11174680_0_diagnostics.json": "7a23e7d6441496194d2a8570f84ed2816b0fe4d62672a06b973cdc65f4fbd051",
+    "vet/36_1-1_11174680_0_compact.json": "7955b072d7ebce42e2128a956291698723b1f49f53713ef671825522217eeaeb",
+    "vet/36_1-1_11174680_dense.json": "002184ce527a6532c28905adbc4a3d34f59b4aad7c673e48d898231707b506c6",
+    "vet/36_1-1_11174680_morphology.json": "74158eca9708521c75ca0b78d7f46f70fc9e6a9b50285ca8cb1a9f93e8a1dea4",
+    "vet/36_1-1_11174680_0_pointing.json": "89dd90c039a99294aa9b2e7b698a14e345aeebb5ca9c9aa11ffd38b1a2274ba1",
+    "vet/36_1-1_11174680_0.html": "9d2305973331bd91077dcd3b10fe610b9e5c7b7d98fd6e25c1f7695e05f45d84",
+    "vet/36_1-1_11174680_0.json": "fa98f6169b18345d451c43c8d89ae1ee1f24c59ad0ec7396c3a80fce98e493c2",
+    "vet/recurrence/11174680_9.json": "46191217d70c04e1d538bb9c70085189b9dee33594496d4ac8cd1e91c38d1dbe"
+  }
+}
