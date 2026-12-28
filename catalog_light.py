@@ -4,10 +4,14 @@ from dense_geometry import geometry
 from archive import sha
 import sys,csv,io
 
-def check(key):
+def check(key,source=None):
     s,d,k=key.split('_')
     m=json.loads(P(f'ledger/{s}/{d}/{k}.json').read_text())
-    catalog=json.loads(P(f'vet/{key}_0.json').read_text())['checks']['VSX']
+    if source:
+        a,b,c=source.split('_')
+        other=json.loads(P(f'ledger/{a}/{b}/{c}.json').read_text())
+        assert k==c and (m['ra'],m['dec'])==(other['ra'],other['dec'])
+    catalog=json.loads(P(f'vet/{source or key}_0.json').read_text())['checks']['VSX']
     data=P('cache/vet-'+sha(catalog['url'].encode())).read_bytes()
     assert sha(data)==catalog['sha']
     rows=[l.split('\t') for l in data.decode().splitlines() if l.strip() and not l.startswith('#')][3:]
