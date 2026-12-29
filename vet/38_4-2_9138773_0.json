@@ -1,0 +1,98 @@
+{
+ "source": "ledger/38/4-2/9138773.json",
+ "event": 0,
+ "checks": {
+  "Gaia": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=I%2F355%2Fgaiadr3&-c=126.798430+-65.469622&-c.rs=75&-out=Source%2CRA_ICRS%2CDE_ICRS%2CGmag%2CVarFlag%2CPlx%2CpmRA%2CpmDE&-out.add=_r&-out.max=200",
+   "sha": "e42ba714abf549b92c61d33b34ca460e5da8b5c4fd5840d1e480970c77c846b7",
+   "count": 35,
+   "preview": [
+    "_r\tSource\tRA_ICRS\tDE_ICRS\tGmag\tVarFlag\tPlx\tpmRA\tpmDE",
+    "arcsec\t \tdeg\tdeg\tmag\t \tmas\tmas/yr\tmas/yr",
+    "------\t-------------------\t---------------\t---------------\t---------\t-------------\t---------\t---------\t---------",
+    "55.705\t5273122423807074048\t126.80653932885\t-65.48472504036\t20.693909\tNOT_AVAILABLE\t   0.0817\t    0.478\t    1.215",
+    "52.368\t5273122423807075584\t126.82155497523\t-65.48055211607\t19.989313\tNOT_AVAILABLE\t   0.3279\t   -0.761\t    2.212",
+    "60.517\t5273122428102038528\t126.81096953530\t-65.48560644922\t20.689160\tNOT_AVAILABLE\t   1.2701\t   -1.272\t    7.805",
+    "70.131\t5273122458166345856\t126.79065529847\t-65.48883373501\t17.578972\tNOT_AVAILABLE\t   2.3829\t   -1.645\t    4.064",
+    "74.446\t5273122458166713984\t126.77826607619\t-65.48853249780\t17.525007\tNOT_AVAILABLE\t   1.9101\t    4.973\t    6.648",
+    "54.526\t5273122458166812800\t126.79698850993\t-65.48475634843\t20.751398\tNOT_AVAILABLE\t         \t         \t",
+    "74.493\t5273122458170238976\t126.77399515049\t-65.48765901343\t19.779600\tNOT_AVAILABLE\t  -0.0180\t   -3.372\t    3.855",
+    "71.401\t5273122462463441152\t126.77949285201\t-65.48783204140\t19.458520\tNOT_AVAILABLE\t   1.1308\t  -12.155\t    7.054",
+    "50.286\t5273122462463441664\t126.78462662166\t-65.48236122758\t19.549623\tNOT_AVAILABLE\t   0.6752\t   -4.099\t    5.760",
+    "23.779\t5273122492526095104\t126.80106915535\t-65.47613567215\t20.084024\tNOT_AVAILABLE\t   0.8385\t   -8.964\t    5.869"
+   ]
+  },
+  "VSX": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=B%2Fvsx%2Fvsx&-c=126.798430+-65.469622&-c.rs=75&-out=Name%2CType%2CPeriod%2CRAJ2000%2CDEJ2000&-out.add=_r&-out.max=200",
+   "sha": "30c15124294174f7e3c6fa8e4ccdd028ef3ba1e4c22544b61ce6980b61ae7d3e",
+   "count": 0,
+   "preview": []
+  },
+  "ASASSN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=II%2F366%2Fcatv2021&-c=126.798430+-65.469622&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "114d438155b692100b0e53c28cbf39b9e9e1f2709146cc16f8cbd32ac53897e1",
+   "count": 0,
+   "preview": []
+  },
+  "AGN": {
+   "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=VII%2F290%2Fcatalog&-c=126.798430+-65.469622&-c.rs=75&-out=%2A&-out.add=_r&-out.max=200",
+   "sha": "5c34389e7a241dadd6cd41668b38b8d1427c4e5eb28189ab4556d4385d37fc80",
+   "count": 0,
+   "preview": []
+  },
+  "GraceDB": {
+   "url": "https://gracedb.ligo.org/api/v2/superevents/?query=1304758748+..+1304974748",
+   "sha": "657e0a66f3ff0d0078a362cef7199d3675198a705f36371939bef859f2566d72",
+   "count": 0,
+   "ids": []
+  },
+  "SkyBoT": {
+   "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459347.875&-ra=126.79843&-dec=-65.469622&-rs=360&-mime=text&-observer=%40tess&-output=object",
+   "sha": "781a4be236d1bcd6ce557ebb9cc5367a44b1a88a5f23fa7b772161e533c41e67",
+   "preview": "# Flag: -1\n# Ticket: 188588967515281202\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459347.875 not spanned by SkyBoT database\n"
+  },
+  "ZTF": {
+   "url": "https://irsa.ipac.caltech.edu/cgi-bin/ZTF/nph_light_curves?POS=CIRCLE+126.79843+-65.469622+0.016667&TIME=59337.375+59362.375&FORMAT=ipac_table&BAD_CATFLAGS_MASK=32768",
+   "sha": "866d6f4e956e9b76061ed696342b535b7938bcf0de59ed64931e8301d080ed56",
+   "count": 0,
+   "preview": [
+    "oid expid hjd mjd mag magerr catflags filtercode  ra dec chi sharp filefracday field ccdid qid limitmag magzp magzprms clrcoeff clrcounc exptime airmass programid",
+    "           d   d  mag  mag                       deg deg                                         mag     mag    mag                         s                     ",
+    "--- ----- --- --- --- ------ -------- ---------- --- --- --- ----- ----------- ----- ----- --- -------- ----- -------- -------- -------- ------- ------- ---------"
+   ]
+  }
+ },
+ "state": "Provisional review \u00b7 follow-up open",
+ "temporal": {
+  "grb": [
+   {
+    "name": "bn210512789",
+    "dt": -0.5852719540926046,
+    "separation_deg": 80.07045804902043,
+    "error": "14.51",
+    "error_unit": "deg",
+    "t90": "0.832"
+   },
+   {
+    "name": "bn210511477",
+    "dt": -1.8973559530932107,
+    "separation_deg": 174.37893376485073,
+    "error": "1",
+    "error_unit": "deg",
+    "t90": "5.8881"
+   },
+   {
+    "name": "bn210511458",
+    "dt": -1.91659102209087,
+    "separation_deg": 158.32736428985473,
+    "error": "10.52",
+    "error_unit": "deg",
+    "t90": "17.9203"
+   }
+  ],
+  "swift_missing_times": 8,
+  "gwtc": []
+ },
+ "uncorrected_absolute_mag": -18.5967424700935,
+ "assessment": "individual.html#38_4-2_9138773_0"
+}

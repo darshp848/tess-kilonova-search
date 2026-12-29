@@ -1,13 +1,13 @@
 {
- "detectors": 93,
+ "detectors": 94,
  "manifest_sha256": "1bc91b47c4b7f929af458a6efcbb897d995a2e417fc588580a71cc88ab4a1bfa",
- "searched_visits": 67865,
- "galaxy_sectors": 67862,
+ "searched_visits": 68444,
+ "galaxy_sectors": 68441,
  "distinct_catalog_hosts": 42684,
- "hosts_in_multiple_sectors": 11101,
- "visit_bins": 6511599,
- "galaxy_sector_bins": 6511327,
- "unique_host_bins": 6511327,
+ "hosts_in_multiple_sectors": 11102,
+ "visit_bins": 6572394,
+ "galaxy_sector_bins": 6572122,
+ "unique_host_bins": 6572122,
  "unit": "Distinct (catalog host, floor(4 \u00d7 BTJD)) with at least one selected sample. Neither continuous exposure nor detection efficiency. Shared pixels for different host IDs are not independent.",
  "sector_visit_states": {
   "1": {
@@ -129,9 +129,9 @@
    "edge": 165
   },
   "38": {
-   "searched": 10231,
-   "edge": 112,
-   "pending": 1966
+   "searched": 10810,
+   "edge": 128,
+   "pending": 1371
   },
   "39": {
    "pending": 10150
