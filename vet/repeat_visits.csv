@@ -2156,7 +2156,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1151373,34,37_4-2_1151373_0,excluded,pending,4-2=edge,,,,,
 1151373,35,37_4-2_1151373_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1151373,36,37_4-2_1151373_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1151373,38,37_4-2_1151373_0,pending,pending,4-3=pending,,,,,
+1151373,38,37_4-2_1151373_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1151373,39,37_4-2_1151373_0,pending,pending,4-3=pending,,,,,
 1151373,4,37_4-2_1151373_0,pending,pending,4-1=pending,,,,,
 1151373,5,37_4-2_1151373_0,pending,pending,4-1=pending,,,,,
@@ -2813,7 +2813,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1152584,34,36_4-2_1152584_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1152584,35,36_4-2_1152584_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1152584,37,36_4-2_1152584_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-1152584,38,36_4-2_1152584_0,pending,pending,4-3=pending,,,,,
+1152584,38,36_4-2_1152584_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1152584,39,36_4-2_1152584_0,pending,pending,4-3=pending,,,,,
 1152584,4,36_4-2_1152584_0,pending,pending,4-1=pending,,,,,
 1152584,5,36_4-2_1152584_0,pending,pending,4-1=pending,,,,,
@@ -3227,7 +3227,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1152879,35,36_4-2_1152879_0 37_4-3_1152879_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1152879,36,37_4-3_1152879_0,positive,pending,4-2=searched,4-2=98,1,1,1,0
 1152879,37,36_4-2_1152879_0,positive,pending,4-3=searched,4-3=99,1,0,0,1
-1152879,38,36_4-2_1152879_0 37_4-3_1152879_0,pending,pending,4-3=pending,,,,,
+1152879,38,36_4-2_1152879_0 37_4-3_1152879_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1152879,39,36_4-2_1152879_0 37_4-3_1152879_0,pending,pending,4-3=pending,,,,,
 1152879,4,36_4-2_1152879_0 37_4-3_1152879_0,pending,pending,4-1=pending,,,,,
 1152879,5,36_4-2_1152879_0 37_4-3_1152879_0,pending,pending,4-1=pending,,,,,
@@ -3475,7 +3475,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1153148,35,36_4-3_1153148_0 37_4-3_1153148_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1153148,36,37_4-3_1153148_0,positive,pending,4-3=searched,4-3=98,1,0,0,0
 1153148,37,36_4-3_1153148_0,positive,pending,4-3=searched,4-3=99,1,1,0,0
-1153148,38,36_4-3_1153148_0 37_4-3_1153148_0,pending,pending,4-3=pending,,,,,
+1153148,38,36_4-3_1153148_0 37_4-3_1153148_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1153148,39,36_4-3_1153148_0 37_4-3_1153148_0,pending,pending,4-4=pending,,,,,
 1153148,4,36_4-3_1153148_0 37_4-3_1153148_0,pending,pending,4-1=pending,,,,,
 1153148,5,36_4-3_1153148_0 37_4-3_1153148_0,pending,pending,4-1=pending,,,,,
@@ -4381,7 +4381,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1154349,34,36_4-2_1154349_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1154349,35,36_4-2_1154349_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1154349,37,36_4-2_1154349_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-1154349,38,36_4-2_1154349_0,pending,pending,4-3=pending,,,,,
+1154349,38,36_4-2_1154349_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1154349,39,36_4-2_1154349_0,pending,pending,4-3=pending,,,,,
 1154349,4,36_4-2_1154349_0,pending,pending,4-4=pending,,,,,
 1154349,5,36_4-2_1154349_0,pending,pending,4-1=pending,,,,,
@@ -4759,6 +4759,27 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1154817,96,37_4-2_1154817_0,pending,pending,4-4=pending,,,,,
 1154817,97,37_4-2_1154817_0,pending,pending,4-4=pending,,,,,
 1154817,98,37_4-2_1154817_0,pending,pending,4-1=pending,,,,,
+1154831,1,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,11,38_4-3_1154831_0,pending,pending,4-3=pending,,,,,
+1154831,28,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,31,38_4-3_1154831_0,pending,pending,4-1=pending,,,,,
+1154831,32,38_4-3_1154831_0,pending,pending,3-4=pending,,,,,
+1154831,33,38_4-3_1154831_0,searched,pending,3-3=searched,3-3=99,0,0,0,0
+1154831,34,38_4-3_1154831_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
+1154831,4,38_4-3_1154831_0,pending,pending,4-1=pending,,,,,
+1154831,5,38_4-3_1154831_0,pending,pending,3-4=pending,,,,,
+1154831,6,38_4-3_1154831_0,pending,pending,3-3=pending,,,,,
+1154831,61,38_4-3_1154831_0,pending,pending,3-3=pending,,,,,
+1154831,65,38_4-3_1154831_0,pending,pending,4-3=pending,,,,,
+1154831,67,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,68,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,7,38_4-3_1154831_0,pending,pending,3-3=pending,,,,,
+1154831,8,38_4-3_1154831_0,pending,pending,4-2=pending,,,,,
+1154831,87,38_4-3_1154831_0,pending,pending,3-3=pending,,,,,
+1154831,88,38_4-3_1154831_0,pending,pending,3-3=pending,,,,,
+1154831,94,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,95,38_4-3_1154831_0,pending,pending,4-4=pending,,,,,
+1154831,98,38_4-3_1154831_0,pending,pending,3-4=pending,,,,,
 1154881,10,36_4-1_1154881_0,pending,pending,4-1=pending,,,,,
 1154881,12,36_4-1_1154881_0,pending,pending,4-2=pending,,,,,
 1154881,13,36_4-1_1154881_0,pending,pending,4-2=pending,,,,,
@@ -5293,7 +5314,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1155529,34,36_4-2_1155529_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1155529,35,36_4-2_1155529_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1155529,37,36_4-2_1155529_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-1155529,38,36_4-2_1155529_0,pending,pending,4-3=pending,,,,,
+1155529,38,36_4-2_1155529_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1155529,39,36_4-2_1155529_0,pending,pending,4-3=pending,,,,,
 1155529,4,36_4-2_1155529_0,pending,pending,4-1=pending,,,,,
 1155529,5,36_4-2_1155529_0,pending,pending,4-1=pending,,,,,
@@ -6571,7 +6592,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1157826,33,37_4-3_1157826_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 1157826,34,37_4-3_1157826_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1157826,36,37_4-3_1157826_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-1157826,38,37_4-3_1157826_0,pending,pending,4-3=pending,,,,,
+1157826,38,37_4-3_1157826_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1157826,39,37_4-3_1157826_0,pending,pending,4-4=pending,,,,,
 1157826,4,37_4-3_1157826_0,pending,pending,4-1=pending,,,,,
 1157826,6,37_4-3_1157826_0,pending,pending,4-2=pending,,,,,
@@ -6631,7 +6652,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1157882,34,36_4-2_1157882_0 36_4-2_1157882_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1157882,35,36_4-2_1157882_0 36_4-2_1157882_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1157882,37,36_4-2_1157882_0 36_4-2_1157882_1,searched,pending,4-3=searched,4-3=99,0,0,0,1
-1157882,38,36_4-2_1157882_0 36_4-2_1157882_1,pending,pending,4-3=pending,,,,,
+1157882,38,36_4-2_1157882_0 36_4-2_1157882_1,searched,pending,4-3=searched,4-3=105,0,0,0,1
 1157882,39,36_4-2_1157882_0 36_4-2_1157882_1,pending,pending,4-3=pending,,,,,
 1157882,4,36_4-2_1157882_0 36_4-2_1157882_1,pending,pending,4-1=pending,,,,,
 1157882,5,36_4-2_1157882_0 36_4-2_1157882_1,pending,pending,4-1=pending,,,,,
@@ -6882,7 +6903,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1158849,34,37_4-3_1158849_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1158849,35,37_4-3_1158849_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 1158849,36,37_4-3_1158849_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-1158849,38,37_4-3_1158849_0,pending,pending,4-3=pending,,,,,
+1158849,38,37_4-3_1158849_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1158849,39,37_4-3_1158849_0,pending,pending,4-4=pending,,,,,
 1158849,4,37_4-3_1158849_0,pending,pending,4-1=pending,,,,,
 1158849,5,37_4-3_1158849_0,pending,pending,4-2=pending,,,,,
@@ -7051,7 +7072,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1159146,34,36_4-3_1159146_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1159146,35,36_4-3_1159146_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1159146,37,36_4-3_1159146_0,searched,pending,4-3=searched,4-3=99,0,2,0,0
-1159146,38,36_4-3_1159146_0,pending,pending,4-3=pending,,,,,
+1159146,38,36_4-3_1159146_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1159146,39,36_4-3_1159146_0,pending,pending,4-4=pending,,,,,
 1159146,4,36_4-3_1159146_0,pending,pending,4-1=pending,,,,,
 1159146,5,36_4-3_1159146_0,pending,pending,4-1=pending,,,,,
@@ -7361,7 +7382,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1159734,33,37_4-3_1159734_0,searched,pending,3-3=searched,3-3=99,0,0,0,0
 1159734,34,37_4-3_1159734_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1159734,35,37_4-3_1159734_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-1159734,38,37_4-3_1159734_0,pending,pending,4-3=pending,,,,,
+1159734,38,37_4-3_1159734_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1159734,4,37_4-3_1159734_0,pending,pending,4-1=pending,,,,,
 1159734,5,37_4-3_1159734_0,pending,pending,4-1=pending,,,,,
 1159734,6,37_4-3_1159734_0,pending,pending,3-3=pending,,,,,
@@ -7585,7 +7606,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1160346,34,36_4-2_1160346_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1160346,35,36_4-2_1160346_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1160346,37,36_4-2_1160346_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-1160346,38,36_4-2_1160346_0,pending,pending,4-3=pending,,,,,
+1160346,38,36_4-2_1160346_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1160346,39,36_4-2_1160346_0,pending,pending,4-3=pending,,,,,
 1160346,4,36_4-2_1160346_0,pending,pending,4-1=pending,,,,,
 1160346,5,36_4-2_1160346_0,pending,pending,4-1=pending,,,,,
@@ -7816,7 +7837,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1160859,34,36_4-2_1160859_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1160859,35,36_4-2_1160859_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1160859,37,36_4-2_1160859_0,excluded,pending,4-3=edge,,,,,
-1160859,38,36_4-2_1160859_0,pending,pending,4-3=pending,,,,,
+1160859,38,36_4-2_1160859_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1160859,39,36_4-2_1160859_0,pending,pending,4-3=pending,,,,,
 1160859,4,36_4-2_1160859_0,pending,pending,4-1=pending,,,,,
 1160859,5,36_4-2_1160859_0,pending,pending,4-1=pending,,,,,
@@ -8068,7 +8089,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1161553,33,37_4-2_1161553_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 1161553,35,37_4-2_1161553_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1161553,36,37_4-2_1161553_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1161553,38,37_4-2_1161553_0,pending,pending,4-3=pending,,,,,
+1161553,38,37_4-2_1161553_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1161553,39,37_4-2_1161553_0,pending,pending,4-3=pending,,,,,
 1161553,5,37_4-2_1161553_0,pending,pending,4-1=pending,,,,,
 1161553,6,37_4-2_1161553_0,pending,pending,4-1=pending,,,,,
@@ -8329,6 +8350,26 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1162221,38,37_2-2_1162221_0,searched,pending,2-1=searched,2-1=105,0,0,0,0
 1162221,64,37_2-2_1162221_0,pending,pending,2-2=pending,,,,,
 1162221,99,37_2-2_1162221_0,pending,pending,4-1=pending,,,,,
+1162232,1,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,11,38_4-3_1162232_0,pending,pending,4-3=pending,,,,,
+1162232,28,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,31,38_4-3_1162232_0,pending,pending,4-1=pending,,,,,
+1162232,32,38_4-3_1162232_0,pending,pending,3-4=pending,,,,,
+1162232,33,38_4-3_1162232_0,searched,pending,3-3=searched,3-3=99,0,0,0,0
+1162232,34,38_4-3_1162232_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
+1162232,4,38_4-3_1162232_0,pending,pending,4-1=pending,,,,,
+1162232,5,38_4-3_1162232_0,pending,pending,3-4=pending,,,,,
+1162232,6,38_4-3_1162232_0,pending,pending,3-3=pending,,,,,
+1162232,61,38_4-3_1162232_0,pending,pending,3-3=pending,,,,,
+1162232,65,38_4-3_1162232_0,pending,pending,4-3=pending,,,,,
+1162232,67,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,68,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,7,38_4-3_1162232_0,pending,pending,3-3=pending,,,,,
+1162232,87,38_4-3_1162232_0,pending,pending,3-3=pending,,,,,
+1162232,88,38_4-3_1162232_0,pending,pending,3-3=pending,,,,,
+1162232,94,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,95,38_4-3_1162232_0,pending,pending,4-4=pending,,,,,
+1162232,98,38_4-3_1162232_0,pending,pending,3-4=pending,,,,,
 1162460,101,37_2-3_1162460_0,pending,pending,2-3=pending,,,,,
 1162460,102,37_2-3_1162460_0,pending,pending,1-4=pending,,,,,
 1162460,11,37_2-3_1162460_0,pending,pending,2-4=pending,,,,,
@@ -8929,7 +8970,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1164140,34,36_4-2_1164140_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1164140,35,36_4-2_1164140_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1164140,37,36_4-2_1164140_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-1164140,38,36_4-2_1164140_0,pending,pending,4-3=pending,,,,,
+1164140,38,36_4-2_1164140_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1164140,39,36_4-2_1164140_0,pending,pending,4-3=pending,,,,,
 1164140,4,36_4-2_1164140_0,pending,pending,4-1=pending,,,,,
 1164140,5,36_4-2_1164140_0,pending,pending,4-1=pending,,,,,
@@ -9552,7 +9593,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1167254,34,36_4-3_1167254_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1167254,35,36_4-3_1167254_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1167254,37,36_4-3_1167254_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-1167254,38,36_4-3_1167254_0,pending,pending,4-3=pending,,,,,
+1167254,38,36_4-3_1167254_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 1167254,4,36_4-3_1167254_0,pending,pending,4-1=pending,,,,,
 1167254,5,36_4-3_1167254_0,pending,pending,4-1=pending,,,,,
 1167254,6,36_4-3_1167254_0,pending,pending,4-2=pending,,,,,
@@ -9999,7 +10040,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1169248,35,36_4-3_1169248_0 37_4-3_1169248_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1169248,36,37_4-3_1169248_0,positive,pending,4-3=searched,4-3=98,1,0,0,0
 1169248,37,36_4-3_1169248_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-1169248,38,36_4-3_1169248_0 37_4-3_1169248_0,pending,pending,4-3=pending,,,,,
+1169248,38,36_4-3_1169248_0 37_4-3_1169248_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1169248,4,36_4-3_1169248_0 37_4-3_1169248_0,pending,pending,4-1=pending,,,,,
 1169248,5,36_4-3_1169248_0 37_4-3_1169248_0,pending,pending,4-1=pending,,,,,
 1169248,6,36_4-3_1169248_0 37_4-3_1169248_0,pending,pending,4-2=pending,,,,,
@@ -10616,7 +10657,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1169870,34,36_4-3_1169870_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1169870,35,36_4-3_1169870_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1169870,37,36_4-3_1169870_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-1169870,38,36_4-3_1169870_0,pending,pending,4-3=pending,,,,,
+1169870,38,36_4-3_1169870_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 1169870,4,36_4-3_1169870_0,pending,pending,4-1=pending,,,,,
 1169870,5,36_4-3_1169870_0,pending,pending,4-1=pending,,,,,
 1169870,6,36_4-3_1169870_0,pending,pending,4-2=pending,,,,,
@@ -10952,7 +10993,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1171363,34,37_4-2_1171363_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1171363,35,37_4-2_1171363_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1171363,36,37_4-2_1171363_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1171363,38,37_4-2_1171363_0,pending,pending,4-3=pending,,,,,
+1171363,38,37_4-2_1171363_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1171363,39,37_4-2_1171363_0,pending,pending,4-3=pending,,,,,
 1171363,4,37_4-2_1171363_0,pending,pending,4-1=pending,,,,,
 1171363,5,37_4-2_1171363_0,pending,pending,4-1=pending,,,,,
@@ -11633,7 +11674,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1181030,34,37_4-3_1181030_0,searched,pending,4-2=searched,4-2=98,0,0,1,0
 1181030,35,37_4-3_1181030_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1181030,36,37_4-3_1181030_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-1181030,38,37_4-3_1181030_0,pending,pending,4-3=pending,,,,,
+1181030,38,37_4-3_1181030_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1181030,39,37_4-3_1181030_0,pending,pending,4-4=pending,,,,,
 1181030,4,37_4-3_1181030_0,pending,pending,4-1=pending,,,,,
 1181030,6,37_4-3_1181030_0,pending,pending,4-2=pending,,,,,
@@ -11667,7 +11708,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1181225,35,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1181225,36,37_4-2_1181225_0,positive,pending,4-2=searched,4-2=98,2,0,2,2
 1181225,37,36_4-2_1181225_0 36_4-2_1181225_1,positive,pending,4-2=searched,4-2=99,1,0,1,1
-1181225,38,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,pending,pending,4-3=pending,,,,,
+1181225,38,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,excluded,pending,4-3=edge,,,,,
 1181225,39,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,pending,pending,4-3=pending,,,,,
 1181225,4,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,pending,pending,4-4=pending,,,,,
 1181225,5,36_4-2_1181225_0 36_4-2_1181225_1 37_4-2_1181225_0,pending,pending,4-1=pending,,,,,
@@ -11912,7 +11953,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1184393,34,37_4-3_1184393_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1184393,35,37_4-3_1184393_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1184393,36,37_4-3_1184393_0,searched,pending,4-2=searched,4-2=98,0,1,0,0
-1184393,38,37_4-3_1184393_0,pending,pending,4-3=pending,,,,,
+1184393,38,37_4-3_1184393_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1184393,39,37_4-3_1184393_0,pending,pending,4-3=pending,,,,,
 1184393,4,37_4-3_1184393_0,pending,pending,4-1=pending,,,,,
 1184393,5,37_4-3_1184393_0,pending,pending,4-1=pending,,,,,
@@ -11955,7 +11996,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1184407,35,36_4-2_1184407_0 37_4-2_1184407_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1184407,36,37_4-2_1184407_0,positive,pending,4-2=searched,4-2=98,1,0,0,0
 1184407,37,36_4-2_1184407_0,positive,pending,4-2=searched,4-2=99,1,0,1,0
-1184407,38,36_4-2_1184407_0 37_4-2_1184407_0,pending,pending,4-3=pending,,,,,
+1184407,38,36_4-2_1184407_0 37_4-2_1184407_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1184407,39,36_4-2_1184407_0 37_4-2_1184407_0,pending,pending,4-3=pending,,,,,
 1184407,5,36_4-2_1184407_0 37_4-2_1184407_0,pending,pending,4-1=pending,,,,,
 1184407,6,36_4-2_1184407_0 37_4-2_1184407_0,pending,pending,4-1=pending,,,,,
@@ -12582,7 +12623,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1188265,34,37_4-2_1188265_0 37_4-2_1188265_1,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1188265,35,37_4-2_1188265_0 37_4-2_1188265_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1188265,36,37_4-2_1188265_0 37_4-2_1188265_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1188265,38,37_4-2_1188265_0 37_4-2_1188265_1,pending,pending,4-3=pending,,,,,
+1188265,38,37_4-2_1188265_0 37_4-2_1188265_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1188265,39,37_4-2_1188265_0 37_4-2_1188265_1,pending,pending,4-3=pending,,,,,
 1188265,4,37_4-2_1188265_0 37_4-2_1188265_1,pending,pending,4-4=pending,,,,,
 1188265,5,37_4-2_1188265_0 37_4-2_1188265_1,pending,pending,4-1=pending,,,,,
@@ -12623,7 +12664,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1188266,34,37_4-2_1188266_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1188266,35,37_4-2_1188266_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1188266,36,37_4-2_1188266_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1188266,38,37_4-2_1188266_0,pending,pending,4-3=pending,,,,,
+1188266,38,37_4-2_1188266_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1188266,39,37_4-2_1188266_0,pending,pending,4-3=pending,,,,,
 1188266,4,37_4-2_1188266_0,pending,pending,4-4=pending,,,,,
 1188266,5,37_4-2_1188266_0,pending,pending,4-1=pending,,,,,
@@ -12666,7 +12707,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1188352,35,36_4-2_1188352_0 37_4-3_1188352_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1188352,36,37_4-3_1188352_0,positive,pending,4-2=searched,4-2=98,1,0,0,0
 1188352,37,36_4-2_1188352_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-1188352,38,36_4-2_1188352_0 37_4-3_1188352_0,pending,pending,4-3=pending,,,,,
+1188352,38,36_4-2_1188352_0 37_4-3_1188352_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1188352,39,36_4-2_1188352_0 37_4-3_1188352_0,pending,pending,4-3=pending,,,,,
 1188352,4,36_4-2_1188352_0 37_4-3_1188352_0,pending,pending,4-1=pending,,,,,
 1188352,5,36_4-2_1188352_0 37_4-3_1188352_0,pending,pending,4-1=pending,,,,,
@@ -12730,7 +12771,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1188445,34,36_4-3_1188445_0 36_4-3_1188445_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1188445,35,36_4-3_1188445_0 36_4-3_1188445_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1188445,37,36_4-3_1188445_0 36_4-3_1188445_1,searched,pending,4-3=searched,4-3=99,0,0,0,1
-1188445,38,36_4-3_1188445_0 36_4-3_1188445_1,pending,pending,4-3=pending,,,,,
+1188445,38,36_4-3_1188445_0 36_4-3_1188445_1,searched,pending,4-3=searched,4-3=105,0,0,0,1
 1188445,39,36_4-3_1188445_0 36_4-3_1188445_1,pending,pending,4-3=pending,,,,,
 1188445,4,36_4-3_1188445_0 36_4-3_1188445_1,pending,pending,4-1=pending,,,,,
 1188445,5,36_4-3_1188445_0 36_4-3_1188445_1,pending,pending,4-1=pending,,,,,
@@ -12770,7 +12811,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1188482,34,37_4-3_1188482_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1188482,35,37_4-3_1188482_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1188482,36,37_4-3_1188482_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1188482,38,37_4-3_1188482_0,pending,pending,4-3=pending,,,,,
+1188482,38,37_4-3_1188482_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1188482,39,37_4-3_1188482_0,pending,pending,4-3=pending,,,,,
 1188482,4,37_4-3_1188482_0,pending,pending,4-1=pending,,,,,
 1188482,5,37_4-3_1188482_0,pending,pending,4-1=pending,,,,,
@@ -13314,7 +13355,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1206210,34,37_4-3_1206210_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1206210,35,37_4-3_1206210_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1206210,36,37_4-3_1206210_0,excluded,pending,4-3=edge,,,,,
-1206210,38,37_4-3_1206210_0,pending,pending,4-3=pending,,,,,
+1206210,38,37_4-3_1206210_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1206210,4,37_4-3_1206210_0,pending,pending,4-1=pending,,,,,
 1206210,5,37_4-3_1206210_0,pending,pending,4-1=pending,,,,,
 1206210,6,37_4-3_1206210_0,pending,pending,4-2=pending,,,,,
@@ -13354,7 +13395,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1206243,34,37_4-3_1206243_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1206243,35,37_4-3_1206243_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1206243,36,37_4-3_1206243_0,searched,pending,4-2=searched,4-2=98,0,1,0,0
-1206243,38,37_4-3_1206243_0,pending,pending,4-3=pending,,,,,
+1206243,38,37_4-3_1206243_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1206243,39,37_4-3_1206243_0,pending,pending,4-3=pending,,,,,
 1206243,4,37_4-3_1206243_0,pending,pending,4-1=pending,,,,,
 1206243,5,37_4-3_1206243_0,pending,pending,4-1=pending,,,,,
@@ -14583,7 +14624,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1261844,34,37_4-2_1261844_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1261844,35,37_4-2_1261844_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1261844,36,37_4-2_1261844_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1261844,38,37_4-2_1261844_0,pending,pending,4-3=pending,,,,,
+1261844,38,37_4-2_1261844_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1261844,39,37_4-2_1261844_0,pending,pending,4-3=pending,,,,,
 1261844,4,37_4-2_1261844_0,pending,pending,4-4=pending,,,,,
 1261844,5,37_4-2_1261844_0,pending,pending,4-1=pending,,,,,
@@ -14758,7 +14799,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1262306,33,37_4-3_1262306_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 1262306,34,37_4-3_1262306_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1262306,36,37_4-3_1262306_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-1262306,38,37_4-3_1262306_0,pending,pending,4-3=pending,,,,,
+1262306,38,37_4-3_1262306_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1262306,4,37_4-3_1262306_0,pending,pending,4-1=pending,,,,,
 1262306,5,37_4-3_1262306_0,pending,pending,3-4=pending,,,,,
 1262306,6,37_4-3_1262306_0,pending,pending,4-2=pending,,,,,
@@ -15047,7 +15088,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1263079,34,36_4-2_1263079_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1263079,35,36_4-2_1263079_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1263079,37,36_4-2_1263079_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-1263079,38,36_4-2_1263079_0,pending,pending,4-3=pending,,,,,
+1263079,38,36_4-2_1263079_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1263079,39,36_4-2_1263079_0,pending,pending,4-3=pending,,,,,
 1263079,4,36_4-2_1263079_0,pending,pending,4-1=pending,,,,,
 1263079,5,36_4-2_1263079_0,pending,pending,4-1=pending,,,,,
@@ -15571,7 +15612,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1263865,34,37_4-3_1263865_0 37_4-3_1263865_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1263865,35,37_4-3_1263865_0 37_4-3_1263865_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1263865,36,37_4-3_1263865_0 37_4-3_1263865_1,searched,pending,4-3=searched,4-3=98,0,1,0,0
-1263865,38,37_4-3_1263865_0 37_4-3_1263865_1,pending,pending,4-3=pending,,,,,
+1263865,38,37_4-3_1263865_0 37_4-3_1263865_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1263865,39,37_4-3_1263865_0 37_4-3_1263865_1,pending,pending,4-4=pending,,,,,
 1263865,4,37_4-3_1263865_0 37_4-3_1263865_1,pending,pending,4-1=pending,,,,,
 1263865,5,37_4-3_1263865_0 37_4-3_1263865_1,pending,pending,4-1=pending,,,,,
@@ -15658,7 +15699,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1263992,34,37_4-2_1263992_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1263992,35,37_4-2_1263992_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1263992,36,37_4-2_1263992_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1263992,38,37_4-2_1263992_0,pending,pending,4-3=pending,,,,,
+1263992,38,37_4-2_1263992_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1263992,39,37_4-2_1263992_0,pending,pending,4-3=pending,,,,,
 1263992,4,37_4-2_1263992_0,pending,pending,4-1=pending,,,,,
 1263992,5,37_4-2_1263992_0,pending,pending,4-1=pending,,,,,
@@ -16373,7 +16414,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1269415,34,37_4-2_1269415_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1269415,35,37_4-2_1269415_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1269415,36,37_4-2_1269415_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1269415,38,37_4-2_1269415_0,pending,pending,4-3=pending,,,,,
+1269415,38,37_4-2_1269415_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1269415,39,37_4-2_1269415_0,pending,pending,4-3=pending,,,,,
 1269415,4,37_4-2_1269415_0,pending,pending,4-1=pending,,,,,
 1269415,5,37_4-2_1269415_0,pending,pending,4-1=pending,,,,,
@@ -16660,7 +16701,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1274580,34,36_4-2_1274580_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1274580,35,36_4-2_1274580_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1274580,37,36_4-2_1274580_0,searched,pending,4-3=searched,4-3=99,0,1,0,0
-1274580,38,36_4-2_1274580_0,pending,pending,4-3=pending,,,,,
+1274580,38,36_4-2_1274580_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1274580,39,36_4-2_1274580_0,pending,pending,4-3=pending,,,,,
 1274580,4,36_4-2_1274580_0,pending,pending,4-1=pending,,,,,
 1274580,5,36_4-2_1274580_0,pending,pending,4-1=pending,,,,,
@@ -16740,7 +16781,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1274592,34,37_4-2_1274592_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1274592,35,37_4-2_1274592_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1274592,36,37_4-2_1274592_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1274592,38,37_4-2_1274592_0,pending,pending,4-3=pending,,,,,
+1274592,38,37_4-2_1274592_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1274592,39,37_4-2_1274592_0,pending,pending,4-3=pending,,,,,
 1274592,4,37_4-2_1274592_0,pending,pending,4-4=pending,,,,,
 1274592,5,37_4-2_1274592_0,pending,pending,4-1=pending,,,,,
@@ -17153,7 +17194,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1277484,34,36_4-3_1277484_0 37_4-3_1277484_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1277484,36,37_4-3_1277484_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 1277484,37,36_4-3_1277484_0,positive,pending,4-3=searched,4-3=99,1,2,0,0
-1277484,38,36_4-3_1277484_0 37_4-3_1277484_0,pending,pending,4-3=pending,,,,,
+1277484,38,36_4-3_1277484_0 37_4-3_1277484_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1277484,39,36_4-3_1277484_0 37_4-3_1277484_0,pending,pending,4-4=pending,,,,,
 1277484,4,36_4-3_1277484_0 37_4-3_1277484_0,pending,pending,4-1=pending,,,,,
 1277484,6,36_4-3_1277484_0 37_4-3_1277484_0,pending,pending,4-2=pending,,,,,
@@ -17189,7 +17230,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1277556,32,36_4-2_1277556_0,pending,pending,4-1=pending,,,,,
 1277556,33,36_4-2_1277556_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 1277556,35,36_4-2_1277556_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-1277556,38,36_4-2_1277556_0,pending,pending,4-3=pending,,,,,
+1277556,38,36_4-2_1277556_0,excluded,pending,4-3=edge,,,,,
 1277556,39,36_4-2_1277556_0,pending,pending,4-3=pending,,,,,
 1277556,5,36_4-2_1277556_0,pending,pending,4-1=pending,,,,,
 1277556,6,36_4-2_1277556_0,pending,pending,4-1=pending,,,,,
@@ -18194,7 +18235,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1281984,34,37_4-3_1281984_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1281984,35,37_4-3_1281984_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1281984,36,37_4-3_1281984_0,excluded,pending,4-3=edge,,,,,
-1281984,38,37_4-3_1281984_0,pending,pending,4-3=pending,,,,,
+1281984,38,37_4-3_1281984_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1281984,39,37_4-3_1281984_0,pending,pending,4-3=pending,,,,,
 1281984,4,37_4-3_1281984_0,pending,pending,4-1=pending,,,,,
 1281984,5,37_4-3_1281984_0,pending,pending,4-1=pending,,,,,
@@ -18320,7 +18361,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1282617,34,37_4-3_1282617_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1282617,35,37_4-3_1282617_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1282617,36,37_4-3_1282617_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1282617,38,37_4-3_1282617_0,pending,pending,4-3=pending,,,,,
+1282617,38,37_4-3_1282617_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1282617,39,37_4-3_1282617_0,pending,pending,4-3=pending,,,,,
 1282617,4,37_4-3_1282617_0,pending,pending,4-1=pending,,,,,
 1282617,5,37_4-3_1282617_0,pending,pending,4-1=pending,,,,,
@@ -20603,7 +20644,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1308026,34,37_4-3_1308026_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1308026,35,37_4-3_1308026_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1308026,36,37_4-3_1308026_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-1308026,38,37_4-3_1308026_0,pending,pending,4-3=pending,,,,,
+1308026,38,37_4-3_1308026_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1308026,39,37_4-3_1308026_0,pending,pending,4-4=pending,,,,,
 1308026,4,37_4-3_1308026_0,pending,pending,4-1=pending,,,,,
 1308026,5,37_4-3_1308026_0,pending,pending,4-1=pending,,,,,
@@ -23605,7 +23646,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1329159,34,37_4-3_1329159_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1329159,35,37_4-3_1329159_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1329159,36,37_4-3_1329159_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-1329159,38,37_4-3_1329159_0,pending,pending,4-3=pending,,,,,
+1329159,38,37_4-3_1329159_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1329159,39,37_4-3_1329159_0,pending,pending,4-3=pending,,,,,
 1329159,4,37_4-3_1329159_0,pending,pending,4-1=pending,,,,,
 1329159,5,37_4-3_1329159_0,pending,pending,4-1=pending,,,,,
@@ -23641,7 +23682,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1329175,34,37_4-3_1329175_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1329175,35,37_4-3_1329175_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1329175,36,37_4-3_1329175_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1329175,38,37_4-3_1329175_0,pending,pending,4-3=pending,,,,,
+1329175,38,37_4-3_1329175_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1329175,39,37_4-3_1329175_0,pending,pending,4-3=pending,,,,,
 1329175,4,37_4-3_1329175_0,pending,pending,4-1=pending,,,,,
 1329175,5,37_4-3_1329175_0,pending,pending,4-1=pending,,,,,
@@ -23681,7 +23722,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1329189,34,36_4-2_1329189_0 36_4-2_1329189_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1329189,35,36_4-2_1329189_0 36_4-2_1329189_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1329189,37,36_4-2_1329189_0 36_4-2_1329189_1,searched,pending,4-3=searched,4-3=99,0,0,0,1
-1329189,38,36_4-2_1329189_0 36_4-2_1329189_1,pending,pending,4-3=pending,,,,,
+1329189,38,36_4-2_1329189_0 36_4-2_1329189_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1329189,39,36_4-2_1329189_0 36_4-2_1329189_1,pending,pending,4-3=pending,,,,,
 1329189,4,36_4-2_1329189_0 36_4-2_1329189_1,pending,pending,4-1=pending,,,,,
 1329189,5,36_4-2_1329189_0 36_4-2_1329189_1,pending,pending,4-1=pending,,,,,
@@ -23801,7 +23842,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1329207,33,36_4-2_1329207_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 1329207,35,36_4-2_1329207_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1329207,37,36_4-2_1329207_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-1329207,38,36_4-2_1329207_0,pending,pending,4-3=pending,,,,,
+1329207,38,36_4-2_1329207_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1329207,39,36_4-2_1329207_0,pending,pending,4-3=pending,,,,,
 1329207,5,36_4-2_1329207_0,pending,pending,4-1=pending,,,,,
 1329207,6,36_4-2_1329207_0,pending,pending,4-1=pending,,,,,
@@ -24831,7 +24872,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1332548,34,37_4-2_1332548_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1332548,35,37_4-2_1332548_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1332548,36,37_4-2_1332548_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-1332548,38,37_4-2_1332548_0,pending,pending,4-3=pending,,,,,
+1332548,38,37_4-2_1332548_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1332548,39,37_4-2_1332548_0,pending,pending,4-3=pending,,,,,
 1332548,4,37_4-2_1332548_0,pending,pending,4-4=pending,,,,,
 1332548,5,37_4-2_1332548_0,pending,pending,4-1=pending,,,,,
@@ -25544,7 +25585,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1349396,33,36_4-2_1349396_0,searched,pending,3-4=searched,3-4=99,0,0,0,0
 1349396,34,36_4-2_1349396_0,searched,pending,3-3=searched,3-3=98,0,0,0,0
 1349396,35,36_4-2_1349396_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-1349396,38,36_4-2_1349396_0,pending,pending,4-3=pending,,,,,
+1349396,38,36_4-2_1349396_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1349396,39,36_4-2_1349396_0,pending,pending,4-3=pending,,,,,
 1349396,4,36_4-2_1349396_0,pending,pending,4-1=pending,,,,,
 1349396,5,36_4-2_1349396_0,pending,pending,4-1=pending,,,,,
@@ -25779,7 +25820,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1351472,34,36_4-2_1351472_0 36_4-2_1351472_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 1351472,35,36_4-2_1351472_0 36_4-2_1351472_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1351472,37,36_4-2_1351472_0 36_4-2_1351472_1,searched,pending,4-3=searched,4-3=99,0,1,0,1
-1351472,38,36_4-2_1351472_0 36_4-2_1351472_1,pending,pending,4-3=pending,,,,,
+1351472,38,36_4-2_1351472_0 36_4-2_1351472_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1351472,39,36_4-2_1351472_0 36_4-2_1351472_1,pending,pending,4-3=pending,,,,,
 1351472,4,36_4-2_1351472_0 36_4-2_1351472_1,pending,pending,4-1=pending,,,,,
 1351472,5,36_4-2_1351472_0 36_4-2_1351472_1,pending,pending,4-1=pending,,,,,
@@ -25818,7 +25859,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 1351479,34,36_4-2_1351479_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 1351479,35,36_4-2_1351479_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 1351479,37,36_4-2_1351479_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-1351479,38,36_4-2_1351479_0,pending,pending,4-3=pending,,,,,
+1351479,38,36_4-2_1351479_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 1351479,39,36_4-2_1351479_0,pending,pending,4-3=pending,,,,,
 1351479,4,36_4-2_1351479_0,pending,pending,4-4=pending,,,,,
 1351479,5,36_4-2_1351479_0,pending,pending,4-1=pending,,,,,
@@ -26485,6 +26526,15 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 15148019,102,38_1-2_15148019_0,pending,pending,1-2=pending,,,,,
 15148019,11,38_1-2_15148019_0,pending,pending,1-2=pending,,,,,
 15148019,65,38_1-2_15148019_0,pending,pending,1-4=pending,,,,,
+15173956,11,38_1-3_15173956_0,pending,pending,1-3=pending,,,,,
+15173956,65,38_1-3_15173956_0,pending,pending,1-4=pending,,,,,
+15173956,91,38_1-3_15173956_0,pending,pending,3-2=pending,,,,,
+15173968,11,38_1-3_15173968_0,pending,pending,1-3=pending,,,,,
+15173968,65,38_1-3_15173968_0,pending,pending,1-4=pending,,,,,
+15173968,91,38_1-3_15173968_0,pending,pending,3-2=pending,,,,,
+15173970,11,38_1-3_15173970_0,pending,pending,1-3=pending,,,,,
+15173970,65,38_1-3_15173970_0,pending,pending,1-4=pending,,,,,
+15173970,91,38_1-3_15173970_0,pending,pending,3-2=pending,,,,,
 15191234,102,38_1-2_15191234_0,pending,pending,1-2=pending,,,,,
 15191234,103,38_1-2_15191234_0,pending,pending,1-4=pending,,,,,
 15191234,11,38_1-2_15191234_0,pending,pending,1-2=pending,,,,,
@@ -26513,12 +26563,19 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 15258166,103,38_1-2_15258166_0,pending,pending,1-4=pending,,,,,
 15258166,11,38_1-2_15258166_0,pending,pending,1-2=pending,,,,,
 15258166,65,38_1-2_15258166_0,pending,pending,1-1=pending,,,,,
+15268365,11,38_1-3_15268365_0,pending,pending,1-3=pending,,,,,
+15268365,65,38_1-3_15268365_0,pending,pending,1-4=pending,,,,,
+15297230,11,38_1-3_15297230_0,pending,pending,1-3=pending,,,,,
+15297230,65,38_1-3_15297230_0,pending,pending,1-4=pending,,,,,
+15297230,91,38_1-3_15297230_0,pending,pending,3-2=pending,,,,,
 15315615,102,38_1-2_15315615_0,pending,pending,1-2=pending,,,,,
 15315615,103,38_1-2_15315615_0,pending,pending,1-4=pending,,,,,
 15315615,11,38_1-2_15315615_0,pending,pending,1-2=pending,,,,,
 15315615,65,38_1-2_15315615_0,pending,pending,1-1=pending,,,,,
 15356094,103,38_1-2_15356094_0,pending,pending,1-4=pending,,,,,
 15356094,11,38_1-2_15356094_0,pending,pending,1-2=pending,,,,,
+15369433,11,38_1-3_15369433_0,pending,pending,1-3=pending,,,,,
+15369433,65,38_1-3_15369433_0,pending,pending,1-4=pending,,,,,
 15431491,103,38_1-2_15431491_0,pending,pending,1-4=pending,,,,,
 15431491,11,38_1-2_15431491_0,pending,pending,1-2=pending,,,,,
 15431620,103,38_1-2_15431620_0,pending,pending,1-4=pending,,,,,
@@ -26538,6 +26595,34 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 15469232,103,38_1-2_15469232_0,pending,pending,1-4=pending,,,,,
 15469232,11,38_1-2_15469232_0,pending,pending,1-2=pending,,,,,
 15469232,65,38_1-2_15469232_0,pending,pending,1-3=pending,,,,,
+15530210,65,38_1-3_15530210_0,pending,pending,1-3=pending,,,,,
+15530407,11,38_1-3_15530407_0,pending,pending,1-3=pending,,,,,
+15530407,65,38_1-3_15530407_0,pending,pending,1-4=pending,,,,,
+15573990,65,38_1-3_15573990_0,pending,pending,1-3=pending,,,,,
+15574992,11,38_1-3_15574992_0,pending,pending,1-3=pending,,,,,
+15575446,65,38_1-3_15575446_0,pending,pending,1-3=pending,,,,,
+15586373,65,38_1-3_15586373_0,pending,pending,1-3=pending,,,,,
+15586373,91,38_1-3_15586373_0,pending,pending,3-2=pending,,,,,
+15771952,12,38_1-3_15771952_0,pending,pending,1-4=pending,,,,,
+15771952,65,38_1-3_15771952_0,pending,pending,1-3=pending,,,,,
+15773412,12,38_1-3_15773412_0,pending,pending,1-4=pending,,,,,
+15773412,65,38_1-3_15773412_0,pending,pending,1-3=pending,,,,,
+15773412,91,38_1-3_15773412_0,pending,pending,3-3=pending,,,,,
+15779466,65,38_1-3_15779466_0,pending,pending,1-3=pending,,,,,
+15779466,91,38_1-3_15779466_0,pending,pending,3-2=pending,,,,,
+15881366,12,38_1-3_15881366_0,pending,pending,1-4=pending,,,,,
+15881366,91,38_1-3_15881366_0,pending,pending,3-3=pending,,,,,
+15965247,12,38_1-3_15965247_0,pending,pending,1-4=pending,,,,,
+15965247,91,38_1-3_15965247_0,pending,pending,3-3=pending,,,,,
+15966123,12,38_1-3_15966123_0,pending,pending,1-4=pending,,,,,
+15966123,65,38_1-3_15966123_0,pending,pending,1-3=pending,,,,,
+15966123,91,38_1-3_15966123_0,pending,pending,3-3=pending,,,,,
+15966162,12,38_1-3_15966162_0,pending,pending,1-4=pending,,,,,
+15966162,65,38_1-3_15966162_0,pending,pending,1-3=pending,,,,,
+15966162,91,38_1-3_15966162_0,pending,pending,3-3=pending,,,,,
+15968088,12,38_1-3_15968088_0,pending,pending,1-4=pending,,,,,
+15968088,65,38_1-3_15968088_0,pending,pending,1-3=pending,,,,,
+15968088,91,38_1-3_15968088_0,pending,pending,3-3=pending,,,,,
 1688472,1,38_4-4_1688472_0,pending,pending,4-1=pending,,,,,
 1688472,11,38_4-4_1688472_0,pending,pending,4-4=pending,,,,,
 1688472,12,38_4-4_1688472_0,pending,pending,4-4=pending,,,,,
@@ -26602,7 +26687,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2014494,34,36_4-3_2014494_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2014494,35,36_4-3_2014494_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2014494,37,36_4-3_2014494_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-2014494,38,36_4-3_2014494_0,pending,pending,4-3=pending,,,,,
+2014494,38,36_4-3_2014494_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2014494,4,36_4-3_2014494_0,pending,pending,4-1=pending,,,,,
 2014494,5,36_4-3_2014494_0,pending,pending,4-1=pending,,,,,
 2014494,6,36_4-3_2014494_0,pending,pending,4-2=pending,,,,,
@@ -26677,7 +26762,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2014632,33,37_4-3_2014632_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 2014632,34,37_4-3_2014632_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2014632,36,37_4-3_2014632_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-2014632,38,37_4-3_2014632_0,pending,pending,4-3=pending,,,,,
+2014632,38,37_4-3_2014632_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2014632,39,37_4-3_2014632_0,pending,pending,4-4=pending,,,,,
 2014632,4,37_4-3_2014632_0,pending,pending,4-1=pending,,,,,
 2014632,6,37_4-3_2014632_0,pending,pending,4-2=pending,,,,,
@@ -26844,7 +26929,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2014875,34,36_4-3_2014875_0,searched,pending,4-2=searched,4-2=98,0,1,0,0
 2014875,35,36_4-3_2014875_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2014875,37,36_4-3_2014875_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-2014875,38,36_4-3_2014875_0,pending,pending,4-3=pending,,,,,
+2014875,38,36_4-3_2014875_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2014875,4,36_4-3_2014875_0,pending,pending,4-1=pending,,,,,
 2014875,5,36_4-3_2014875_0,pending,pending,3-4=pending 4-1=pending,,,,,
 2014875,6,36_4-3_2014875_0,pending,pending,4-2=pending,,,,,
@@ -26868,6 +26953,8 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2014926,64,38_2-1_2014926_0,pending,pending,2-2=pending,,,,,
 2014926,65,38_2-1_2014926_0,pending,pending,2-1=pending,,,,,
 2014926,99,38_2-1_2014926_0,pending,pending,4-1=pending,,,,,
+2014955,11,38_1-3_2014955_0,pending,pending,1-3=pending,,,,,
+2014955,65,38_1-3_2014955_0,pending,pending,1-4=pending,,,,,
 2014958,1,38_4-4_2014958_0,pending,pending,4-1=pending,,,,,
 2014958,10,38_4-4_2014958_0,pending,pending,4-4=pending,,,,,
 2014958,11,38_4-4_2014958_0,pending,pending,4-4=pending,,,,,
@@ -27053,7 +27140,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2015042,33,36_4-2_2015042_0,searched,pending,3-4=searched,3-4=99,0,0,0,0
 2015042,34,36_4-2_2015042_0,searched,pending,3-3=searched,3-3=98,0,0,0,0
 2015042,35,36_4-2_2015042_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-2015042,38,36_4-2_2015042_0,pending,pending,4-3=pending,,,,,
+2015042,38,36_4-2_2015042_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2015042,39,36_4-2_2015042_0,pending,pending,4-3=pending,,,,,
 2015042,5,36_4-2_2015042_0,pending,pending,4-1=pending,,,,,
 2015042,6,36_4-2_2015042_0,pending,pending,3-4=pending,,,,,
@@ -27178,7 +27265,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2015134,34,37_4-3_2015134_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2015134,35,37_4-3_2015134_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2015134,36,37_4-3_2015134_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-2015134,38,37_4-3_2015134_0,pending,pending,4-3=pending,,,,,
+2015134,38,37_4-3_2015134_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2015134,39,37_4-3_2015134_0,pending,pending,4-4=pending,,,,,
 2015134,4,37_4-3_2015134_0,pending,pending,4-1=pending,,,,,
 2015134,5,37_4-3_2015134_0,pending,pending,4-1=pending,,,,,
@@ -27219,7 +27306,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2015178,34,36_4-2_2015178_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 2015178,35,36_4-2_2015178_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2015178,37,36_4-2_2015178_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-2015178,38,36_4-2_2015178_0,pending,pending,4-3=pending,,,,,
+2015178,38,36_4-2_2015178_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2015178,39,36_4-2_2015178_0,pending,pending,4-3=pending,,,,,
 2015178,4,36_4-2_2015178_0,pending,pending,4-4=pending,,,,,
 2015178,5,36_4-2_2015178_0,pending,pending,4-1=pending,,,,,
@@ -27826,7 +27913,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2139923,35,36_4-3_2139923_0 37_4-3_2139923_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2139923,36,37_4-3_2139923_0,positive,pending,4-3=searched,4-3=98,1,0,0,1
 2139923,37,36_4-3_2139923_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-2139923,38,36_4-3_2139923_0 37_4-3_2139923_0,pending,pending,4-3=pending,,,,,
+2139923,38,36_4-3_2139923_0 37_4-3_2139923_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 2139923,39,36_4-3_2139923_0 37_4-3_2139923_0,pending,pending,4-4=pending,,,,,
 2139923,4,36_4-3_2139923_0 37_4-3_2139923_0,pending,pending,4-1=pending,,,,,
 2139923,6,36_4-3_2139923_0 37_4-3_2139923_0,pending,pending,4-2=pending,,,,,
@@ -27869,7 +27956,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2140367,35,36_4-3_2140367_0 37_4-3_2140367_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2140367,36,37_4-3_2140367_0,positive,pending,4-3=searched,4-3=98,1,1,1,1
 2140367,37,36_4-3_2140367_0,positive,pending,4-3=searched,4-3=99,1,0,0,1
-2140367,38,36_4-3_2140367_0 37_4-3_2140367_0,pending,pending,4-3=pending,,,,,
+2140367,38,36_4-3_2140367_0 37_4-3_2140367_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2140367,39,36_4-3_2140367_0 37_4-3_2140367_0,pending,pending,4-4=pending,,,,,
 2140367,4,36_4-3_2140367_0 37_4-3_2140367_0,pending,pending,4-1=pending,,,,,
 2140367,5,36_4-3_2140367_0 37_4-3_2140367_0,pending,pending,4-1=pending,,,,,
@@ -27910,7 +27997,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2140528,35,36_4-3_2140528_0 37_4-3_2140528_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2140528,36,37_4-3_2140528_0,positive,pending,4-3=searched,4-3=98,1,0,0,1
 2140528,37,36_4-3_2140528_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-2140528,38,36_4-3_2140528_0 37_4-3_2140528_0,pending,pending,4-3=pending,,,,,
+2140528,38,36_4-3_2140528_0 37_4-3_2140528_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2140528,39,36_4-3_2140528_0 37_4-3_2140528_0,pending,pending,4-4=pending,,,,,
 2140528,4,36_4-3_2140528_0 37_4-3_2140528_0,pending,pending,4-1=pending,,,,,
 2140528,5,36_4-3_2140528_0 37_4-3_2140528_0,pending,pending,4-1=pending,,,,,
@@ -27953,7 +28040,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2141065,33,37_4-3_2141065_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 2141065,34,37_4-3_2141065_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2141065,35,37_4-3_2141065_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-2141065,38,37_4-3_2141065_0,pending,pending,4-3=pending,,,,,
+2141065,38,37_4-3_2141065_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2141065,39,37_4-3_2141065_0,pending,pending,4-3=pending,,,,,
 2141065,4,37_4-3_2141065_0,pending,pending,4-1=pending,,,,,
 2141065,5,37_4-3_2141065_0,pending,pending,4-1=pending,,,,,
@@ -27997,7 +28084,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2141182,35,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2141182,36,37_4-3_2141182_0,positive,pending,4-3=searched,4-3=98,2,0,0,0
 2141182,37,36_4-3_2141182_0 36_4-3_2141182_1,positive,pending,4-3=searched,4-3=99,1,0,0,0
-2141182,38,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,pending,pending,4-3=pending,,,,,
+2141182,38,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2141182,39,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,pending,pending,4-3=pending,,,,,
 2141182,4,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,pending,pending,4-1=pending,,,,,
 2141182,5,36_4-3_2141182_0 36_4-3_2141182_1 37_4-3_2141182_0,pending,pending,4-1=pending,,,,,
@@ -28073,7 +28160,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2142303,33,36_4-2_2142303_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 2142303,34,36_4-2_2142303_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2142303,35,36_4-2_2142303_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-2142303,38,36_4-2_2142303_0,pending,pending,4-3=pending,,,,,
+2142303,38,36_4-2_2142303_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2142303,39,36_4-2_2142303_0,pending,pending,4-3=pending,,,,,
 2142303,4,36_4-2_2142303_0,pending,pending,4-1=pending,,,,,
 2142303,5,36_4-2_2142303_0,pending,pending,4-1=pending,,,,,
@@ -28117,7 +28204,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 2142682,34,37_4-2_2142682_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 2142682,35,37_4-2_2142682_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 2142682,36,37_4-2_2142682_0,searched,pending,4-2=searched,4-2=98,0,1,0,0
-2142682,38,37_4-2_2142682_0,pending,pending,4-3=pending,,,,,
+2142682,38,37_4-2_2142682_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 2142682,39,37_4-2_2142682_0,pending,pending,4-3=pending,,,,,
 2142682,4,37_4-2_2142682_0,pending,pending,4-1=pending,,,,,
 2142682,5,37_4-2_2142682_0,pending,pending,4-1=pending,,,,,
@@ -28234,7 +28321,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 22193981,33,37_4-2_22193981_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 22193981,35,37_4-2_22193981_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 22193981,36,37_4-2_22193981_0,searched,pending,4-2=searched,4-2=98,0,1,0,0
-22193981,38,37_4-2_22193981_0,pending,pending,4-3=pending,,,,,
+22193981,38,37_4-2_22193981_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 22193981,39,37_4-2_22193981_0,pending,pending,4-3=pending,,,,,
 22193981,5,37_4-2_22193981_0,pending,pending,4-1=pending,,,,,
 22193981,6,37_4-2_22193981_0,pending,pending,4-1=pending,,,,,
@@ -54917,7 +55004,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 6977308,34,37_4-3_6977308_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 6977308,35,37_4-3_6977308_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 6977308,36,37_4-3_6977308_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-6977308,38,37_4-3_6977308_0,pending,pending,4-3=pending,,,,,
+6977308,38,37_4-3_6977308_0,positive,pending,4-3=searched,4-3=105,2,0,0,1
 6977308,39,37_4-3_6977308_0,pending,pending,4-4=pending,,,,,
 6977308,4,37_4-3_6977308_0,pending,pending,4-1=pending,,,,,
 6977308,5,37_4-3_6977308_0,pending,pending,4-2=pending,,,,,
@@ -54955,7 +55042,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 6978018,34,37_4-3_6978018_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 6978018,35,37_4-3_6978018_0,excluded,pending,4-3=edge,,,,,
 6978018,36,37_4-3_6978018_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-6978018,38,37_4-3_6978018_0,pending,pending,4-3=pending,,,,,
+6978018,38,37_4-3_6978018_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 6978018,39,37_4-3_6978018_0,pending,pending,4-4=pending,,,,,
 6978018,4,37_4-3_6978018_0,pending,pending,4-1=pending,,,,,
 6978018,5,37_4-3_6978018_0,pending,pending,3-3=pending 4-2=pending,,,,,
@@ -54993,7 +55080,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 6978041,34,37_4-3_6978041_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 6978041,35,37_4-3_6978041_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 6978041,36,37_4-3_6978041_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-6978041,38,37_4-3_6978041_0,pending,pending,4-3=pending,,,,,
+6978041,38,37_4-3_6978041_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 6978041,39,37_4-3_6978041_0,pending,pending,4-4=pending,,,,,
 6978041,4,37_4-3_6978041_0,pending,pending,4-1=pending,,,,,
 6978041,5,37_4-3_6978041_0,pending,pending,3-3=pending 4-2=pending,,,,,
@@ -65067,7 +65154,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7101219,33,37_4-3_7101219_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7101219,34,37_4-3_7101219_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7101219,36,37_4-3_7101219_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-7101219,38,37_4-3_7101219_0,pending,pending,4-3=pending,,,,,
+7101219,38,37_4-3_7101219_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7101219,39,37_4-3_7101219_0,pending,pending,4-4=pending,,,,,
 7101219,4,37_4-3_7101219_0,pending,pending,4-1=pending,,,,,
 7101219,5,37_4-3_7101219_0,pending,pending,4-2=pending,,,,,
@@ -65108,7 +65195,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7101249,33,36_4-3_7101249_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7101249,34,36_4-3_7101249_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7101249,37,36_4-3_7101249_0,searched,pending,4-3=searched,4-3=99,0,0,1,0
-7101249,38,36_4-3_7101249_0,pending,pending,4-3=pending,,,,,
+7101249,38,36_4-3_7101249_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7101249,39,36_4-3_7101249_0,pending,pending,4-4=pending,,,,,
 7101249,4,36_4-3_7101249_0,pending,pending,4-1=pending,,,,,
 7101249,5,36_4-3_7101249_0,pending,pending,4-2=pending,,,,,
@@ -65151,7 +65238,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7118483,35,36_4-3_7118483_0 37_4-3_7118483_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7118483,36,37_4-3_7118483_0,positive,pending,4-3=searched,4-3=98,1,0,1,1
 7118483,37,36_4-3_7118483_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-7118483,38,36_4-3_7118483_0 37_4-3_7118483_0,pending,pending,4-3=pending,,,,,
+7118483,38,36_4-3_7118483_0 37_4-3_7118483_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7118483,39,36_4-3_7118483_0 37_4-3_7118483_0,pending,pending,4-4=pending,,,,,
 7118483,4,36_4-3_7118483_0 37_4-3_7118483_0,pending,pending,4-1=pending,,,,,
 7118483,5,36_4-3_7118483_0 37_4-3_7118483_0,pending,pending,4-2=pending,,,,,
@@ -67037,7 +67124,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7132422,34,37_4-3_7132422_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7132422,35,37_4-3_7132422_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7132422,36,37_4-3_7132422_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7132422,38,37_4-3_7132422_0,pending,pending,4-3=pending,,,,,
+7132422,38,37_4-3_7132422_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7132422,39,37_4-3_7132422_0,pending,pending,4-4=pending,,,,,
 7132422,4,37_4-3_7132422_0,pending,pending,4-1=pending,,,,,
 7132422,5,37_4-3_7132422_0,pending,pending,4-2=pending,,,,,
@@ -67215,7 +67302,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7151260,34,36_4-3_7151260_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7151260,35,36_4-3_7151260_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7151260,37,36_4-3_7151260_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7151260,38,36_4-3_7151260_0,pending,pending,4-3=pending,,,,,
+7151260,38,36_4-3_7151260_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7151260,39,36_4-3_7151260_0,pending,pending,4-4=pending,,,,,
 7151260,4,36_4-3_7151260_0,pending,pending,4-1=pending,,,,,
 7151260,5,36_4-3_7151260_0,pending,pending,4-2=pending,,,,,
@@ -68883,7 +68970,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7200392,35,36_4-3_7200392_0 37_4-3_7200392_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7200392,36,37_4-3_7200392_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7200392,37,36_4-3_7200392_0,positive,pending,4-3=searched,4-3=99,1,1,0,0
-7200392,38,36_4-3_7200392_0 37_4-3_7200392_0,pending,pending,4-3=pending,,,,,
+7200392,38,36_4-3_7200392_0 37_4-3_7200392_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7200392,39,36_4-3_7200392_0 37_4-3_7200392_0,pending,pending,4-4=pending,,,,,
 7200392,4,36_4-3_7200392_0 37_4-3_7200392_0,pending,pending,4-1=pending,,,,,
 7200392,5,36_4-3_7200392_0 37_4-3_7200392_0,pending,pending,4-2=pending,,,,,
@@ -70108,7 +70195,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7218278,34,36_4-3_7218278_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7218278,35,36_4-3_7218278_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7218278,37,36_4-3_7218278_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-7218278,38,36_4-3_7218278_0,pending,pending,4-3=pending,,,,,
+7218278,38,36_4-3_7218278_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7218278,39,36_4-3_7218278_0,pending,pending,4-4=pending,,,,,
 7218278,4,36_4-3_7218278_0,pending,pending,4-1=pending,,,,,
 7218278,6,36_4-3_7218278_0,pending,pending,4-2=pending,,,,,
@@ -71535,7 +71622,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7240265,34,37_4-3_7240265_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7240265,35,37_4-3_7240265_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7240265,36,37_4-3_7240265_0,searched,pending,4-3=searched,4-3=98,0,0,0,1
-7240265,38,37_4-3_7240265_0,pending,pending,4-3=pending,,,,,
+7240265,38,37_4-3_7240265_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7240265,39,37_4-3_7240265_0,pending,pending,4-4=pending,,,,,
 7240265,4,37_4-3_7240265_0,pending,pending,4-1=pending,,,,,
 7240265,6,37_4-3_7240265_0,pending,pending,4-2=pending,,,,,
@@ -71577,7 +71664,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7240649,33,37_4-3_7240649_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7240649,34,37_4-3_7240649_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7240649,36,37_4-3_7240649_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-7240649,38,37_4-3_7240649_0,pending,pending,4-3=pending,,,,,
+7240649,38,37_4-3_7240649_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7240649,39,37_4-3_7240649_0,pending,pending,4-4=pending,,,,,
 7240649,4,37_4-3_7240649_0,pending,pending,4-1=pending,,,,,
 7240649,6,37_4-3_7240649_0,pending,pending,4-2=pending,,,,,
@@ -71620,7 +71707,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7241182,34,37_4-3_7241182_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7241182,35,37_4-3_7241182_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7241182,36,37_4-3_7241182_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-7241182,38,37_4-3_7241182_0,pending,pending,4-3=pending,,,,,
+7241182,38,37_4-3_7241182_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7241182,39,37_4-3_7241182_0,pending,pending,4-4=pending,,,,,
 7241182,4,37_4-3_7241182_0,pending,pending,4-1=pending,,,,,
 7241182,6,37_4-3_7241182_0,pending,pending,4-2=pending,,,,,
@@ -71711,7 +71798,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7262856,33,37_4-3_7262856_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7262856,34,37_4-3_7262856_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7262856,36,37_4-3_7262856_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-7262856,38,37_4-3_7262856_0,pending,pending,4-3=pending,,,,,
+7262856,38,37_4-3_7262856_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7262856,39,37_4-3_7262856_0,pending,pending,4-4=pending,,,,,
 7262856,4,37_4-3_7262856_0,pending,pending,4-1=pending,,,,,
 7262856,5,37_4-3_7262856_0,pending,pending,4-2=pending,,,,,
@@ -71753,7 +71840,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7262975,33,37_4-3_7262975_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7262975,34,37_4-3_7262975_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7262975,36,37_4-3_7262975_0,searched,pending,4-3=searched,4-3=98,0,0,1,0
-7262975,38,37_4-3_7262975_0,pending,pending,4-3=pending,,,,,
+7262975,38,37_4-3_7262975_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7262975,39,37_4-3_7262975_0,pending,pending,4-4=pending,,,,,
 7262975,4,37_4-3_7262975_0,pending,pending,4-1=pending,,,,,
 7262975,5,37_4-3_7262975_0,pending,pending,4-2=pending,,,,,
@@ -71796,7 +71883,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7263559,34,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7263559,36,37_4-3_7263559_0 37_4-3_7263559_1,positive,pending,4-3=searched,4-3=98,1,0,1,1
 7263559,37,36_4-3_7263559_0,positive,pending,4-3=searched,4-3=99,2,1,0,0
-7263559,38,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,pending,pending,4-3=pending,,,,,
+7263559,38,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7263559,39,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,pending,pending,4-4=pending,,,,,
 7263559,4,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,pending,pending,4-1=pending,,,,,
 7263559,5,36_4-3_7263559_0 37_4-3_7263559_0 37_4-3_7263559_1,pending,pending,4-2=pending,,,,,
@@ -72153,7 +72240,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7287687,34,36_4-3_7287687_0 37_4-3_7287687_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7287687,36,37_4-3_7287687_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7287687,37,36_4-3_7287687_0,positive,pending,4-3=searched,4-3=99,1,1,1,0
-7287687,38,36_4-3_7287687_0 37_4-3_7287687_0,pending,pending,4-3=pending,,,,,
+7287687,38,36_4-3_7287687_0 37_4-3_7287687_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7287687,39,36_4-3_7287687_0 37_4-3_7287687_0,pending,pending,4-4=pending,,,,,
 7287687,4,36_4-3_7287687_0 37_4-3_7287687_0,pending,pending,4-1=pending,,,,,
 7287687,6,36_4-3_7287687_0 37_4-3_7287687_0,pending,pending,4-2=pending,,,,,
@@ -72194,7 +72281,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7287787,33,37_4-3_7287787_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7287787,34,37_4-3_7287787_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7287787,36,37_4-3_7287787_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7287787,38,37_4-3_7287787_0,pending,pending,4-3=pending,,,,,
+7287787,38,37_4-3_7287787_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7287787,39,37_4-3_7287787_0,pending,pending,4-4=pending,,,,,
 7287787,4,37_4-3_7287787_0,pending,pending,4-1=pending,,,,,
 7287787,5,37_4-3_7287787_0,pending,pending,4-2=pending,,,,,
@@ -72237,7 +72324,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7287822,35,36_4-3_7287822_0 37_4-3_7287822_0,excluded,pending,4-3=edge,,,,,
 7287822,36,37_4-3_7287822_0,positive,pending,4-3=searched,4-3=98,1,0,0,1
 7287822,37,36_4-3_7287822_0,positive,pending,4-3=searched,4-3=99,1,0,0,0
-7287822,38,36_4-3_7287822_0 37_4-3_7287822_0,pending,pending,4-3=pending,,,,,
+7287822,38,36_4-3_7287822_0 37_4-3_7287822_0,positive,pending,4-3=searched,4-3=105,1,0,0,1
 7287822,39,36_4-3_7287822_0 37_4-3_7287822_0,pending,pending,4-4=pending,,,,,
 7287822,4,36_4-3_7287822_0 37_4-3_7287822_0,pending,pending,4-1=pending,,,,,
 7287822,5,36_4-3_7287822_0 37_4-3_7287822_0,pending,pending,4-2=pending,,,,,
@@ -72281,7 +72368,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288369,35,36_4-3_7288369_0 37_4-3_7288369_0,excluded,pending,4-2=edge,,,,,
 7288369,36,37_4-3_7288369_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7288369,37,36_4-3_7288369_0,positive,pending,4-3=searched,4-3=99,1,1,1,0
-7288369,38,36_4-3_7288369_0 37_4-3_7288369_0,pending,pending,4-3=pending,,,,,
+7288369,38,36_4-3_7288369_0 37_4-3_7288369_0,searched,pending,4-3=searched,4-3=105,0,1,0,1
 7288369,39,36_4-3_7288369_0 37_4-3_7288369_0,pending,pending,4-4=pending,,,,,
 7288369,4,36_4-3_7288369_0 37_4-3_7288369_0,pending,pending,4-1=pending,,,,,
 7288369,6,36_4-3_7288369_0 37_4-3_7288369_0,pending,pending,4-2=pending,,,,,
@@ -72325,7 +72412,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288550,35,36_4-3_7288550_0 37_4-3_7288550_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7288550,36,37_4-3_7288550_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7288550,37,36_4-3_7288550_0,positive,pending,4-3=searched,4-3=99,1,0,0,0
-7288550,38,36_4-3_7288550_0 37_4-3_7288550_0,pending,pending,4-3=pending,,,,,
+7288550,38,36_4-3_7288550_0 37_4-3_7288550_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7288550,39,36_4-3_7288550_0 37_4-3_7288550_0,pending,pending,4-4=pending,,,,,
 7288550,4,36_4-3_7288550_0 37_4-3_7288550_0,pending,pending,4-1=pending,,,,,
 7288550,5,36_4-3_7288550_0 37_4-3_7288550_0,pending,pending,4-2=pending,,,,,
@@ -72368,7 +72455,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288734,35,36_4-3_7288734_0 37_4-3_7288734_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7288734,36,37_4-3_7288734_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7288734,37,36_4-3_7288734_0,positive,pending,4-3=searched,4-3=99,1,1,1,0
-7288734,38,36_4-3_7288734_0 37_4-3_7288734_0,pending,pending,4-3=pending,,,,,
+7288734,38,36_4-3_7288734_0 37_4-3_7288734_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7288734,39,36_4-3_7288734_0 37_4-3_7288734_0,pending,pending,4-4=pending,,,,,
 7288734,4,36_4-3_7288734_0 37_4-3_7288734_0,pending,pending,4-1=pending,,,,,
 7288734,6,36_4-3_7288734_0 37_4-3_7288734_0,pending,pending,4-2=pending,,,,,
@@ -72411,7 +72498,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288763,34,37_4-3_7288763_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7288763,35,37_4-3_7288763_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7288763,36,37_4-3_7288763_0,searched,pending,4-3=searched,4-3=98,0,0,1,0
-7288763,38,37_4-3_7288763_0,pending,pending,4-3=pending,,,,,
+7288763,38,37_4-3_7288763_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7288763,39,37_4-3_7288763_0,pending,pending,4-4=pending,,,,,
 7288763,4,37_4-3_7288763_0,pending,pending,4-1=pending,,,,,
 7288763,6,37_4-3_7288763_0,pending,pending,4-2=pending,,,,,
@@ -72453,7 +72540,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288796,34,37_4-3_7288796_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7288796,35,37_4-3_7288796_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7288796,36,37_4-3_7288796_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7288796,38,37_4-3_7288796_0,pending,pending,4-3=pending,,,,,
+7288796,38,37_4-3_7288796_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7288796,39,37_4-3_7288796_0,pending,pending,4-4=pending,,,,,
 7288796,4,37_4-3_7288796_0,pending,pending,4-1=pending,,,,,
 7288796,5,37_4-3_7288796_0,pending,pending,4-1=pending,,,,,
@@ -72497,7 +72584,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7288965,34,36_4-3_7288965_0 37_4-3_7288965_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7288965,36,37_4-3_7288965_0,positive,pending,4-3=searched,4-3=98,1,1,0,0
 7288965,37,36_4-3_7288965_0,positive,pending,4-3=searched,4-3=99,1,2,0,0
-7288965,38,36_4-3_7288965_0 37_4-3_7288965_0,pending,pending,4-3=pending,,,,,
+7288965,38,36_4-3_7288965_0 37_4-3_7288965_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7288965,39,36_4-3_7288965_0 37_4-3_7288965_0,pending,pending,4-4=pending,,,,,
 7288965,4,36_4-3_7288965_0 37_4-3_7288965_0,pending,pending,4-1=pending,,,,,
 7288965,5,36_4-3_7288965_0 37_4-3_7288965_0,pending,pending,4-2=pending,,,,,
@@ -72535,7 +72622,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7290612,32,37_4-3_7290612_0,pending,pending,3-4=pending,,,,,
 7290612,33,37_4-3_7290612_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7290612,34,37_4-3_7290612_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7290612,38,37_4-3_7290612_0,pending,pending,4-3=pending,,,,,
+7290612,38,37_4-3_7290612_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7290612,4,37_4-3_7290612_0,pending,pending,4-1=pending,,,,,
 7290612,5,37_4-3_7290612_0,pending,pending,3-4=pending,,,,,
 7290612,6,37_4-3_7290612_0,pending,pending,3-3=pending,,,,,
@@ -72596,7 +72683,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7290949,34,36_4-3_7290949_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7290949,35,36_4-3_7290949_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7290949,37,36_4-3_7290949_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-7290949,38,36_4-3_7290949_0,pending,pending,4-3=pending,,,,,
+7290949,38,36_4-3_7290949_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7290949,39,36_4-3_7290949_0,pending,pending,4-4=pending,,,,,
 7290949,4,36_4-3_7290949_0,pending,pending,4-1=pending,,,,,
 7290949,5,36_4-3_7290949_0,pending,pending,4-1=pending,,,,,
@@ -72886,7 +72973,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7320602,33,37_4-3_7320602_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7320602,34,37_4-3_7320602_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7320602,36,37_4-3_7320602_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-7320602,38,37_4-3_7320602_0,pending,pending,4-3=pending,,,,,
+7320602,38,37_4-3_7320602_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7320602,39,37_4-3_7320602_0,pending,pending,4-4=pending,,,,,
 7320602,4,37_4-3_7320602_0,pending,pending,4-1=pending,,,,,
 7320602,6,37_4-3_7320602_0,pending,pending,4-2=pending,,,,,
@@ -72926,7 +73013,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7320794,33,37_4-3_7320794_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7320794,34,37_4-3_7320794_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7320794,36,37_4-3_7320794_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7320794,38,37_4-3_7320794_0,pending,pending,4-3=pending,,,,,
+7320794,38,37_4-3_7320794_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7320794,39,37_4-3_7320794_0,pending,pending,4-4=pending,,,,,
 7320794,4,37_4-3_7320794_0,pending,pending,4-1=pending,,,,,
 7320794,5,37_4-3_7320794_0,pending,pending,4-2=pending,,,,,
@@ -72970,7 +73057,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7320959,34,37_4-3_7320959_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7320959,35,37_4-3_7320959_0,excluded,pending,4-3=edge,,,,,
 7320959,36,37_4-3_7320959_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-7320959,38,37_4-3_7320959_0,pending,pending,4-3=pending,,,,,
+7320959,38,37_4-3_7320959_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7320959,39,37_4-3_7320959_0,pending,pending,4-4=pending,,,,,
 7320959,4,37_4-3_7320959_0,pending,pending,4-1=pending,,,,,
 7320959,5,37_4-3_7320959_0,pending,pending,4-2=pending,,,,,
@@ -73054,7 +73141,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7321234,34,36_4-3_7321234_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7321234,35,36_4-3_7321234_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7321234,37,36_4-3_7321234_0,searched,pending,4-3=searched,4-3=99,0,1,0,0
-7321234,38,36_4-3_7321234_0,pending,pending,4-3=pending,,,,,
+7321234,38,36_4-3_7321234_0,positive,pending,4-3=searched,4-3=105,1,1,0,1
 7321234,39,36_4-3_7321234_0,pending,pending,4-4=pending,,,,,
 7321234,4,36_4-3_7321234_0,pending,pending,4-1=pending,,,,,
 7321234,5,36_4-3_7321234_0,pending,pending,4-2=pending,,,,,
@@ -73096,7 +73183,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7321436,33,37_4-3_7321436_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7321436,34,37_4-3_7321436_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7321436,36,37_4-3_7321436_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7321436,38,37_4-3_7321436_0,pending,pending,4-3=pending,,,,,
+7321436,38,37_4-3_7321436_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7321436,39,37_4-3_7321436_0,pending,pending,4-4=pending,,,,,
 7321436,4,37_4-3_7321436_0,pending,pending,4-1=pending,,,,,
 7321436,6,37_4-3_7321436_0,pending,pending,4-2=pending,,,,,
@@ -73136,7 +73223,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7321457,33,36_4-3_7321457_0 36_4-3_7321457_1,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7321457,34,36_4-3_7321457_0 36_4-3_7321457_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7321457,37,36_4-3_7321457_0 36_4-3_7321457_1,searched,pending,4-3=searched,4-3=99,0,1,0,0
-7321457,38,36_4-3_7321457_0 36_4-3_7321457_1,pending,pending,4-3=pending,,,,,
+7321457,38,36_4-3_7321457_0 36_4-3_7321457_1,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7321457,39,36_4-3_7321457_0 36_4-3_7321457_1,pending,pending,4-4=pending,,,,,
 7321457,4,36_4-3_7321457_0 36_4-3_7321457_1,pending,pending,4-1=pending,,,,,
 7321457,6,36_4-3_7321457_0 36_4-3_7321457_1,pending,pending,4-2=pending,,,,,
@@ -73176,7 +73263,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7321887,33,37_4-3_7321887_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7321887,34,37_4-3_7321887_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7321887,36,37_4-3_7321887_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7321887,38,37_4-3_7321887_0,pending,pending,4-3=pending,,,,,
+7321887,38,37_4-3_7321887_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7321887,39,37_4-3_7321887_0,pending,pending,4-4=pending,,,,,
 7321887,4,37_4-3_7321887_0,pending,pending,4-1=pending,,,,,
 7321887,6,37_4-3_7321887_0,pending,pending,4-2=pending,,,,,
@@ -73217,7 +73304,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7322074,34,37_4-3_7322074_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7322074,35,37_4-3_7322074_0,searched,pending,4-3=searched,4-3=82,0,0,0,0
 7322074,36,37_4-3_7322074_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7322074,38,37_4-3_7322074_0,pending,pending,4-3=pending,,,,,
+7322074,38,37_4-3_7322074_0,positive,pending,4-3=searched,4-3=105,1,0,0,1
 7322074,39,37_4-3_7322074_0,pending,pending,4-4=pending,,,,,
 7322074,4,37_4-3_7322074_0,pending,pending,4-1=pending,,,,,
 7322074,5,37_4-3_7322074_0,pending,pending,4-2=pending,,,,,
@@ -73259,7 +73346,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7322380,33,34_4-2_7322380_0,searched,measured,4-2=searched,4-2=99,0,0,0,0
 7322380,36,34_4-2_7322380_0,searched,measured,4-3=searched,4-3=98,0,1,0,0
 7322380,37,34_4-2_7322380_0,searched,measured,4-3=searched,4-3=99,0,0,0,0
-7322380,38,34_4-2_7322380_0,pending,measured,4-3=pending,,,,,
+7322380,38,34_4-2_7322380_0,searched,measured,4-3=searched,4-3=105,0,0,0,0
 7322380,39,34_4-2_7322380_0,pending,measured,4-4=pending,,,,,
 7322380,4,34_4-2_7322380_0,pending,measured,4-1=pending,,,,,
 7322380,6,34_4-2_7322380_0,pending,measured,4-2=pending,,,,,
@@ -73299,7 +73386,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7322403,34,36_4-3_7322403_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7322403,35,36_4-3_7322403_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7322403,37,36_4-3_7322403_0,searched,pending,4-3=searched,4-3=99,0,1,0,0
-7322403,38,36_4-3_7322403_0,pending,pending,4-3=pending,,,,,
+7322403,38,36_4-3_7322403_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7322403,39,36_4-3_7322403_0,pending,pending,4-4=pending,,,,,
 7322403,4,36_4-3_7322403_0,pending,pending,4-1=pending,,,,,
 7322403,6,36_4-3_7322403_0,pending,pending,4-2=pending,,,,,
@@ -73340,7 +73427,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7322704,33,36_4-3_7322704_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7322704,34,36_4-3_7322704_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7322704,37,36_4-3_7322704_0,searched,pending,4-3=searched,4-3=99,0,1,0,0
-7322704,38,36_4-3_7322704_0,pending,pending,4-3=pending,,,,,
+7322704,38,36_4-3_7322704_0,searched,pending,4-3=searched,4-3=105,0,1,0,1
 7322704,39,36_4-3_7322704_0,pending,pending,4-4=pending,,,,,
 7322704,4,36_4-3_7322704_0,pending,pending,4-1=pending,,,,,
 7322704,6,36_4-3_7322704_0,pending,pending,4-2=pending,,,,,
@@ -73780,7 +73867,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7349752,34,36_4-3_7349752_0 37_4-3_7349752_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7349752,36,37_4-3_7349752_0,positive,pending,4-3=searched,4-3=98,1,0,0,0
 7349752,37,36_4-3_7349752_0,positive,pending,4-3=searched,4-3=99,1,0,0,1
-7349752,38,36_4-3_7349752_0 37_4-3_7349752_0,pending,pending,4-3=pending,,,,,
+7349752,38,36_4-3_7349752_0 37_4-3_7349752_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7349752,39,36_4-3_7349752_0 37_4-3_7349752_0,pending,pending,4-4=pending,,,,,
 7349752,4,36_4-3_7349752_0 37_4-3_7349752_0,pending,pending,4-1=pending,,,,,
 7349752,5,36_4-3_7349752_0 37_4-3_7349752_0,pending,pending,4-2=pending,,,,,
@@ -73821,7 +73908,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7349874,34,36_4-3_7349874_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7349874,35,36_4-3_7349874_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7349874,37,36_4-3_7349874_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7349874,38,36_4-3_7349874_0,pending,pending,4-3=pending,,,,,
+7349874,38,36_4-3_7349874_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7349874,39,36_4-3_7349874_0,pending,pending,4-4=pending,,,,,
 7349874,4,36_4-3_7349874_0,pending,pending,4-1=pending,,,,,
 7349874,6,36_4-3_7349874_0,pending,pending,4-2=pending,,,,,
@@ -73854,7 +73941,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7366654,34,36_4-3_7366654_0,searched,pending,4-2=searched,4-2=98,0,0,0,1
 7366654,35,36_4-3_7366654_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7366654,37,36_4-3_7366654_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-7366654,38,36_4-3_7366654_0,pending,pending,4-3=pending,,,,,
+7366654,38,36_4-3_7366654_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7366654,39,36_4-3_7366654_0,pending,pending,4-4=pending,,,,,
 7366654,4,36_4-3_7366654_0,pending,pending,4-1=pending,,,,,
 7366654,5,36_4-3_7366654_0,pending,pending,4-1=pending,,,,,
@@ -74037,7 +74124,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7386445,35,36_4-3_7386445_0 37_4-3_7386445_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7386445,36,37_4-3_7386445_0,positive,pending,4-3=searched,4-3=98,1,1,1,0
 7386445,37,36_4-3_7386445_0,positive,pending,4-3=searched,4-3=99,1,1,1,0
-7386445,38,36_4-3_7386445_0 37_4-3_7386445_0,pending,pending,4-3=pending,,,,,
+7386445,38,36_4-3_7386445_0 37_4-3_7386445_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7386445,4,36_4-3_7386445_0 37_4-3_7386445_0,pending,pending,4-1=pending,,,,,
 7386445,5,36_4-3_7386445_0 37_4-3_7386445_0,pending,pending,4-1=pending,,,,,
 7386445,6,36_4-3_7386445_0 37_4-3_7386445_0,pending,pending,4-2=pending,,,,,
@@ -74884,7 +74971,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7424286,34,36_4-3_7424286_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7424286,35,36_4-3_7424286_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7424286,37,36_4-3_7424286_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-7424286,38,36_4-3_7424286_0,pending,pending,4-3=pending,,,,,
+7424286,38,36_4-3_7424286_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7424286,39,36_4-3_7424286_0,pending,pending,4-3=pending,,,,,
 7424286,4,36_4-3_7424286_0,pending,pending,4-1=pending,,,,,
 7424286,5,36_4-3_7424286_0,pending,pending,4-1=pending,,,,,
@@ -74927,7 +75014,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7424588,34,37_4-3_7424588_0,searched,measured,4-2=searched,4-2=98,0,0,0,0
 7424588,35,37_4-3_7424588_0,searched,measured,4-2=searched,4-2=82,0,0,0,0
 7424588,36,37_4-3_7424588_0,searched,measured,4-3=searched,4-3=98,0,0,0,1
-7424588,38,37_4-3_7424588_0,pending,measured,4-3=pending,,,,,
+7424588,38,37_4-3_7424588_0,searched,measured,4-3=searched,4-3=105,0,0,0,0
 7424588,39,37_4-3_7424588_0,pending,measured,4-3=pending,,,,,
 7424588,4,37_4-3_7424588_0,pending,measured,4-1=pending,,,,,
 7424588,5,37_4-3_7424588_0,pending,measured,4-1=pending,,,,,
@@ -74970,7 +75057,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7424762,35,36_4-3_7424762_0 37_4-3_7424762_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7424762,36,37_4-3_7424762_0,positive,pending,4-3=searched,4-3=98,1,0,1,1
 7424762,37,36_4-3_7424762_0,positive,pending,4-3=searched,4-3=99,1,0,1,1
-7424762,38,36_4-3_7424762_0 37_4-3_7424762_0,pending,pending,4-3=pending,,,,,
+7424762,38,36_4-3_7424762_0 37_4-3_7424762_0,positive,pending,4-3=searched,4-3=105,2,0,0,2
 7424762,39,36_4-3_7424762_0 37_4-3_7424762_0,pending,pending,4-3=pending,,,,,
 7424762,4,36_4-3_7424762_0 37_4-3_7424762_0,pending,pending,4-1=pending,,,,,
 7424762,5,36_4-3_7424762_0 37_4-3_7424762_0,pending,pending,4-1=pending,,,,,
@@ -75083,7 +75170,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7442623,35,36_4-3_7442623_0 37_4-3_7442623_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7442623,36,37_4-3_7442623_0,positive,pending,4-3=searched,4-3=98,1,0,0,0
 7442623,37,36_4-3_7442623_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-7442623,38,36_4-3_7442623_0 37_4-3_7442623_0,pending,pending,4-3=pending,,,,,
+7442623,38,36_4-3_7442623_0 37_4-3_7442623_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7442623,4,36_4-3_7442623_0 37_4-3_7442623_0,pending,pending,4-1=pending,,,,,
 7442623,5,36_4-3_7442623_0 37_4-3_7442623_0,pending,pending,4-1=pending,,,,,
 7442623,6,36_4-3_7442623_0 37_4-3_7442623_0,pending,pending,4-2=pending,,,,,
@@ -75123,7 +75210,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7442821,35,36_4-3_7442821_0 37_4-3_7442821_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7442821,36,37_4-3_7442821_0,positive,pending,4-3=searched,4-3=98,1,1,0,0
 7442821,37,36_4-3_7442821_0,positive,pending,4-3=searched,4-3=99,1,0,1,0
-7442821,38,36_4-3_7442821_0 37_4-3_7442821_0,pending,pending,4-3=pending,,,,,
+7442821,38,36_4-3_7442821_0 37_4-3_7442821_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7442821,39,36_4-3_7442821_0 37_4-3_7442821_0,pending,pending,4-4=pending,,,,,
 7442821,4,36_4-3_7442821_0 37_4-3_7442821_0,pending,pending,4-1=pending,,,,,
 7442821,5,36_4-3_7442821_0 37_4-3_7442821_0,pending,pending,4-1=pending,,,,,
@@ -75162,7 +75249,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7443531,35,36_4-3_7443531_0 37_4-3_7443531_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7443531,36,37_4-3_7443531_0,positive,pending,4-3=searched,4-3=98,1,0,1,0
 7443531,37,36_4-3_7443531_0,positive,pending,4-3=searched,4-3=99,1,0,0,0
-7443531,38,36_4-3_7443531_0 37_4-3_7443531_0,pending,pending,4-3=pending,,,,,
+7443531,38,36_4-3_7443531_0 37_4-3_7443531_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7443531,4,36_4-3_7443531_0 37_4-3_7443531_0,pending,pending,4-1=pending,,,,,
 7443531,5,36_4-3_7443531_0 37_4-3_7443531_0,pending,pending,4-1=pending,,,,,
 7443531,6,36_4-3_7443531_0 37_4-3_7443531_0,pending,pending,4-2=pending,,,,,
@@ -75195,7 +75282,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7443577,34,37_4-3_7443577_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7443577,35,37_4-3_7443577_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7443577,36,37_4-3_7443577_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-7443577,38,37_4-3_7443577_0,pending,pending,4-3=pending,,,,,
+7443577,38,37_4-3_7443577_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7443577,39,37_4-3_7443577_0,pending,pending,4-4=pending,,,,,
 7443577,4,37_4-3_7443577_0,pending,pending,4-1=pending,,,,,
 7443577,5,37_4-3_7443577_0,pending,pending,4-1=pending,,,,,
@@ -75235,7 +75322,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7446501,34,37_4-3_7446501_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7446501,35,37_4-3_7446501_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7446501,36,37_4-3_7446501_0,searched,pending,4-3=searched,4-3=98,0,1,0,1
-7446501,38,37_4-3_7446501_0,pending,pending,4-3=pending,,,,,
+7446501,38,37_4-3_7446501_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7446501,39,37_4-3_7446501_0,pending,pending,4-3=pending,,,,,
 7446501,4,37_4-3_7446501_0,pending,pending,4-1=pending,,,,,
 7446501,5,37_4-3_7446501_0,pending,pending,4-1=pending,,,,,
@@ -75277,7 +75364,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7446724,34,37_4-3_7446724_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7446724,35,37_4-3_7446724_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7446724,36,37_4-3_7446724_0,searched,pending,4-3=searched,4-3=98,0,0,0,0
-7446724,38,37_4-3_7446724_0,pending,pending,4-3=pending,,,,,
+7446724,38,37_4-3_7446724_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7446724,4,37_4-3_7446724_0,pending,pending,4-1=pending,,,,,
 7446724,5,37_4-3_7446724_0,pending,pending,4-1=pending,,,,,
 7446724,6,37_4-3_7446724_0,pending,pending,4-2=pending,,,,,
@@ -75315,7 +75402,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7447108,33,37_4-3_7447108_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7447108,34,37_4-3_7447108_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7447108,35,37_4-3_7447108_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7447108,38,37_4-3_7447108_0,pending,pending,4-3=pending,,,,,
+7447108,38,37_4-3_7447108_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7447108,39,37_4-3_7447108_0,pending,pending,4-3=pending,,,,,
 7447108,4,37_4-3_7447108_0,pending,pending,4-1=pending,,,,,
 7447108,5,37_4-3_7447108_0,pending,pending,4-1=pending,,,,,
@@ -75358,7 +75445,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7447495,34,37_4-3_7447495_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7447495,35,37_4-3_7447495_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7447495,36,37_4-3_7447495_0,searched,pending,4-3=searched,4-3=98,0,1,0,0
-7447495,38,37_4-3_7447495_0,pending,pending,4-3=pending,,,,,
+7447495,38,37_4-3_7447495_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7447495,39,37_4-3_7447495_0,pending,pending,4-3=pending,,,,,
 7447495,4,37_4-3_7447495_0,pending,pending,4-1=pending,,,,,
 7447495,5,37_4-3_7447495_0,pending,pending,4-1=pending,,,,,
@@ -75390,7 +75477,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7451523,32,37_4-3_7451523_0,pending,pending,3-4=pending,,,,,
 7451523,33,37_4-3_7451523_0,searched,pending,3-3=searched,3-3=99,0,0,0,0
 7451523,34,37_4-3_7451523_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7451523,38,37_4-3_7451523_0,pending,pending,4-3=pending,,,,,
+7451523,38,37_4-3_7451523_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7451523,4,37_4-3_7451523_0,pending,pending,4-1=pending,,,,,
 7451523,5,37_4-3_7451523_0,pending,pending,3-4=pending,,,,,
 7451523,6,37_4-3_7451523_0,pending,pending,3-3=pending,,,,,
@@ -75417,7 +75504,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7451987,32,37_4-3_7451987_0,pending,pending,3-4=pending,,,,,
 7451987,33,37_4-3_7451987_0,searched,pending,3-3=searched,3-3=99,0,0,0,0
 7451987,34,37_4-3_7451987_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7451987,38,37_4-3_7451987_0,pending,pending,4-3=pending,,,,,
+7451987,38,37_4-3_7451987_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7451987,4,37_4-3_7451987_0,pending,pending,4-1=pending,,,,,
 7451987,5,37_4-3_7451987_0,pending,pending,3-4=pending,,,,,
 7451987,6,37_4-3_7451987_0,pending,pending,3-3=pending,,,,,
@@ -75523,7 +75610,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7471326,34,36_4-3_7471326_0 36_4-3_7471326_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7471326,35,36_4-3_7471326_0 36_4-3_7471326_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7471326,37,36_4-3_7471326_0 36_4-3_7471326_1,searched,pending,4-3=searched,4-3=99,0,0,1,0
-7471326,38,36_4-3_7471326_0 36_4-3_7471326_1,pending,pending,4-3=pending,,,,,
+7471326,38,36_4-3_7471326_0 36_4-3_7471326_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7471326,39,36_4-3_7471326_0 36_4-3_7471326_1,pending,pending,4-3=pending,,,,,
 7471326,4,36_4-3_7471326_0 36_4-3_7471326_1,pending,pending,4-1=pending,,,,,
 7471326,5,36_4-3_7471326_0 36_4-3_7471326_1,pending,pending,4-1=pending,,,,,
@@ -75563,7 +75650,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7471377,34,37_4-3_7471377_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7471377,35,37_4-3_7471377_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7471377,36,37_4-3_7471377_0,excluded,pending,4-2=edge,,,,,
-7471377,38,37_4-3_7471377_0,pending,pending,4-3=pending,,,,,
+7471377,38,37_4-3_7471377_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7471377,39,37_4-3_7471377_0,pending,pending,4-3=pending,,,,,
 7471377,4,37_4-3_7471377_0,pending,pending,4-1=pending,,,,,
 7471377,5,37_4-3_7471377_0,pending,pending,4-1=pending,,,,,
@@ -75606,7 +75693,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7502376,34,36_4-2_7502376_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7502376,35,36_4-2_7502376_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7502376,37,36_4-2_7502376_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-7502376,38,36_4-2_7502376_0,pending,pending,4-3=pending,,,,,
+7502376,38,36_4-2_7502376_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7502376,39,36_4-2_7502376_0,pending,pending,4-3=pending,,,,,
 7502376,4,36_4-2_7502376_0,pending,pending,4-1=pending,,,,,
 7502376,5,36_4-2_7502376_0,pending,pending,4-1=pending,,,,,
@@ -76101,7 +76188,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7521528,34,36_4-2_7521528_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7521528,35,36_4-2_7521528_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7521528,37,36_4-2_7521528_0,searched,pending,4-3=searched,4-3=99,0,1,0,1
-7521528,38,36_4-2_7521528_0,pending,pending,4-3=pending,,,,,
+7521528,38,36_4-2_7521528_0,searched,pending,4-3=searched,4-3=105,0,0,0,1
 7521528,39,36_4-2_7521528_0,pending,pending,4-3=pending,,,,,
 7521528,4,36_4-2_7521528_0,pending,pending,4-1=pending,,,,,
 7521528,5,36_4-2_7521528_0,pending,pending,4-1=pending,,,,,
@@ -76144,7 +76231,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7522786,34,37_4-3_7522786_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7522786,35,37_4-3_7522786_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7522786,36,37_4-3_7522786_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7522786,38,37_4-3_7522786_0,pending,pending,4-3=pending,,,,,
+7522786,38,37_4-3_7522786_0,searched,pending,4-3=searched,4-3=105,0,0,0,2
 7522786,39,37_4-3_7522786_0,pending,pending,4-3=pending,,,,,
 7522786,4,37_4-3_7522786_0,pending,pending,4-1=pending,,,,,
 7522786,5,37_4-3_7522786_0,pending,pending,4-1=pending,,,,,
@@ -76187,7 +76274,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7522900,34,36_4-2_7522900_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7522900,35,36_4-2_7522900_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7522900,37,36_4-2_7522900_0,searched,pending,4-3=searched,4-3=99,0,0,1,1
-7522900,38,36_4-2_7522900_0,pending,pending,4-3=pending,,,,,
+7522900,38,36_4-2_7522900_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7522900,39,36_4-2_7522900_0,pending,pending,4-3=pending,,,,,
 7522900,4,36_4-2_7522900_0,pending,pending,4-1=pending,,,,,
 7522900,5,36_4-2_7522900_0,pending,pending,4-1=pending,,,,,
@@ -76379,7 +76466,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7551421,34,36_4-2_7551421_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7551421,35,36_4-2_7551421_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7551421,37,36_4-2_7551421_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-7551421,38,36_4-2_7551421_0,pending,pending,4-3=pending,,,,,
+7551421,38,36_4-2_7551421_0,searched,pending,4-3=searched,4-3=105,0,0,0,2
 7551421,39,36_4-2_7551421_0,pending,pending,4-3=pending,,,,,
 7551421,4,36_4-2_7551421_0,pending,pending,4-1=pending,,,,,
 7551421,5,36_4-2_7551421_0,pending,pending,4-1=pending,,,,,
@@ -76421,7 +76508,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7552040,33,37_4-3_7552040_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
 7552040,34,37_4-3_7552040_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7552040,35,37_4-3_7552040_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7552040,38,37_4-3_7552040_0,pending,pending,4-3=pending,,,,,
+7552040,38,37_4-3_7552040_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7552040,39,37_4-3_7552040_0,pending,pending,4-3=pending,,,,,
 7552040,4,37_4-3_7552040_0,pending,pending,4-1=pending,,,,,
 7552040,5,37_4-3_7552040_0,pending,pending,4-1=pending,,,,,
@@ -76465,7 +76552,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7559538,34,36_4-2_7559538_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7559538,35,36_4-2_7559538_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7559538,37,36_4-2_7559538_0,searched,pending,4-3=searched,4-3=99,0,0,0,0
-7559538,38,36_4-2_7559538_0,pending,pending,4-3=pending,,,,,
+7559538,38,36_4-2_7559538_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7559538,39,36_4-2_7559538_0,pending,pending,4-3=pending,,,,,
 7559538,4,36_4-2_7559538_0,pending,pending,4-1=pending,,,,,
 7559538,5,36_4-2_7559538_0,pending,pending,4-1=pending,,,,,
@@ -76616,7 +76703,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7585672,34,36_4-2_7585672_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7585672,35,36_4-2_7585672_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7585672,37,36_4-2_7585672_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7585672,38,36_4-2_7585672_0,pending,pending,4-3=pending,,,,,
+7585672,38,36_4-2_7585672_0,positive,pending,4-3=searched,4-3=105,2,0,0,0
 7585672,39,36_4-2_7585672_0,pending,pending,4-3=pending,,,,,
 7585672,4,36_4-2_7585672_0,pending,pending,4-1=pending,,,,,
 7585672,5,36_4-2_7585672_0,pending,pending,4-1=pending,,,,,
@@ -76654,7 +76741,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7593359,34,36_4-2_7593359_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7593359,35,36_4-2_7593359_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7593359,37,36_4-2_7593359_0,excluded,pending,4-3=edge,,,,,
-7593359,38,36_4-2_7593359_0,pending,pending,4-3=pending,,,,,
+7593359,38,36_4-2_7593359_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7593359,39,36_4-2_7593359_0,pending,pending,4-3=pending,,,,,
 7593359,4,36_4-2_7593359_0,pending,pending,4-1=pending,,,,,
 7593359,5,36_4-2_7593359_0,pending,pending,4-1=pending,,,,,
@@ -76692,7 +76779,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7593602,33,37_4-2_7593602_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7593602,35,37_4-2_7593602_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7593602,36,37_4-2_7593602_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7593602,38,37_4-2_7593602_0,pending,pending,4-3=pending,,,,,
+7593602,38,37_4-2_7593602_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7593602,39,37_4-2_7593602_0,pending,pending,4-3=pending,,,,,
 7593602,4,37_4-2_7593602_0,pending,pending,4-1=pending,,,,,
 7593602,5,37_4-2_7593602_0,pending,pending,4-1=pending,,,,,
@@ -77344,7 +77431,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7630033,34,36_4-2_7630033_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7630033,35,36_4-2_7630033_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7630033,37,36_4-2_7630033_0,searched,pending,4-3=searched,4-3=99,0,1,0,0
-7630033,38,36_4-2_7630033_0,pending,pending,4-3=pending,,,,,
+7630033,38,36_4-2_7630033_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7630033,39,36_4-2_7630033_0,pending,pending,4-3=pending,,,,,
 7630033,4,36_4-2_7630033_0,pending,pending,4-1=pending,,,,,
 7630033,5,36_4-2_7630033_0,pending,pending,4-1=pending,,,,,
@@ -77382,7 +77469,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7630680,34,37_4-3_7630680_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7630680,35,37_4-3_7630680_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7630680,36,37_4-3_7630680_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7630680,38,37_4-3_7630680_0,pending,pending,4-3=pending,,,,,
+7630680,38,37_4-3_7630680_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7630680,39,37_4-3_7630680_0,pending,pending,4-3=pending,,,,,
 7630680,4,37_4-3_7630680_0,pending,pending,4-1=pending,,,,,
 7630680,5,37_4-3_7630680_0,pending,pending,4-1=pending,,,,,
@@ -77426,7 +77513,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7640787,34,37_4-3_7640787_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7640787,35,37_4-3_7640787_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7640787,36,37_4-3_7640787_0,searched,pending,4-2=searched,4-2=98,0,0,1,0
-7640787,38,37_4-3_7640787_0,pending,pending,4-3=pending,,,,,
+7640787,38,37_4-3_7640787_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7640787,39,37_4-3_7640787_0,pending,pending,4-3=pending,,,,,
 7640787,4,37_4-3_7640787_0,pending,pending,4-1=pending,,,,,
 7640787,5,37_4-3_7640787_0,pending,pending,4-1=pending,,,,,
@@ -77547,7 +77634,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7668825,34,36_4-2_7668825_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7668825,35,36_4-2_7668825_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7668825,37,36_4-2_7668825_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7668825,38,36_4-2_7668825_0,pending,pending,4-3=pending,,,,,
+7668825,38,36_4-2_7668825_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7668825,39,36_4-2_7668825_0,pending,pending,4-3=pending,,,,,
 7668825,4,36_4-2_7668825_0,pending,pending,4-1=pending,,,,,
 7668825,5,36_4-2_7668825_0,pending,pending,4-1=pending,,,,,
@@ -77590,7 +77677,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7669071,34,36_4-2_7669071_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7669071,35,36_4-2_7669071_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7669071,37,36_4-2_7669071_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7669071,38,36_4-2_7669071_0,pending,pending,4-3=pending,,,,,
+7669071,38,36_4-2_7669071_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7669071,39,36_4-2_7669071_0,pending,pending,4-3=pending,,,,,
 7669071,4,36_4-2_7669071_0,pending,pending,4-1=pending,,,,,
 7669071,5,36_4-2_7669071_0,pending,pending,4-1=pending,,,,,
@@ -77732,7 +77819,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7682081,34,36_4-2_7682081_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7682081,35,36_4-2_7682081_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7682081,37,36_4-2_7682081_0,searched,pending,4-3=searched,4-3=99,0,0,0,1
-7682081,38,36_4-2_7682081_0,pending,pending,4-3=pending,,,,,
+7682081,38,36_4-2_7682081_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7682081,39,36_4-2_7682081_0,pending,pending,4-3=pending,,,,,
 7682081,4,36_4-2_7682081_0,pending,pending,4-1=pending,,,,,
 7682081,5,36_4-2_7682081_0,pending,pending,4-1=pending,,,,,
@@ -77849,7 +77936,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7694782,33,36_4-2_7694782_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7694782,34,36_4-2_7694782_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7694782,35,36_4-2_7694782_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7694782,38,36_4-2_7694782_0,pending,pending,4-3=pending,,,,,
+7694782,38,36_4-2_7694782_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7694782,39,36_4-2_7694782_0,pending,pending,4-3=pending,,,,,
 7694782,4,36_4-2_7694782_0,pending,pending,4-1=pending,,,,,
 7694782,5,36_4-2_7694782_0,pending,pending,4-1=pending,,,,,
@@ -77934,7 +78021,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7710062,35,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7710062,36,37_4-3_7710062_0 37_4-3_7710062_1,positive,pending,4-2=searched,4-2=98,1,0,0,0
 7710062,37,36_4-2_7710062_0,positive,pending,4-3=searched,4-3=99,2,1,0,0
-7710062,38,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,pending,pending,4-3=pending,,,,,
+7710062,38,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7710062,39,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,pending,pending,4-3=pending,,,,,
 7710062,4,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,pending,pending,4-1=pending,,,,,
 7710062,5,36_4-2_7710062_0 37_4-3_7710062_0 37_4-3_7710062_1,pending,pending,4-1=pending,,,,,
@@ -77974,7 +78061,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7710120,33,36_4-2_7710120_0 36_4-2_7710120_1,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7710120,34,36_4-2_7710120_0 36_4-2_7710120_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7710120,35,36_4-2_7710120_0 36_4-2_7710120_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7710120,38,36_4-2_7710120_0 36_4-2_7710120_1,pending,pending,4-3=pending,,,,,
+7710120,38,36_4-2_7710120_0 36_4-2_7710120_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7710120,39,36_4-2_7710120_0 36_4-2_7710120_1,pending,pending,4-3=pending,,,,,
 7710120,4,36_4-2_7710120_0 36_4-2_7710120_1,pending,pending,4-1=pending,,,,,
 7710120,5,36_4-2_7710120_0 36_4-2_7710120_1,pending,pending,4-1=pending,,,,,
@@ -78227,7 +78314,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7739558,35,36_4-2_7739558_0 37_4-2_7739558_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7739558,36,37_4-2_7739558_0,positive,pending,4-2=searched,4-2=98,1,0,0,0
 7739558,37,36_4-2_7739558_0,positive,pending,4-2=searched,4-2=99,1,0,0,1
-7739558,38,36_4-2_7739558_0 37_4-2_7739558_0,pending,pending,4-3=pending,,,,,
+7739558,38,36_4-2_7739558_0 37_4-2_7739558_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7739558,39,36_4-2_7739558_0 37_4-2_7739558_0,pending,pending,4-3=pending,,,,,
 7739558,5,36_4-2_7739558_0 37_4-2_7739558_0,pending,pending,4-1=pending,,,,,
 7739558,6,36_4-2_7739558_0 37_4-2_7739558_0,pending,pending,4-1=pending,,,,,
@@ -78268,7 +78355,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7739649,33,37_4-2_7739649_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7739649,35,37_4-2_7739649_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7739649,36,37_4-2_7739649_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7739649,38,37_4-2_7739649_0,pending,pending,4-3=pending,,,,,
+7739649,38,37_4-2_7739649_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7739649,39,37_4-2_7739649_0,pending,pending,4-3=pending,,,,,
 7739649,5,37_4-2_7739649_0,pending,pending,4-1=pending,,,,,
 7739649,6,37_4-2_7739649_0,pending,pending,4-1=pending,,,,,
@@ -78307,7 +78394,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7755321,33,36_4-2_7755321_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7755321,34,36_4-2_7755321_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7755321,35,36_4-2_7755321_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7755321,38,36_4-2_7755321_0,pending,pending,4-3=pending,,,,,
+7755321,38,36_4-2_7755321_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7755321,39,36_4-2_7755321_0,pending,pending,4-3=pending,,,,,
 7755321,4,36_4-2_7755321_0,pending,pending,4-1=pending,,,,,
 7755321,5,36_4-2_7755321_0,pending,pending,4-1=pending,,,,,
@@ -78759,7 +78846,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7792251,33,36_4-2_7792251_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7792251,34,36_4-2_7792251_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7792251,35,36_4-2_7792251_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7792251,38,36_4-2_7792251_0,pending,pending,4-3=pending,,,,,
+7792251,38,36_4-2_7792251_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7792251,39,36_4-2_7792251_0,pending,pending,4-3=pending,,,,,
 7792251,4,36_4-2_7792251_0,pending,pending,4-1=pending,,,,,
 7792251,5,36_4-2_7792251_0,pending,pending,4-1=pending,,,,,
@@ -78803,7 +78890,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7792277,34,37_4-3_7792277_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7792277,35,37_4-3_7792277_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7792277,36,37_4-3_7792277_0,searched,pending,4-2=searched,4-2=98,0,0,0,1
-7792277,38,37_4-3_7792277_0,pending,pending,4-3=pending,,,,,
+7792277,38,37_4-3_7792277_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7792277,39,37_4-3_7792277_0,pending,pending,4-3=pending,,,,,
 7792277,4,37_4-3_7792277_0,pending,pending,4-1=pending,,,,,
 7792277,5,37_4-3_7792277_0,pending,pending,4-1=pending,,,,,
@@ -78846,7 +78933,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7793280,34,36_4-2_7793280_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7793280,35,36_4-2_7793280_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7793280,37,36_4-2_7793280_0,searched,pending,4-3=searched,4-3=99,0,0,1,1
-7793280,38,36_4-2_7793280_0,pending,pending,4-3=pending,,,,,
+7793280,38,36_4-2_7793280_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7793280,39,36_4-2_7793280_0,pending,pending,4-3=pending,,,,,
 7793280,4,36_4-2_7793280_0,pending,pending,4-1=pending,,,,,
 7793280,5,36_4-2_7793280_0,pending,pending,4-1=pending,,,,,
@@ -78890,7 +78977,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7793608,35,36_4-2_7793608_0 37_4-3_7793608_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7793608,36,37_4-3_7793608_0,positive,pending,4-2=searched,4-2=98,1,0,1,0
 7793608,37,36_4-2_7793608_0,positive,pending,4-3=searched,4-3=99,1,2,0,0
-7793608,38,36_4-2_7793608_0 37_4-3_7793608_0,pending,pending,4-3=pending,,,,,
+7793608,38,36_4-2_7793608_0 37_4-3_7793608_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7793608,39,36_4-2_7793608_0 37_4-3_7793608_0,pending,pending,4-3=pending,,,,,
 7793608,4,36_4-2_7793608_0 37_4-3_7793608_0,pending,pending,4-1=pending,,,,,
 7793608,5,36_4-2_7793608_0 37_4-3_7793608_0,pending,pending,4-1=pending,,,,,
@@ -79097,7 +79184,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7831504,34,36_4-2_7831504_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 7831504,35,36_4-2_7831504_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7831504,37,36_4-2_7831504_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-7831504,38,36_4-2_7831504_0,pending,pending,4-3=pending,,,,,
+7831504,38,36_4-2_7831504_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7831504,39,36_4-2_7831504_0,pending,pending,4-3=pending,,,,,
 7831504,4,36_4-2_7831504_0,pending,pending,4-4=pending,,,,,
 7831504,5,36_4-2_7831504_0,pending,pending,4-1=pending,,,,,
@@ -79138,7 +79225,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7832417,33,37_4-2_7832417_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7832417,35,37_4-2_7832417_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7832417,36,37_4-2_7832417_0,searched,pending,4-2=searched,4-2=98,0,0,0,1
-7832417,38,37_4-2_7832417_0,pending,pending,4-3=pending,,,,,
+7832417,38,37_4-2_7832417_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7832417,39,37_4-2_7832417_0,pending,pending,4-3=pending,,,,,
 7832417,5,37_4-2_7832417_0,pending,pending,4-1=pending,,,,,
 7832417,6,37_4-2_7832417_0,pending,pending,4-1=pending,,,,,
@@ -79218,7 +79305,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7840253,34,36_4-2_7840253_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7840253,35,36_4-2_7840253_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7840253,37,36_4-2_7840253_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-7840253,38,36_4-2_7840253_0,pending,pending,4-3=pending,,,,,
+7840253,38,36_4-2_7840253_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7840253,39,36_4-2_7840253_0,pending,pending,4-3=pending,,,,,
 7840253,4,36_4-2_7840253_0,pending,pending,4-1=pending,,,,,
 7840253,5,36_4-2_7840253_0,pending,pending,4-1=pending,,,,,
@@ -79259,7 +79346,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7840514,33,36_4-2_7840514_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7840514,34,36_4-2_7840514_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7840514,35,36_4-2_7840514_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
-7840514,38,36_4-2_7840514_0,pending,pending,4-3=pending,,,,,
+7840514,38,36_4-2_7840514_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7840514,39,36_4-2_7840514_0,pending,pending,4-3=pending,,,,,
 7840514,4,36_4-2_7840514_0,pending,pending,4-1=pending,,,,,
 7840514,5,36_4-2_7840514_0,pending,pending,4-1=pending,,,,,
@@ -79303,7 +79390,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7858082,34,36_4-2_7858082_0 36_4-2_7858082_1,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7858082,35,36_4-2_7858082_0 36_4-2_7858082_1,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7858082,37,36_4-2_7858082_0 36_4-2_7858082_1,excluded,pending,4-3=edge,,,,,
-7858082,38,36_4-2_7858082_0 36_4-2_7858082_1,pending,pending,4-3=pending,,,,,
+7858082,38,36_4-2_7858082_0 36_4-2_7858082_1,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7858082,39,36_4-2_7858082_0 36_4-2_7858082_1,pending,pending,4-3=pending,,,,,
 7858082,4,36_4-2_7858082_0 36_4-2_7858082_1,pending,pending,4-1=pending,,,,,
 7858082,5,36_4-2_7858082_0 36_4-2_7858082_1,pending,pending,4-1=pending,,,,,
@@ -79427,7 +79514,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7890786,33,36_4-2_7890786_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7890786,35,36_4-2_7890786_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7890786,37,36_4-2_7890786_0,searched,pending,4-2=searched,4-2=99,0,0,0,1
-7890786,38,36_4-2_7890786_0,pending,pending,4-3=pending,,,,,
+7890786,38,36_4-2_7890786_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7890786,39,36_4-2_7890786_0,pending,pending,4-3=pending,,,,,
 7890786,5,36_4-2_7890786_0,pending,pending,4-1=pending,,,,,
 7890786,6,36_4-2_7890786_0,pending,pending,4-1=pending,,,,,
@@ -79468,7 +79555,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7891605,34,36_4-2_7891605_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 7891605,35,36_4-2_7891605_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7891605,37,36_4-2_7891605_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-7891605,38,36_4-2_7891605_0,pending,pending,4-3=pending,,,,,
+7891605,38,36_4-2_7891605_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7891605,39,36_4-2_7891605_0,pending,pending,4-3=pending,,,,,
 7891605,5,36_4-2_7891605_0,pending,pending,4-1=pending,,,,,
 7891605,6,36_4-2_7891605_0,pending,pending,4-1=pending,,,,,
@@ -79510,7 +79597,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7891864,35,36_4-2_7891864_0 37_4-2_7891864_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7891864,36,37_4-2_7891864_0,positive,pending,4-2=searched,4-2=98,1,0,0,0
 7891864,37,36_4-2_7891864_0,positive,pending,4-2=searched,4-2=99,1,0,0,0
-7891864,38,36_4-2_7891864_0 37_4-2_7891864_0,pending,pending,4-3=pending,,,,,
+7891864,38,36_4-2_7891864_0 37_4-2_7891864_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7891864,39,36_4-2_7891864_0 37_4-2_7891864_0,pending,pending,4-3=pending,,,,,
 7891864,4,36_4-2_7891864_0 37_4-2_7891864_0,pending,pending,4-1=pending,,,,,
 7891864,5,36_4-2_7891864_0 37_4-2_7891864_0,pending,pending,4-1=pending,,,,,
@@ -79801,7 +79888,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7912859,34,37_4-2_7912859_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7912859,35,37_4-2_7912859_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7912859,36,37_4-2_7912859_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-7912859,38,37_4-2_7912859_0,pending,pending,4-3=pending,,,,,
+7912859,38,37_4-2_7912859_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7912859,39,37_4-2_7912859_0,pending,pending,4-3=pending,,,,,
 7912859,4,37_4-2_7912859_0,pending,pending,4-1=pending,,,,,
 7912859,5,37_4-2_7912859_0,pending,pending,4-1=pending,,,,,
@@ -79845,7 +79932,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7913535,34,36_4-2_7913535_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 7913535,35,36_4-2_7913535_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7913535,37,36_4-2_7913535_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-7913535,38,36_4-2_7913535_0,pending,pending,4-3=pending,,,,,
+7913535,38,36_4-2_7913535_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7913535,39,36_4-2_7913535_0,pending,pending,4-3=pending,,,,,
 7913535,4,36_4-2_7913535_0,pending,pending,4-1=pending,,,,,
 7913535,5,36_4-2_7913535_0,pending,pending,4-1=pending,,,,,
@@ -80193,7 +80280,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7973102,34,36_4-2_7973102_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 7973102,35,36_4-2_7973102_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7973102,37,36_4-2_7973102_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-7973102,38,36_4-2_7973102_0,pending,pending,4-3=pending,,,,,
+7973102,38,36_4-2_7973102_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7973102,39,36_4-2_7973102_0,pending,pending,4-3=pending,,,,,
 7973102,4,36_4-2_7973102_0,pending,pending,4-4=pending,,,,,
 7973102,5,36_4-2_7973102_0,pending,pending,4-1=pending,,,,,
@@ -80235,7 +80322,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7973397,33,37_4-2_7973397_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7973397,35,37_4-2_7973397_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7973397,36,37_4-2_7973397_0,searched,pending,4-2=searched,4-2=98,0,0,0,1
-7973397,38,37_4-2_7973397_0,pending,pending,4-3=pending,,,,,
+7973397,38,37_4-2_7973397_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7973397,39,37_4-2_7973397_0,pending,pending,4-3=pending,,,,,
 7973397,5,37_4-2_7973397_0,pending,pending,4-1=pending,,,,,
 7973397,6,37_4-2_7973397_0,pending,pending,4-1=pending,,,,,
@@ -80276,7 +80363,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 7973466,33,36_4-2_7973466_0,searched,pending,4-1=searched,4-1=99,0,0,0,0
 7973466,35,36_4-2_7973466_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 7973466,37,36_4-2_7973466_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-7973466,38,36_4-2_7973466_0,pending,pending,4-3=pending,,,,,
+7973466,38,36_4-2_7973466_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 7973466,39,36_4-2_7973466_0,pending,pending,4-3=pending,,,,,
 7973466,5,36_4-2_7973466_0,pending,pending,4-1=pending,,,,,
 7973466,6,36_4-2_7973466_0,pending,pending,4-1=pending,,,,,
@@ -80446,7 +80533,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8000167,34,37_4-2_8000167_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
 8000167,35,37_4-2_8000167_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8000167,36,37_4-2_8000167_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-8000167,38,37_4-2_8000167_0,pending,pending,4-3=pending,,,,,
+8000167,38,37_4-2_8000167_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8000167,39,37_4-2_8000167_0,pending,pending,4-3=pending,,,,,
 8000167,4,37_4-2_8000167_0,pending,pending,4-1=pending,,,,,
 8000167,5,37_4-2_8000167_0,pending,pending,4-1=pending,,,,,
@@ -80528,7 +80615,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8015501,34,37_4-2_8015501_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8015501,35,37_4-2_8015501_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8015501,36,37_4-2_8015501_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-8015501,38,37_4-2_8015501_0,pending,pending,4-3=pending,,,,,
+8015501,38,37_4-2_8015501_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8015501,39,37_4-2_8015501_0,pending,pending,4-3=pending,,,,,
 8015501,4,37_4-2_8015501_0,pending,pending,4-4=pending,,,,,
 8015501,5,37_4-2_8015501_0,pending,pending,4-1=pending,,,,,
@@ -80568,7 +80655,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8015577,34,37_4-2_8015577_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8015577,35,37_4-2_8015577_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8015577,36,37_4-2_8015577_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-8015577,38,37_4-2_8015577_0,pending,pending,4-3=pending,,,,,
+8015577,38,37_4-2_8015577_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8015577,39,37_4-2_8015577_0,pending,pending,4-3=pending,,,,,
 8015577,4,37_4-2_8015577_0,pending,pending,4-4=pending,,,,,
 8015577,5,37_4-2_8015577_0,pending,pending,4-1=pending,,,,,
@@ -80895,7 +80982,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8045171,34,37_4-2_8045171_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8045171,35,37_4-2_8045171_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8045171,36,37_4-2_8045171_0,searched,pending,4-2=searched,4-2=98,0,0,0,0
-8045171,38,37_4-2_8045171_0,pending,pending,4-3=pending,,,,,
+8045171,38,37_4-2_8045171_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8045171,39,37_4-2_8045171_0,pending,pending,4-3=pending,,,,,
 8045171,4,37_4-2_8045171_0,pending,pending,4-4=pending,,,,,
 8045171,5,37_4-2_8045171_0,pending,pending,4-1=pending,,,,,
@@ -81162,7 +81249,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8096406,34,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8096406,35,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8096406,36,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,searched,pending,4-2=searched,4-2=98,0,0,0,1
-8096406,38,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,pending,pending,4-3=pending,,,,,
+8096406,38,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8096406,39,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,pending,pending,4-3=pending,,,,,
 8096406,4,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,pending,pending,4-4=pending,,,,,
 8096406,5,37_4-2_8096406_0 37_4-2_8096406_1 37_4-2_8096406_2,pending,pending,4-1=pending,,,,,
@@ -81200,7 +81287,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8097030,34,36_4-2_8097030_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8097030,35,36_4-2_8097030_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8097030,37,36_4-2_8097030_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-8097030,38,36_4-2_8097030_0,pending,pending,4-3=pending,,,,,
+8097030,38,36_4-2_8097030_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8097030,39,36_4-2_8097030_0,pending,pending,4-3=pending,,,,,
 8097030,4,36_4-2_8097030_0,pending,pending,4-4=pending,,,,,
 8097030,5,36_4-2_8097030_0,pending,pending,4-1=pending,,,,,
@@ -81240,7 +81327,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8097233,34,36_4-2_8097233_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8097233,35,36_4-2_8097233_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8097233,37,36_4-2_8097233_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-8097233,38,36_4-2_8097233_0,pending,pending,4-3=pending,,,,,
+8097233,38,36_4-2_8097233_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8097233,39,36_4-2_8097233_0,pending,pending,4-3=pending,,,,,
 8097233,4,36_4-2_8097233_0,pending,pending,4-4=pending,,,,,
 8097233,5,36_4-2_8097233_0,pending,pending,4-1=pending,,,,,
@@ -81282,7 +81369,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8099294,34,36_4-2_8099294_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8099294,35,36_4-2_8099294_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8099294,37,36_4-2_8099294_0,searched,pending,4-2=searched,4-2=99,0,0,0,0
-8099294,38,36_4-2_8099294_0,pending,pending,4-3=pending,,,,,
+8099294,38,36_4-2_8099294_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8099294,39,36_4-2_8099294_0,pending,pending,4-3=pending,,,,,
 8099294,4,36_4-2_8099294_0,pending,pending,4-4=pending,,,,,
 8099294,5,36_4-2_8099294_0,pending,pending,4-1=pending,,,,,
@@ -82021,7 +82108,7 @@ id,sector,origin_events,state,supplement,detector_states,searched_bins_by_detect
 8232221,34,36_4-2_8232221_0,searched,pending,4-1=searched,4-1=98,0,0,0,0
 8232221,35,36_4-2_8232221_0,searched,pending,4-2=searched,4-2=82,0,0,0,0
 8232221,37,36_4-2_8232221_0,searched,pending,4-2=searched,4-2=99,0,1,0,0
-8232221,38,36_4-2_8232221_0,pending,pending,4-3=pending,,,,,
+8232221,38,36_4-2_8232221_0,searched,pending,4-3=searched,4-3=105,0,0,0,0
 8232221,39,36_4-2_8232221_0,pending,pending,4-3=pending,,,,,
 8232221,4,36_4-2_8232221_0,pending,pending,4-4=pending,,,,,
 8232221,5,36_4-2_8232221_0,pending,pending,4-1=pending,,,,,

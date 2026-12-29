@@ -1,8 +1,8 @@
 <!doctype html><meta charset=utf-8><title>Full-cadence corner tests</title>
 <style>body{max-width:50rem;margin:3rem auto;font:17px/1.6 system-ui;color:#19303e}td,th{padding:.6rem;text-align:right;border-bottom:1px solid #ddd}</style>
 <h1>How often does a full-cadence match survive?</h1>
-<p>Snapshot <code>9622ca9586</code> includes 2223 reviewed peaks from 4440 triggers. The table covers 2223 of those reviews. Columns count how many of four single-corner replacements yield a match.</p>
-<table><tr><th>Original scan<th>0<th>1<th>2<th>3<th>4<th>Total<tr><th>matched<td>94<td>189<td>315<td>359<td>411<td>1368<tr><th>offset<td>51<td>20<td>27<td>11<td>6<td>115<tr><th>none<td>410<td>176<td>105<td>38<td>11<td>740</table>
+<p>Snapshot <code>ae72652f45</code> includes 2310 reviewed peaks from 4517 triggers. The table covers 2310 of those reviews. Columns count how many of four single-corner replacements yield a match.</p>
+<table><tr><th>Original scan<th>0<th>1<th>2<th>3<th>4<th>Total<tr><th>matched<td>96<td>195<td>323<td>375<td>444<td>1433<tr><th>offset<td>54<td>21<td>29<td>12<td>6<td>122<tr><th>none<td>420<td>179<td>107<td>38<td>11<td>755</table>
 <p>A match requires a passing peak within 0.75 day and 1.5 pixels of the sampled event. Offset means a time match alone. None means no pass within the time window. Each replay first reproduces the saved full-cadence results and aperture series. Then one outer 5 by 5 corner at a time is replaced by its median image plus a sky estimate from the outer strips. Central pixels are unchanged.</p>
 <p>Changes can arise through background subtraction, noise estimates or selection of a different peak. Even a persistent match may reflect scattered light or a variable star. These are correlated tests on a selected sample. They do not change survey decisions or measure detection efficiency.</p>
 <p><a href="reversals.html">Nine reversals in the first 1,778</a> · <a href="corner_outcomes.csv">Event outcomes</a> · <a href="corner_survey.csv">Aperture contrasts</a> · <a href="original121.html">Original cohort</a></p>
