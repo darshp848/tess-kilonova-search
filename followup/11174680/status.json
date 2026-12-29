@@ -1,5 +1,5 @@
 {
- "utc": "2026-12-29T05:57:01.811315+00:00",
+ "utc": "2026-12-29T06:00:45.765359+00:00",
  "base": "effc30c7b7174c2440b7bdc7e65d49673acba518",
  "id": 11174680,
  "ra": 161.981832,
@@ -14,8 +14,8 @@
   "reason": "pass"
  },
  "dense_recorded_sha": "f55e38e37093accbcbb3950946204cbe7cd8c16782575b9a38e617bd6aa16946",
- "phase": "Resumed with 24 paired injections and six ZTF images preserved",
- "next": "Verify offline replay and report disposition",
+ "phase": "Complete",
+ "next": "No further action scheduled. Reopen if independent photometry or calibrated detector modeling supports a localized transient.",
  "inputs": {
   "ledger/36/1-1/11174680.json": "a1204671d6e1f73f13d3e48a34e3d622f9b4721d2c87ddc60e232c6ddb339241",
   "ledger/36/1-1/frames.csv": "9caec7f83a087e6234e54cabac23dce01329b4487154cea42a1c9cbbb222340f",
@@ -35,5 +35,19 @@
  "issues": [
   "Pointing replay assertion corrected by applying quality selection to both times and coefficients",
   "ZTF timeout recovered on serial retry"
+ ],
+ "branch": "vet-11174680",
+ "sector": 36,
+ "camera": 1,
+ "ccd": 1,
+ "event_index": 0,
+ "report": "report.html",
+ "disposition": "Reject this trigger for triage as a likely background-dependent image residual. No robust independent counterpart. A faint superposed transient remains possible.",
+ "verification": "Offline replay reproduced saved results. Verified archive and member hashes, six ZTF images, ZTF catalog, 24 paired injections and embedded diagnostics.",
+ "limitations": [
+  "Original archive bytes differ despite identical extracted photometry",
+  "Unobserved onset and quality interruption",
+  "No simultaneous optical image or forced limit",
+  "No definitive moving-object exclusion"
  ]
 }
