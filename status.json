@@ -1,5 +1,5 @@
 {
-  "phase": "Detector acquisition deferred",
+  "phase": "Detector queue active",
   "fields_processed": 67865,
   "checks": [
     "GLADE+ and S36 preflight passed",
@@ -11,8 +11,8 @@
     "CDS 404, Harvard mirror used"
   ],
   "invocation": "ASTRA_OUTBOX=1 OPENBLAS_NUM_THREADS=1 .venv/bin/python run.py >>scratch/run.log 2>&1",
-  "next": "Retry after backoff while processing other detectors",
-  "utc": "2026-12-28T17:32:37+00:00",
+  "next": "Continue detector queue",
+  "utc": "2026-12-29T06:00:06+00:00",
   "initial_tiles": 4,
   "sectors_indexed": 112,
   "sectors_projected": 112,
@@ -117,12 +117,12 @@
       "sample_index": 140
     },
     "delivery_at_prepare": {
-      "utc": "2026-12-28T17:32:30+00:00",
-      "pending": 2,
+      "utc": "2026-12-29T05:59:54+00:00",
+      "pending": 3,
       "overdue": true,
       "error": "CalledProcessError",
       "failures": 6,
-      "activity": "Detector acquisition deferred",
+      "activity": "Detector queue active",
       "mode": "preparing"
     },
     "next_git_retry_utc": "2026-12-28T17:33:55+00:00"
