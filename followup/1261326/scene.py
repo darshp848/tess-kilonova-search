@@ -14,7 +14,7 @@ def contrasts(u):
  before=(u>=p-3)&(u<2293)
  def delta(v):return v[u==p][0]-np.median(v[pre],0)
  return pre,before,delta
-def model(u,A,style='kernel',cx=0,cy=0):
+def model(u,A,style='kernel',cx=0,cy=0,omit=None):
  # Build the reference far from the event. Separate additive illumination and PSF changes.
  ref=np.median(A[abs(u-p)>4],axis=0)
  D=A-ref
@@ -28,6 +28,7 @@ def model(u,A,style='kernel',cx=0,cy=0):
  elif style=='scale':
   design.extend([*np.gradient(ref),ref])
  mask=(R<=20)&(np.maximum(abs(X-cx),abs(Y-cy))>5)
+ if omit is not None:mask &= np.maximum(abs(X-omit[0]),abs(Y-omit[1]))>4
  B=np.stack(design,axis=-1)
  W=1/np.sqrt(1+np.maximum(ref,0)/90)
  mat=B[mask]*W[mask,None]
