@@ -55,3 +55,50 @@ An earlier background disturbance predicts essentially the entire aperture excur
 <figure><img src="%STAMPS%" alt="Three peak difference images on the same scale showing the dependence of the positive core on scene correction"><figcaption>Red indicates excess and blue deficit. The square marks the selected aperture, the cross the galaxy coordinate. Colors saturate at ±22 per pixel. Each pixel has its own median baseline.</figcaption></figure>
 <p>With the kernel, host-centered 3, 5 and 7 pixel square apertures give −9.37, −6.03 and −11.88. At the WCS position (+0.097, +0.214), the point contrast is −0.66, or −2.43 with a nearby star’s measured profile. At (+1,+1) it is −34.33. Omitting each of five bright patches in turn gives host peaks from about −6 to +7. Adding local reference gradients and curvature to the point fit reduces the positive lobes at (0,−1) and (−1,−1) from +23.55 and +23.85 to +4.29 and −9.03. That fit gives a host peak of −6.43 and fade amplitude +6.32.</p>
 """
+page+="""
+<h2>How much fading could be real?</h2>
+<p>Host flux relative to the distant reference runs −0.55, +3.07, +11.73, +7.63, +1.20 over the first five quarter days including the trigger. Its maximum comes half a day late. A diagnostic template assumes a 0.45 day linear rise and a 1.6 day exponential decay. The fit uses days −3 to −0.75 and 0 to +4, so the data do not constrain the assumed rise. The table reports host amplitudes from the kernel fit.</p>
+<div><table><tr><th>Time model</th><th>Amplitude</th><th>Conditional 95% interval</th></tr>
+<tr><td>Linear drift</td><td>10.64</td><td>1.57 to 19.85</td></tr>
+<tr><td>Plus background sky</td><td>10.57</td><td>1.27 to 19.99</td></tr>
+<tr><td>Plus quadratic term</td><td>5.73</td><td>−6.28 to 17.99</td></tr>
+<tr><td>Plus post-gap step</td><td>24.94</td><td>5.59 to 44.58</td></tr>
+<tr><td>Plus gradient proxies</td><td>63.40</td><td>37.77 to 88.63</td></tr></table></div>
+<p>Each alternative adds terms to the linear model. We flipped residual signs 4,000 times in blocks of up to three bins, breaking blocks at gaps. Dropping one block at a time gives 4.86–17.59 for linear drift. The pointing regressors nearly duplicate the template (variance inflation factor 25.9). The intervals condition on the model, selected epoch and assumed short correlation time. They omit the search trials and model choice.</p>
+<p>Thirty overlapping time shifts away from the event give a scaled MAD of 3.08. They poorly represent this high-sky gap. At the same time five structured comparison positions give −23.0, +29.0, −9.0, +3.4 and −3.7 (scaled MAD 10.5). Five lower-background positions give −1.29 to +0.37. Each has its own mask and fit. These positions share the detector disturbance and differ from the galaxy. The positive linear fit is comparable to scatter on structured scenes.</p>
+<h2>Could the subtraction erase a real source?</h2>
+<p>We added sources before preprocessing and subtracted the corresponding no-injection measurement. The 42 pairs cover 12 sites, including the galaxy and trigger, with a recentered stellar profile from (−8,+11) or subpixel Gaussians of width 0.65 and 1.05 pixels. All sites received 75 e⁻/s trials and the galaxy and trigger also received 150 e⁻/s trials.</p>
+<ul><li>With the correct profile the kernel retained 95.6–102.5% of the ideal binned peak and 98.2–101.1% of the fade. A fixed 0.85-pixel fit retained 69.6–131.0% of the peak. Profile and position matter.</li>
+<li>Five paired tests of the local gradient and curvature fit recovered 97.4–99.1% of injected peak flux. In six tests of the earlier-episode correction, the selected aperture retained 97.7–100.7% of ideal aperture signal for host injections and 75.1–96.3% for injections near (+1,+1).</li></ul>
+<p>These results argue against wholesale self-subtraction at the tested brightnesses. They give no calibrated completeness or upper limit for a much fainter source. Simulations used a fixed epoch and steady profile without added source shot noise.</p>
+<h2>Foreground motion and independent coverage</h2>
+<p>In six hourly groups of six exposures the strongest local fitted pixel alternated between (0,−1) and (−1,−1). We tested positive constant-flux tracks in a 13×13 region after projecting out a plane, reference gradients and curvature. The grid spans nine integer starting centers at the bin midpoint, 16 directions and speeds 0.25, 0.5, 1 and 1.5 pixels per hour. The best moving fit explained 0.18% of residual squared signal versus 0.19% stationary. A 75 e⁻/s artificial track recovered the correct +x direction and 1 pixel per hour, with paired flux 74.1. This limited test disfavors a bright crossing. It can miss faint, off-grid, accelerating or variable objects.</p>
+<ul>
+<li><strong>SkyBoT unavailable.</strong> All three 480″ cones for the TESS observer at the UTC epoch and ±0.45 day returned flag −1. The service said the epochs were outside its database. Two intermediate empty responses also carry no exclusion. No catalog clearance is possible.</li>
+<li><strong>ZTF unresolved.</strong> The 60″ IRSA light-curve query covering ±40 days timed out on all three attempts. Neither exposure coverage nor a limiting magnitude is known. ATLAS, ASAS-SN epoch photometry, TNS and Fermi lack verified event constraints here.</li>
+<li><strong>Blending and variability.</strong> Eight Gaia DR3 rows lie within 75″. The nearest is 0.694″ away at G = 17.97 with variability information unavailable. Saved VSX, ASAS-SN variable and AGN catalog queries returned zero rows. A blended variable or galaxy nucleus could contribute to the weaker residual. Catalog absence cannot exclude that.</li>
+<li><strong>Other TESS epochs.</strong> Sector 9 independently samples another season. All 94 saved bins from 1,084 good cadences reproduced exactly. The smoothed peak of −56.69 relative to a median of −75.39 is only 1.1 scaled MAD (17.05) higher. The different extraction and noise limit recurrence inference. Sectors 63, 90 and 100 are footprint matches only.</li>
+<li><strong>Other messengers.</strong> Saved GraceDB and GWTC checks yielded no temporal match. Swift GRB 210321A was 103.8° away and eight Swift times were missing. These checks supply no coincident confirmation.</li></ul>
+<aside><strong>What would change the disposition?</strong> Revisit with contemporaneous independent forced photometry and exposure depths, a spacecraft-centered ephemeris covering the gap, or a persistent compact residual under telemetry-constrained pointing and a calibrated detector response. Test weaker and delayed injections at comparable high-background gaps before setting any flux limit. The present evidence supports a shared scene disturbance and leaves the origin of the small residual unresolved.</aside>
+<h2>Evidence and reproduction</h2>
+<p>Private branch <code>vet-1261326</code> · pinned input <code>effc30c7b7174c2440b7bdc7e65d49673acba518</code>. All additional models are post-selection diagnostics. The frozen survey and ledger are unchanged.</p>
+<p>Run from the checkout root with the versions in <code>followup/1261326/requirements.txt</code>. The first command checks the archived evidence. The second requires the three matching local ZIPs in cache and recreates ten numerical products in a temporary directory. Neither uses the network.</p>
+<pre>.venv/bin/python followup/1261326/verify.py --report
+OPENBLAS_NUM_THREADS=1 .venv/bin/python followup/1261326/verify.py --recompute</pre>
+<p>In this folder, inputs.json and peer_hashes.json pin the source records. replay.json records archive and pixel digests. assessment.json, series.json and signature.json document the sky and scene comparisons. robust.json, stability.json, injections.json, dipole.json and motion.json retain model and control results. external.json and failed.log.txt retain coverage evidence. checksums.json covers the review products. figures.py and build.py regenerate the figures and this document. Raw images stay outside Git.</p>
+<p>Primary queries recorded during the review · %LINKS%</p>
+<footer><a href="https://mast.stsci.edu/tesscut/docs/getting_started.html">MAST TESSCut</a> · <a href="https://ssp.imcce.fr/webservices/skybot/howto/conesearch/">IMCCE cone search</a> · <a href="https://irsa.ipac.caltech.edu/docs/program_interface/ztf_lightcurve_api.html">IRSA light curves</a></footer>
+</body></html>
+"""
+page=page.replace('%TIME%',img('time')).replace('%STAMPS%',img('stamps')).replace('%LINKS%',' · '.join(links))
+tmp=out/'report.tmp'
+tmp.write_text(page)
+tmp.replace(out/'report.html')
+write('checksums.json',{p.name:sha(p.read_bytes()) for p in sorted(out.iterdir()) if p.is_file() and p.name not in ['checksums.json','status.json']})
+s=result('status')
+s.update(sector=36,camera=1,ccd=1,event_index=0,disposition='Likely instrumental. Retain in ledger, deprioritize. Weak delayed residual unresolved.',
+         independent_confirmation=False,skybot='Unavailable at all three epochs',ztf='Three read timeouts',
+         recurrence='Sector 9 weak contrast, no calibrated exclusion',motion='No preferred moving track on tested grid',
+         checks=dict(reproduced_products=10,aperture_values=3420,max_abs_error=0,paired_injections=42),
+         report='report.html',report_sha256=sha(page.encode()))
+write('status.json',s)

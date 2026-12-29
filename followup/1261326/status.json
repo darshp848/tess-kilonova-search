@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-29T05:59:14+00:00",
+  "utc": "2026-12-29T06:00:17+00:00",
   "base": "effc30c7b7174c2440b7bdc7e65d49673acba518",
   "target": 1261326,
   "ra": 167.876877,
@@ -16,6 +16,24 @@
   "dense_rows": 3290,
   "sector9_rows": 1084,
   "source_sha": "31a61878df912a9e96aa63d2e29c0c27efe2f3c1acec625cfda194970ec1dc0d",
-  "phase": "Test 1261326 motion with an injected track and reproduce ten cached products",
-  "next": "Complete report, evidence digest and display validation"
+  "phase": "Complete single-signal review of GLADE+ 1261326 with offline evidence and report",
+  "next": "Review complete. Reopen only with new independent coverage or improved scene constraints.",
+  "sector": 36,
+  "camera": 1,
+  "ccd": 1,
+  "event_index": 0,
+  "disposition": "Likely instrumental. Retain in ledger, deprioritize. Weak delayed residual unresolved.",
+  "independent_confirmation": false,
+  "skybot": "Unavailable at all three epochs",
+  "ztf": "Three read timeouts",
+  "recurrence": "Sector 9 weak contrast, no calibrated exclusion",
+  "motion": "No preferred moving track on tested grid",
+  "checks": {
+    "reproduced_products": 10,
+    "aperture_values": 3420,
+    "max_abs_error": 0,
+    "paired_injections": 42
+  },
+  "report": "report.html",
+  "report_sha256": "ad4104e7241656fba4f09d80219abf878651d5a03e4c93a2c7ae377665a25f8d"
 }
