@@ -1,0 +1,30 @@
+[
+ {
+  "pair": 0,
+  "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459350.7285028&-ra=237.151747&-dec=-31.129762&-rs=360&-mime=text&-observer=%40tess&-output=object",
+  "sha": "ac27235138ed6025f4f9873697299e339ca8f1bfe82f1867ee42847f67e42a77",
+  "valid": true,
+  "response": "# Flag: 1\n# Ticket: 188589012071719808\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 67535 | 2000 RY100 | 15 48 37.4698 | -31 07 52.606 | MB>Inner | 18.0 | 0.034 | 14.552 \n 199144 | 2005 YL127 | 15 48 37.2655 | -31 10 1.425 | MB>Inner | 20.3 | 0.023 | 134.720\n"
+ },
+ {
+  "pair": 6,
+  "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459350.8118361&-ra=237.133801&-dec=-31.120949&-rs=360&-mime=text&-observer=%40tess&-output=object",
+  "sha": "45771676915e486ccb6c00ee468201771c4a81799c6711b7699aa8776d1afca5",
+  "valid": true,
+  "response": "# Flag: 1\n# Ticket: 188589012434629210\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 67535 | 2000 RY100 | 15 48 32.7765 | -31 07 18.488 | MB>Inner | 18.0 | 0.034 | 9.066 \n 199144 | 2005 YL127 | 15 48 32.0686 | -31 09 33.432 | MB>Inner | 20.3 | 0.023 | 138.016\n"
+ },
+ {
+  "pair": 12,
+  "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459350.8951694&-ra=237.115858&-dec=-31.112134&-rs=360&-mime=text&-observer=%40tess&-output=object",
+  "sha": "75a018dfb066c0f2974ae44bf04e35137e5d5cc0a0046925feb22caef6b2ed7f",
+  "valid": false,
+  "response": "# Flag: -1\n# Ticket: 188589013268934702\nSkyBoT asteroid conesearch -> Bad request: Epoch 2459350.8951694 not spanned by SkyBoT database\n"
+ },
+ {
+  "pair": 18,
+  "url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php?-ep=2459350.9785027&-ra=237.097919&-dec=-31.103316&-rs=360&-mime=text&-observer=%40tess&-output=object",
+  "sha": "0402846ed9a5ada088090bd2423ac819368d8812bd63410be3fcaa5330ec4440",
+  "valid": true,
+  "response": "# Flag: 1\n# Ticket: 188589013449955408\n# Num | Name | RA(h) | DE(deg) | Class | Mv | Err(arcsec) | d(arcsec) \n 67535 | 2000 RY100 | 15 48 23.3775 | -31 06 10.376 | MB>Inner | 18.0 | 0.034 | 2.222 \n 199144 | 2005 YL127 | 15 48 21.6657 | -31 08 37.537 | MB>Inner | 20.3 | 0.023 | 147.493\n"
+ }
+]
