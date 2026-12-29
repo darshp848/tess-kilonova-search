@@ -42,3 +42,6 @@ for ax,image,title in zip(axes,[z,a['models']['shift']['stamp'],a['models']['ker
 axes[0].set_ylabel('Row offset (px)')
 fig.colorbar(im,ax=axes,label='Peak − baseline (e⁻/s per pixel)',shrink=.8)
 fig.savefig(out/'stamps.svg',metadata={'Date':None})
+for name in ['time.svg','stamps.svg']:
+ path=out/name
+ path.write_text('\n'.join(line.rstrip() for line in path.read_text().splitlines())+'\n')
